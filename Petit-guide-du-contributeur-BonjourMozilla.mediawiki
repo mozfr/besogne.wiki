@@ -1,6 +1,6 @@
 [[Catégorie:Communication]]
 
-Si vous voulez aider [http://bonjourmozilla.fr/ Bonjour Mozilla], le mieux est de commencer par le signaler [[IRC et la communauté francophone|sur le canal IRC]] #frenchmoz (à clarista, pandark ou pascalc, par exemple), sur la [http://mozfr.org/mailman/listinfo/moz-fr liste de diffusion]) ou en envoyant un courriel à admin @ bonjourmozilla.fr.
+Si vous voulez aider [http://bonjourmozilla.fr/ Bonjour Mozilla], le mieux est de commencer par le signaler [[IRC|sur le canal IRC]] #frenchmoz (à clarista, pandark ou pascalc, par exemple), sur la [http://mozfr.org/mailman/listinfo/moz-fr liste de diffusion]) ou en envoyant un courriel à admin @ bonjourmozilla.fr.
 
 == Proposer un Mozillien à bonjouriser ==
 
@@ -14,7 +14,7 @@ Il faudrait qu'il y ait toujours au moins une version française et une version 
 
 Vous pouvez participer aux traductions sur des etherpads et nous laisser ensuite reporter vos textes dans les billets correspondants. Vous pouvez utiliser [https://frenchmoz.etherpad.mozilla.org/bonjourMozilla cet etherpad] pour lister les etherpads utilisés ou directement traduire dessus selon votre préférence.
 
-Vous pouvez traduire les billets dans une autre langue et l'envoyer par mail ou le copier quelque par (sur un [https://etherpad.mozilla.org/ etherpad] ou un [http://pastebin.mozilla.org/ pastebin] par exemple) et l'indiquer [[IRC et la communauté francophone|sur irc]] à une des personne ayant un compte sur le blog (clarista, pandark, kaze, pascalc, delphine, ...) ou l'envoyer par mail à admin @ bonjourmozilla.fr.
+Vous pouvez traduire les billets dans une autre langue et l'envoyer par mail ou le copier quelque par (sur un [https://etherpad.mozilla.org/ etherpad] ou un [http://pastebin.mozilla.org/ pastebin] par exemple) et l'indiquer [[IRC|sur irc]] à une des personne ayant un compte sur le blog (clarista, pandark, kaze, pascalc, delphine, ...) ou l'envoyer par mail à admin @ bonjourmozilla.fr.
 
 == Relecture et correction ==
 
