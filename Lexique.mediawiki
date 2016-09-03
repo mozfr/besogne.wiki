@@ -21,7 +21,7 @@ Outil développé par Mozilla et site servant à lister les bugs, mais aussi fai
 [http://www.clickmovement.org/coderush Code Rush] est un film sur les débuts de Firefox en 1998.
 
 ==== Communauté ====
-Voir [[#Contributeur|contributeurs]].
+Voir Contributeur.
 
 ==== Comete ====
 Course of Mozilla Education and Technology&#160;: Partenariat avec des universités pour donner des cours et encadrer des projets d'étudiants sur les technologies Mozilla et le Web.
@@ -39,37 +39,37 @@ Personne payée par Mozilla pour son travail.
 Ceux qui font la promotion de la philosophie ou des technologies de Mozilla. Dans ce dernier cas, on parlera de tech-evangelistes.
 
 ==== Frenchmozilla ====
-Association historique fondée autours de la [[#Localisation|localisation]] des logiciels de Mozilla en français.
+Association historique fondée autours de la localisation (cf. localisation) des logiciels de Mozilla en français.
 
 ==== FAQ ====
 Foire aux questions&#160;: les questions fréquemment posées et leurs réponses.
 
 ==== I18n ====
-voir [[#Internationalisation|Internationalisation]] (18 est le nombre de lettres entre le I du début et le n de la fin du mot)
+Voir Internationalisation (18 est le nombre de lettres entre le I du début et le n de la fin du mot)
 
 ==== Internationalisation ====
-La mise en place d'un système permettant la [[#Localisation|Localisation]] (d'un site ou d'un logiciel).
+La mise en place d'un système permettant la localisation (cf. localisation) (d'un site ou d'un logiciel).
 
 ==== IRC ====
 Voir [[IRC]]
 
 ==== Kuma ====
-Wiki « maison » utilisé par [[#MDN|MDN]].
+Wiki « maison » utilisé par MDN.
 
 ==== L10n ====
-voir [[#Localisation|Localisation]] (10 est le nombre de lettres entre le L du début et le n de la fin du mot).
+voir Localisation (10 est le nombre de lettres entre le L du début et le n de la fin du mot).
 
 ==== Localisation ====
 Traduction et adaptation à la culture du public visé.
 
 ==== MDN ====
-Documentation du Web et des produits Mozilla, grandement basée sur [[#Kuma|Kuma]].
+Documentation du Web et des produits Mozilla, grandement basée sur Kuma.
 
 ==== MoCo ====
-'''Mo'''zilla '''Co'''rporation : l'entreprise Mozilla une société possédée par la [[#MoFo]], utilisée pour payer la plupart des employés travaillant sur les produits Mozilla et s'occuper de la partie commerciale de Mozilla.
+'''Mo'''zilla '''Co'''rporation : l'entreprise Mozilla une société possédée par la MoFo, utilisée pour payer la plupart des employés travaillant sur les produits Mozilla et s'occuper de la partie commerciale de Mozilla.
 
 ==== MoFo ====
-'''Mo'''zilla '''Fo'''undation : la fondation Mozilla est l'organisme à but non lucratif créé pour soutenir et décider de l'orientation du projet Mozilla. La fondation a peu d'employés, une entité séparée ayant été créée pour payer la plupart des employés travaillant sur les produits Mozilla, la [[#MoCo]], qui s'occupe de la partie commerciale de Mozilla.
+'''Mo'''zilla '''Fo'''undation : la fondation Mozilla est l'organisme à but non lucratif créé pour soutenir et décider de l'orientation du projet Mozilla. La fondation a peu d'employés, une entité séparée ayant été créée pour payer la plupart des employés travaillant sur les produits Mozilla, la MoCo, qui s'occupe de la partie commerciale de Mozilla.
 
 ==== MoPad ====
 Service d'[http://etherpad.org/ etherpad] fourni par Mozilla à l'adresse [https://etherpad.mozilla.org ether'''pad'''.'''mo'''zilla.org] permettant de collaborer à plusieurs en temps réel sur un document texte avec un minimum de formatage.
@@ -93,7 +93,7 @@ Assurance qualité (Quality Assurance) qui consiste à faire des tests, reprodui
 Les Reps sont des représentants de Mozilla issus de la communauté. Ils ont accès à des outils, des moyens et des formations supplémentaires. Pour devenir Rep, il faut en faire la demande sur le site [https://reps.mozilla.org reps.mozilla.org].
 
 ==== ReMo ====
-Mozilla Reps, voir [[#Reps|Reps]]
+Mozilla Reps, voir Reps
 
 ==== SuMo ====
 [https://support.mozilla.org/fr/home Mozilla Support&#160;]: aide aux utilisateurs.
