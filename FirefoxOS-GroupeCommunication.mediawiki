@@ -82,6 +82,6 @@ Nous avons un [[FirefoxOS/GroupeCommunication/GuideDuDebutant|Guide du débutant
 
 ====Archives====
 
-[[FirefoxOS/LancementEnFrance/R%C3%A9seauxSociaux|Réseaux sociaux pour le lancement de Firefox OS en France]]
+[[FirefoxOS/LancementEnFrance/RéseauxSociaux|Réseaux sociaux pour le lancement de Firefox OS en France]]
 
 [[FirefoxOS/MinisiteFirefoxOS|Minisite de MozFr pour Firefox OS]]
