@@ -79,6 +79,6 @@ Voilà, nous avons maintenant une configuration locale pour proposer des patchs.
 * [http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/fr/ Un gros tutoriel en français]
 
 === Pour aller moins loin...===
-* [[Github pour les nuls|Github pour les nuls, vachement plus facile !]]
+* [[Github_pour_les_nuls|Github pour les nuls, vachement plus facile !]]
 
 [[Catégorie:Devops]]
