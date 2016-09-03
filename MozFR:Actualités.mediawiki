@@ -1,0 +1,33 @@
+Cette page a pour vocation de recenser tous les événements (passés et à venir) concernant la communauté francophone. Ceux organisés par des membres de la communauté, mais aussi ceux qui aimeraient accueillir des Mozilliens francophones.
+
+Vous êtes donc les bienvenus pour renseigner des événements en précisant si besoin&#160;:
+* les conférences prévues (données par des Mozilliens)
+* Les appels à contribution
+Profitez-en pour créer une page wiki dédiée entièrement à cet événement.
+
+Il existe également une page [[Conférences|conférences]] dédiée aux slides, vidéos, etc.
+
+= Rendez-vous réguliers =
+
+* Réunion mensuelle de MozFr
+** Dernier jeudi de chaque mois
+** canal IRC #mozfr
+** Le jour et l'heure seront peut-être amenés à changer. Une réunion mensuelle pour faire le point sur la communauté francophone, les projets…
+
+* Mercredi Doc
+** Premier mercredi du mois
+** France
+** Paris
+** Locaux de Mozilla et canal IRC #mozfr
+** [[Mercredi Doc|Mercredi Doc]]
+** Faire de la doc, c'est bien. Le faire à plusieurs, c'est mieux !
+
+* tupperVim
+** Premier jeudi de chaque mois
+** France
+** Paris
+** Locaux Mozilla d’Aboukir
+** vim,terminal,développement
+** [[Utilisateur:Kaze|Kazé]]
+** [[tupperVim|tupperVim]]
+** Les soirées tupperVim sont des réunions informelles pour partager des connaissances sur Vim ou d’autres outils dans le même esprit.
