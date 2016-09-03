@@ -1,0 +1,17 @@
+=== Éducation & Promotion Technique ===
+Pour tout ceux qui veulent parler des techno Web, expliquer leur usage et promouvoir les standards du Web.
+
+Référent : [[User:Jeremie]]
+
+==== Les actions en cours ====
+* Publication
+** Un blog dédié est disponible à l'adresse http://tech.mozfr.org si vous voulez y publier des articles, contactez Jérémie
+* Documentation
+** [[MercrediDoc]], organisé par Jérémie
+** [[:Contribuer à MDN]]
+* Éducation
+** Hackasaurus : http://hackasaurus.org/fr/
+** Webmaker : https://webmaker.org
+** Cours dans les universités d’Évry, Orléans…
+* Accessibilité
+Publier des articles techniques sur l'utilité de penser à l'accessibilité lors de la réalisation de ses pages/applications et indiquer des méthodes simples pour faire une première vérification.
