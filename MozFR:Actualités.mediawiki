@@ -19,7 +19,7 @@ Il existe également une page [[Conférences|conférences]] dédiée aux slides,
 ** France
 ** Paris
 ** Locaux de Mozilla et canal IRC #mozfr
-** [[www.meetup.com/fr-FR/Mozilla-Developer-Network/|www.meetup.com/fr-FR/Mozilla-Developer-Network/]]
+** [[http://www.meetup.com/fr-FR/Mozilla-Developer-Network/|http://www.meetup.com/fr-FR/Mozilla-Developer-Network/]]
 ** Faire de la doc, c'est bien. Le faire à plusieurs, c'est mieux !
 
 * tupperVim
