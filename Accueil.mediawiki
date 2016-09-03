@@ -76,19 +76,6 @@ Objectifs du groupe :
 <br>
 Référent : [[Utilisateur:Clarista|Clarista]]
 
-=== [[:Catégorie:Rust|Rust]] ===
-* Description: On aime Rust et on pense que faire découvrir ce formidable langage est une bonne chose !
-* Objectifs du groupe : promouvoir [http://www.rust-lang.org/ Rust] dans le monde francophone, participer au [https://github/mozilla/rust projet] en lui même et aussi sur [https://github.com/mozilla/servo Servo].
-* Langues des activités:  anglais et français.
-* Activités : ateliers (workshop) de programmation et rencontres (Meetup) autour du langage.
-* Github : https://github.com/Rust-Meetup-Paris
-* Talks : à venir sur Air Mozilla.
-* Slides : http://rust-meetup-paris.github.io/Talks/
-<br>
-Pour plus de détails : [[:Catégorie:Rust:|la page dédiée]].
-
-Référent : [[Utilisateur: Darnuria|Darnuria]]
-
 === [[Webmaker|Webmaker]] ===
 
 [[Webmaker|Webmaker / Mozilla Learning – Liste des ateliers avec fiches descriptives sur la mise en place]] :
