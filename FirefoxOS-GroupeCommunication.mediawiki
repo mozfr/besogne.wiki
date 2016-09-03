@@ -45,7 +45,7 @@ Nous avons un [[FirefoxOS/GroupeCommunication/GuideDuDebutant|Guide du débutant
 
 [[FirefoxOS/GroupeCommunication/TemplatesSocialChannels|Templates Social Channels]]
 
-[[FirefoxOS/Operations_Speciales_R%C3%A9seaux_Sociaux|Opérations spéciales réseaux sociaux]]
+[[FirefoxOS/Operations_Speciales_Réseaux_Sociaux|Opérations spéciales réseaux sociaux]]
 
 [[FirefoxOS/GroupeCommunication/Templates_interviews|Templates interviews]]
 
