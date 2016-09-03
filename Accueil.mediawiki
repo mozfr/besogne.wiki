@@ -12,7 +12,7 @@ __NOTOC__
 * Un [[Lexique|lexique de termes techniques ou spécifiques à Mozilla]]
 * La [[Questions_fréquentes|foire aux questions]]
 * Les [[Conférences|conférences]] réalisées par les contributeurs
-* La [[TODO|liste des tâches à faire]]
+* La [https://github.com/mozfr/besogne liste des tâches à faire]]
 * Un [https://etherpad.mozilla.org/mozfr-lepaddespads MoPad référençant la plupart des autres]  
 
 
