@@ -1,0 +1,13 @@
+=== Devops ===
+* addons et applications Mozilla
+* développement web
+* outils maison, ex. [http://www.frenchmozilla.org/transvision/ Transvision (glossaire)]
+* adminsys (ex. de mozfr.org)
+* …
+====Ressource pour contribuer à Mozilla====
+* http://whatcanidoformozilla.org/
+* http://www.joshmatthews.net/bugsahoy/
+* https://bugzilla.mozilla.org/
+
+
+Référent : [[User:Pascalc]]
