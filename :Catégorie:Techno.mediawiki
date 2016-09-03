@@ -7,8 +7,8 @@ Référent : [[User:Jeremie]]
 * Publication
 ** Un blog dédié est disponible à l'adresse http://tech.mozfr.org si vous voulez y publier des articles, contactez Jérémie
 * Documentation
-** [[MercrediDoc]], organisé par Jérémie
-** [[:Contribuer à MDN]]
+** [[http://www.meetup.com/fr-FR/Mozilla-Developer-Network/|MercrediDoc]], organisé par Jérémie
+** [[https://developer.mozilla.org/fr/docs/MDN/Contribute|Contribuer à MDN]]
 * Éducation
 ** Hackasaurus : http://hackasaurus.org/fr/
 ** Webmaker : https://webmaker.org
