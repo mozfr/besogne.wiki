@@ -98,12 +98,6 @@ Référent : [[Utilisateur: Darnuria|Darnuria]]
 Référents : [[Utilisateur:Arroway|Arroway]], [[Utilisateur:ksad|ksad]], [[Utilisateur:My Lê|My Lê]], [[Utilisateur: Yann Sionneau|Yann Sionneau]].<br />
 Site : [http://webmaker.org webmaker.org]
 
-=== [[:Catégorie:ArchivesMozFr|Archives]] ===
-
-Nos activités passées : [[Archive du ScrogneugneuPad]].
-
-Référent : [[Utilisateur:Darnuria|Darnuria]]
-
 === [[:Catégorie:BuildsCommunautaires|Builds communautaires]] ===
 Vous saurez tout ou presque en [[:Catégorie:BuildsCommunautaires|suivant ce lien]]
 
