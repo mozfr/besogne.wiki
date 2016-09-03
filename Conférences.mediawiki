@@ -1,0 +1,224 @@
+[[Catégorie:Communication]]
+
+Cette page a vocation à recenser les dernières conférences données en français par des membres de la communauté francophone.
+
+Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus récente en haut) en respectant le format : évènement, conférencier, mots-clés, liens. Si vos slides sont sous licence libre, précisez-le SVP.
+
+=== Modèles de diaporama ===
+* [https://github.com/Flaburgan/presentations-mozilla Modèles en HTML 5 sur le dépôt GitHub de Flaburgan]
+* [https://assets.mozillalabs.com/Communications/Presentations/ Modèle en HTML et PPT fournis par Mozilla]
+* [https://github.com/lissyx/mozbeamer Modèle Beamer créé par Lissyx]
+* [http://wiki.mozfr.org/images/f/fb/Pr%C3%A9sentation_Dino_rouge.odp Modèle Dino rouge inspiré du site Mozilla Francophone au format LibreOffice Impress par Armony]
+
+=== C'est quoi la communauté francophone et comment y contribuer ? ===
+* Évènement : Apéro "petits nouveaux" du 12 mars 2014
+* Conférencière : Clarista
+* Mots-clés : MozFR, Contribuer
+* Les slides : https://docs.google.com/presentation/d/1TpnTd_dFQTzxnB8O7MnSwm0ilYrorWQsrg2qd_HWKSo/edit?usp=sharing 
+
+=== Mozilla ===
+
+Présentation de Mozilla et sa Mission?
+
+* Évènement : Meetup Mozilla, 19 décembre 2012 — Tours
+* Conférencier : [[User:Lissyx]]
+* Mots-clés : Mozilla, Mission, Web ouvert
+* [[Média:Intro-Tours.pdf]] sous licence WTFPL
+
+
+Éducation et code
+* Évènement : Pas Sage En Seine 27 juin 2014 — Paris
+* Conférencier : [[User:Dattaz]]
+* Mots-clés : Mozilla, initiation
+* [[http://dattaz.fr/conf/educode]] sous licence WTFPL
+
+
+Présentation de Mozilla et sa Mission au Barcamp Ouagadougou 2014
+* Évènement : Barcamp Ouagadougou 2014, 02 Aout 2014 — Ouagadougou
+* Conférencier : [[User:Titinto]]
+* Mots-clés : Mozilla, Mission, Web ouvert
+* [http://fr.slideshare.net/tinto_jean/prsentation-mozilla-barcamp-ouaga-2014 Présentation] sous licence WTFPL
+
+=== C'est quoi Mozilla ? ===
+
+Mozilla, ses outils, et les différents modes de contribution.
+
+* Évènement : soirée « Firefox Flicks », avril 2012 — La Cantine, Paris
+* Conférencière : [[User:Clarista]]
+* Mots-clés : Mozilla, contribuer 
+* [https://docs.google.com/presentation/d/1sGUJ2DYdUzGN2rIQ9c-0M2bCvQdmP1RuJS9Gh3CvHbQ/edit  supports de conférence]
+
+=== Contribuer quand on n'est pas technique ===
+
+Conférence à destination des personnes souhaitant contribuer à Mozilla mais n'ayant pas de compétences techniques.
+
+* Évènement : Mozilla Sénégal Tour, avril 2012
+* Conférencière : [[User:Clarista]]
+* Mots-clés : Mozilla, Sénégal, Michu 
+* [https://docs.google.com/presentation/d/1kX94_54wKtkdtQdf0eORGLh7kPJTYL-BxA1xCbsp-IU/edit supports de conférence]
+
+=== Traduire pour Mozilla ===
+Mini-conférence (25mn) pour présenter succinctement les domaines et outils de travail de la localisation en français
+
+* Évènement : Meetup Mozfr Paris juin 2013
+* Présentation par  : [[User:Goofy]]
+* Mots-clés : Mozilla, traduction, localisation, révision
+* Support de présentation : [[Média:Traduire_pour_Mozilla.zip]]
+** mode d'emploi : décompresser, puis ouvrir avec le navigateur un des deux fichiers .html. Si vous souhaitez adapter, ouvrez avec un éditeur de texte, c'est seulement une page HTML avec CSS, merci à Paul Rouget pour le modèle réutilisable !
+* La vidéo est disponible ici : http://mozfr-video.paul.cx/localisation.html
+
+=== Firefox OS ===
+Présentation de Firefox OS, mais sans canard ni chaton.
+
+==== 2015 ====
+===== Rencontres Mondiales du Logiciel Libre (RMLL), Beauvais =====
+* Évènement : [https://2015.rmll.info/ Rencontres Mondiales du Logiciel Libre (RMLL)], 7 juillet 2015 — Beauvais
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, Web
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/embarquer-le-web-sur-firefox-os Embarquer le web dans un smartphone Firefox OS] sous licence CC-NC-SA 
+
+===== Pas Sage En Seine, Paris =====
+* Évènement : [http://www.passageenseine.org/ Pas Sage En Seine], 21 juin 2015 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/pses-hack-on-firefox-os  Hack on Firefox OS ] sous licence CC-NC-SA et [http://data.passageenseine.org/2015/webm/PSES2015_hack-firefox-os.webm Vidéo]
+
+===== Ubuntu, Paris =====
+* Évènement : [http://ubuntu-paris.org/ Ubuntu Party], 30 mai 2015 — Paris
+* Conférencier : [[User:Genma]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS
+* Supports de présentation : [http://fr.slideshare.net/genma/genma-firefox-os  FirefoxOS, l'OS pour Smarpthone de Mozilla] sous licence CC-NC-SA
+
+===== Meetup Drupal Paris =====
+* Évènement : [http://www.meetup.com/fr/drupal-france-francophonie/events/222505251/ Meetup], 30 mai 2015 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, Drupal
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/une-api-webenwebappsfirefoxos Une api web en webapps firefox OS] sous licence CC-NC-SA
+
+===== Jdll, Lyon =====
+* Évènement : [http://2015.jdll.org/ JDLL ], 29 mars 2015 — Lyon
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, B2G
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-pratiquer-le-web-mobile Firefox OS pratiquer le web mobile] sous licence CC-NC-SA
+
+===== Meetup Communication rusée, Paris =====
+* Évènement : [http://www.meetup.com/fr/Brainstorming-Cafe-Firefox-OS/events/220821131/ Meetup Brainstorming Cafe Firefox OS], 29 mars 2015 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, marketplace
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/une-plateformeouverte Une plateforme ouverte, Firefox OS] sous licence CC-NC-SA
+
+==== 2014 ====
+
+===== OSDC, Paris =====
+* Évènement : [http://act.osdc.fr/osdc2014fr/talk/5904 OSDC], 22 novembre 2014 — OSDC, Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : FirefoxOS, Mobile
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-de-la-thorie-la-pratique Firefox OS de la théorie à la pratique] sous licence CC-NC-SA et [https://www.youtube.com/watch?v=XG4ALytl4sI Vidéo]
+
+===== Jdll, Lyon =====
+* Évènement : [http://2014.jdll.org/ JDLL 2014], 7 avril 2014 — Lyon
+* Conférencier : [[User:Kaze]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, B2G
+* Supports de présentation : [https://fabi1cazenave.github.io/slides/2014-jdll/ Firefox OS : la plateforme et les enjeux] sous licence WTFPL
+
+
+===== Fosdem, Bruxelle, Belgique =====
+* Évènement : [https://reps.mozilla.org/e/estm-meetup/ Fosdem], 1 février 2014 — Bruxelle, Belgique
+* Conférencier : [[Utilisateur:Kaze]]
+* Mots-clés : FirefoxOS, Mobile, WebApp
+* Supports de présentation : [https://fabi1cazenave.github.io/slides/2014-fosdem/ State of Firefox OS], Anglais
+
+
+==== 2013 ====
+
+===== Alchimie X, Valence =====
+* Évènement : [http://www.triplea.fr/alchimie/pages/conferences.php Alchimie X], 10 novembre 2013 — Alchimie X, Valence
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : FirefoxOS, Mobile
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-11-lautre-systeme Firefox OS 1.1 L'autre systeme pour smartphone 1.1]] sous licence CC-NC-SA
+
+===== Firefox OS Apps Days, Lyon =====
+* Évènement : Firefox OS Apps Days, 9 novembre 2013 — Lyon
+* Conférencier : [[User:Kaze]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, B2G
+* Supports de présentation : [http://fabi1cazenave.github.io/slides/2013-fxos-appdays Supports de présentation] sous licence WTFPL
+
+===== Open World Forum, Paris =====
+* Évènement : [http://2013.openworldforum.org Open World Forum], 5 octobre 2013 — Open World Forum, Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : FirefoxOS, Mobile
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-11-lautre-systeme Firefox OS - l'autre système pour smartphone‎] sous licence CC-NC-SA et [https://www.youtube.com/watch?v=Vah1lwNMFAc Vidéo]
+
+===== Meetup nAcademy, Paris =====
+* Évènement : [http://www.neuros.fr Meetup nAcademy], 13 septembre 2013 — Meetup nAcademy, Paris
+* Conférencier : [[User:Hellosct1]]
+* Mots-clés : FirefoxOS, Mobile
+* Supports de présentation : [http://fr.slideshare.net/neuros/pourquoi-firefox-os Pourquoi Firefox OS‎ ?] sous licence CC-NC-SA
+
+===== ESTM, Dakar, Senegal =====
+* Évènement : [https://reps.mozilla.org/e/estm-meetup/ , ESTM Meetup 2013], 23 Mars 2013 — ESTM, Dakar, Sénégal
+* Conférencier : [[Utilisateur:mmkmou|mmkmou]]
+* Mots-clés : FirefoxOS, Mobile, WebApp
+* [http://www.mozilla-senegal.org/presentation/fxos-slide/?full#Cover Supports de présentation]
+
+
+==== 2012 ====
+
+===== Tours =====
+* Évènement : Meetup Mozilla, 19 décembre 2012 — Tours
+* Conférencier : [[User:Lissyx]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, B2G
+* [[Média:FirefosOS-Tours.pdf]] sous licence WTFPL
+
+===== La Cantine, Paris =====
+* Évènement : [http://lacantine.org/events/mobile-day-le-futur-du-mobile-a-la-cantine Mobile Day, le futur du mobile], 19 novembre 2012 — La Cantine, Paris
+* Conférencier : Tristan Nitot
+* Mots-clés : FirefoxOS, Mobile
+* Supports de présentation : [http://www.slideshare.net/nitot/dws12-14-novtristannitotsmartdevice Mobile Day, le futur du mobile]
+
+===== Jdll 2012, Lyon =====
+* Évènement : [http://2012.jdll.org/ JDLL], 18 novembre 2012 — Lyon
+* Conférencier : [[User:Kaze]]
+* Mots-clés : Mozilla, Mobile, FirefoxOS, B2G
+* [http://www.slideshare.net/fabi1cazenave/firefox-os-15241734 supports de présentation] (en anglais…) sous licence WTFPL
+
+
+=== WebFWD et WebMaker ===
+
+Présentation de WebFWD et de l'initiative Mozilla Webmaker (en plus de Hackasaurus, Popcorn.js, etc.).
+
+* Évènement : [http://www.passageenseine.org/archives/pses-2012 Pas Sage En Seine], juin 2012 — La Cantine, Paris
+* Conférenciers : Thomas & Clochix
+* Mots-clés : Mozilla, WebFWD, Hackasaurus, Webmaker
+* Supports de présentation : [http://lacantine.ubicast.eu/videos/webforwrd/ WebFWD], [http://lacantine.ubicast.eu/videos/17-06-2012-130834/ WebMaker]
+
+=== Navigation sur le web, Mozilla, Firefox, Firefox OS et vie privée ===
+
+Comment fonctionne la publicité ciblée ? Comment observer ce phénomène ? Comment s’en protéger au maximum ? Cette présentation répondra à ces questions en expliquant le concept des cookies, en présentant l’extension Collusion pour observer nos observateurs et en montrant les réglages et extensions existants pour se protéger.
+
+===== Rencontres Mondiales du Logiciel Libre (RMLL) 2015, Beauvais =====
+* Évènement : [https://2015.rmll.info/ Rencontres Mondiales du Logiciel Libre (RMLL)], 7 juillet 2015 — Beauvais
+* Conférencier : [[User:Hellosct1]] et [[User:GeekShadow]]
+* Mots-clés : FirefoxOS, Privacy
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-et-vie-privee Firefox OS et Vie Privée] sous licence CC-NC-SA 
+
+==== JDLL 2012, Lyon ====
+* Évènement : [http://2012.jdll.org/ JDLL], 19 novembre 2012 — Lyon
+* Conférencier : [[User:Flaburgan]]
+* Mots-clés : Collusion, Privacy
+* [https://github.com/Flaburgan/presentations-mozilla/tree/master/web-et-vie-privee Supports de présentation] sous licence CC-BY-SA 3.0
+
+==== Ouagadougou ====
+* Évènement : [[Sni_Burkina_2013|Semaine nationale de l'internet 2013]], 30 Octobre 2013 — Ouagadougou
+* Conférencier : [[User:Titinto]]
+* Mots-clés : Lightbeam, Privacy, Adblock Plus, Ghostery
+* [https://github.com/titinto/vie-privee-web Supports de présentation] sous licence CC-BY-SA 3.0
+
+=== Accessibilité ===
+Mini-conférence (20mn) pour faire découvrir l'accessibilité numérique et inviter chacun à contribuer selon ses compétences.
+
+* Événement : Meetup Mozfr Paris juin 2013
+* Conférencière : [[User:Armony]]
+* Mots-clés : Mozilla, accessibilité
+* Support de présentation : Télécharger le [http://fr.slideshare.net/armonyaltinier/2013-0622conf-accessibilite diaporama sur Slideshare (PDF)] ou en [http://wiki.mozfr.org/images/0/0f/Diaporama_%C3%A9ditable_sur_l%27accessibilit%C3%A9_num%C3%A9rique.odp version éditable (ODP, 2,6 Mo)]
+* Licence [http://creativecommons.org/licenses/by-sa/3.0/fr/ CC-BY-SA France 3.0] ou ultérieure
