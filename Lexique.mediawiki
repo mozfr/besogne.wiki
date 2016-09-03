@@ -3,7 +3,7 @@ Définition de quelques mots et noms utilisés au sein de Mozilla.
 Voir aussi la [https://developer.mozilla.org/fr/docs/Glossary page Glossaire sur MDN] qui contient plus de termes techniques et historiques.
 
 ==== A11y ====
-voir [[#Accessibilité|Accessibilité]] (11 est le nombre de lettres entre le A du début et le y de la fin du mot anglais accessibility)
+voir Accessibilité (11 est le nombre de lettres entre le A du début et le y de la fin du mot anglais accessibility)
 
 ==== Accessibilité ====
 L'accessibilité consiste à s'assurer de l'adaptation des ressources logicielles et documentaires à l'usage de tous, y compris les personnes ayant un handicap (par exemple: aveugle, mal-voyant, daltonien, sourd, etc.).
