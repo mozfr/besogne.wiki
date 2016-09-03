@@ -19,7 +19,7 @@ Il existe également une page [[Conférences|conférences]] dédiée aux slides,
 ** France
 ** Paris
 ** Locaux de Mozilla et canal IRC #mozfr
-** [[Mercredi Doc|Mercredi Doc]]
+** [[www.meetup.com/fr-FR/Mozilla-Developer-Network/|www.meetup.com/fr-FR/Mozilla-Developer-Network/]]
 ** Faire de la doc, c'est bien. Le faire à plusieurs, c'est mieux !
 
 * tupperVim
@@ -29,5 +29,5 @@ Il existe également une page [[Conférences|conférences]] dédiée aux slides,
 ** Locaux Mozilla d’Aboukir
 ** vim,terminal,développement
 ** [[Utilisateur:Kaze|Kazé]]
-** [[tupperVim|tupperVim]]
+** [[http://tuppervim.org/|http://tuppervim.org/]]
 ** Les soirées tupperVim sont des réunions informelles pour partager des connaissances sur Vim ou d’autres outils dans le même esprit.
