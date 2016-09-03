@@ -12,8 +12,4 @@
 
 [[FirefoxOS/LancementEnFrance/Événements|Les événements]]
 
-[[FirefoxOS/LancementEnFrance/LaunchParties|Les Launch Parties]]
-
-[[FirefoxOS/LancementEnFrance/AppDays|Les AppDays]]
-
 [[FirefoxOS/LancementEnFrance/TestSitesLocaux|Le test des sites locaux]]
