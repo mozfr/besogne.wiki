@@ -1,0 +1,52 @@
+
+== Les ateliers == 
+
+=== Présentation ===
+Internet, comment ça marche ? C'est quoi, vraiment, un site web ? Est-ce que ma sécurité et ma vie privée sont vraiment mises en danger quand je navigue en ligne ?
+Les ateliers Webmaker sont conçus pour répondre à ces questions de manière ludique et accessible. Nous proposons deux thématiques : 
+* les ateliers “Jeux autour de la protection de la vie privée en ligne” vous donneront les clés de base nécessaires pour comprendre comment mieux protéger vos données sur Internet : se prémunir contre les traqueurs, choisir un mot de passe sécurisé, comprendre comment vos données peuvent être divulguées
+* les ateliers “Initiation à la programmation de site web avec HTML et CSS” vous feront découvrir ce qui se cache derrière l'affichage d'une page web grâce l'apprentissage des bases du langage HTML (qui structure le contenu de la page) et du langage CSS (qui gère l'apparence de la page).
+
+Nos ateliers sont ouverts à tou-te-s et sont destinés aux débutant-e-s. Seul prérequis ? Avoir déjà navigué sur Internet !
+
+=== Protection de la vie privée en ligne ===
+* Jeu des mots de passe : initiation à la sécurité des mots de passe
+* [[Fiche Mystères du Web|Les mystères du Web : sensibilisation à la vie privée en ligne]]
+* Jeu des messages : initiation aux communications sécurisées sur internet
+
+=== Initiation à la programmation de site web avec HTML et CSS ===
+* [[Fiche Jeu de cubes HTML : initiation aux balises HTML|Jeu de cubes HTML : initiation aux balises HTML]]
+* [[Fiche Jouer et modifier avec le code d'une page web avec l'outil Thimble|Jouer et modifier le code d'une page web avec l'outil Thimble]]
+* [[Fiche Coder votre première page web dans un éditeur de texte|Coder votre première page web dans un éditeur de texte]]
+* [[Fiche Structure d'une page HTML : comparer la structure d'une page de journal papier et celle d'une page web|Structure d'une page HTML : comparer la structure d'une page de journal papier et celle d'une page web]]
+
+== Les lieux et événements qui ont accueilli des ateliers Webmaker ==
+* Bibliothèques municipales de la Ville de Paris (2016)
+* Second Square – Spécial Makers, du 24 au 28 février 2016, Carreau du Temple, Paris
+* Code Week 2015, 17 octobre 2015, Mozilla, Paris
+* Ubuntu Party, 30 et 31 mai 2015, Cité des Sciences et de l'Industrie, Paris
+
+== Workshops == 
+
+=== Introduction ===
+What is the Internet, how does it work? How is a website built? Are my private data safe when I browse online?
+The Webmaker workshops are intended for giving you accessible and playful tips to answer these questions:
+* “Protect Your Online Privacy Games” will give you basic keys necessary to understand how to protect your data on Internet: forarm yourself against tracking, choose a secure password, understand how your data can be disclosed.
+* “Introduction to web programming with HTML and CSS” will make you discover what is behind a website page by learning HTML language (that structures the content of the page) and CSS language (that enables the appearance of the page) bases.
+
+=== Protect Your Online Privacy Games ===
+* The Game of Passwords: introduction to password security
+* [[Index The Mysteries of the Web: awareness of online privacy|The Mysteries of the Web: awareness of online privacy]]
+* The Game of Messages: introduction to secured communications on Internet
+
+=== Introduction to web programming with HTML and CSS ===
+* [[Index HTML Puzzle Game: introduction to HTML tags|HTML Puzzle Game: introduction to HTML tags]] 
+* [[Index Modify and play with the code of a web page with Mozilla Thimble|Modify and play with the code of a web page with Mozilla Thimble]]
+* [[Index Code your first web page on your own with a Text Editor|Code your first web page on your own with a Text Editor]]
+* [[Index The structure of a HTML page: compare a newspaper page and a HTML page|The structure of a HTML page: compare a newspaper page and a HTML page]]
+
+== Places and events where French Webmaker workshops were organized == 
+* Paris Public Librairies (2016)
+* Second Square – Special Makers Edition, 24th–28th February 2016, Carreau du Temple, Paris
+* Code Week 2015, 17th October 2015, Mozilla, Paris
+* Ubuntu Party, 30th and 31st May 2015, Cité des Sciences et de l'Industrie, Paris
