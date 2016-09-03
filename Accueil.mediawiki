@@ -1,0 +1,128 @@
+__NOTOC__
+== Bienvenue sur le wiki de Mozilla francophone ==
+{{Boite important|''' Pas encore inscrit&#160;?''' Cliquez bien fort '''[http://wiki.mozfr.org/index.php?title&#61;Spécial:Connexion&type&#61;signup&returnto&#61;Accueil --> ici <--]''', puis remplissez [[Special:MyPage|votre page d'utilisateur]] en utilisant '''[[Modèle:Infobox_utilisateur|ce modèle]]'''.<br />
+'''Besoin d'aide pour utiliser ce Wiki'''&#160;? n'hésitez pas à consulter le [http://meta.wikimedia.org/wiki/Help:MediaWiki_Manual/fr '''guide d'utilisation''' de MediaWiki] sur wikimedia.org.}}
+
+== Quelques WikiPages à voir ==
+
+
+
+* [[Accueil]] du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
+* Un [[MozFR:Actualités|agenda qui liste les événements ponctuels ou récurrents]]
+* Un [[Lexique|lexique de termes techniques ou spécifiques à Mozilla]]
+* La [[Questions_fréquentes|foire aux questions]]
+* Les [[Conférences|conférences]] réalisées par les contributeurs
+* La [[TODO|liste des tâches à faire]]
+* Un [https://etherpad.mozilla.org/mozfr-lepaddespads MoPad référençant la plupart des autres]  
+
+
+{|
+| __TOC__
+|}
+
+== Groupes de travail ==
+Chaque groupes de travail de la communauté Mozilla Francophone a sa catégorie sur le wiki&#160;:
+[[:Catégorie:Traduction|Traduction]] |
+[[:Catégorie:Devops|Devops]] |
+[[:Catégorie:Assistance|Assistance]] |
+[[:Catégorie:Techno|Techno]] |
+[[:Catégorie:Communication|Communication]] |
+[[:Catégorie:Rust|Rust]] |
+[[:Catégorie:BuildsCommunautaires|Builds communautaires]] |
+[[Webmaker|Webmaker]]
+
+Passons tout de suite à une présentation rapide des groupes de travail…
+
+=== [[:Catégorie:Traduction|Traduction]] ===
+Vous saurez tout ou presque en [[:Catégorie:Traduction|suivant ce lien]]
+
+Référent : [[Utilisateur:Goofy|Goofy]]
+
+=== [[:Catégorie:Devops|Développement]] ===
+* addons et applications Mozilla
+* développement web
+* outils maison, ex. [http://transvision.mozfr.org/ Transvision (glossaire)]
+* adminsys (ex. de mozfr.org)
+* …
+
+Référent : [[Utilisateur:Pascalc|PascalC]]
+
+=== [[:Catégorie:Assistance|Support]] ===
+* [http://forums.mozfr.org Forums Geckozone]
+* [http://support.mozilla.org SUMO], assistance de Mozilla pour Firefox, Thunderbird, Firefox OS… 
+* …
+
+[[:Catégorie:Assistance|Plus d'informations]]
+
+Référent : personne ! On attend qu’un cadre de Geckozone se porte volontaire.
+
+=== [[:Catégorie:Techno|Éducation & promotion technique]]  ===
+Pour tout ceux qui veulent parler des techno web, expliquer leur usage et promouvoir les standards du Web.
+
+Plus de détails sur [[:Catégorie:Techno|la page dédiée]].
+
+Référent : [[Utilisateur:Jeremie|Jeremie]]
+
+=== [[:Catégorie:Communication|Communication]] ===
+
+Objectifs du groupe :
+* Accueillir et guider les nouveaux arrivants
+* Trouver des représentants pour les événements
+* Trouver de nouveaux membres
+* Rédaction hors documentation (blog, newsletters, etc.)
+* Bonjour Mozilla : [http://bonjourmozilla.fr/ le site] / [https://frenchmoz.etherpad.mozilla.org/bonjourMozilla le pad de travail] / le [[Petit guide du contributeur BonjourMozilla|petit guide du contributeur BonjourMozilla]]
+* [https://twitter.com/mozilla_fr Twitter] / Identi.ca / Facebook / [https://free-beer.ch/u/mozfr Diaspora*] / Google+ / etc.
+* Organisation d’événements, voir [[MozFR:Actualités]]
+<br>
+Référent : [[Utilisateur:Clarista|Clarista]]
+
+=== [[:Catégorie:Rust|Rust]] ===
+* Description: On aime Rust et on pense que faire découvrir ce formidable langage est une bonne chose !
+* Objectifs du groupe : promouvoir [http://www.rust-lang.org/ Rust] dans le monde francophone, participer au [https://github/mozilla/rust projet] en lui même et aussi sur [https://github.com/mozilla/servo Servo].
+* Langues des activités:  anglais et français.
+* Activités : ateliers (workshop) de programmation et rencontres (Meetup) autour du langage.
+* Github : https://github.com/Rust-Meetup-Paris
+* Talks : à venir sur Air Mozilla.
+* Slides : http://rust-meetup-paris.github.io/Talks/
+<br>
+Pour plus de détails : [[:Catégorie:Rust:|la page dédiée]].
+
+Référent : [[Utilisateur: Darnuria|Darnuria]]
+
+=== [[Webmaker|Webmaker]] ===
+
+[[Webmaker|Webmaker / Mozilla Learning – Liste des ateliers avec fiches descriptives sur la mise en place]] :
+* Protection de la vie privée en ligne
+* Initiation à la programmation de site web avec HTML et CSS
+
+Référents : [[Utilisateur:Arroway|Arroway]], [[Utilisateur:ksad|ksad]], [[Utilisateur:My Lê|My Lê]], [[Utilisateur: Yann Sionneau|Yann Sionneau]].<br />
+Site : [http://webmaker.org webmaker.org]
+
+=== [[:Catégorie:ArchivesMozFr|Archives]] ===
+
+Nos activités passées : [[Archive du ScrogneugneuPad]].
+
+Référent : [[Utilisateur:Darnuria|Darnuria]]
+
+=== [[:Catégorie:BuildsCommunautaires|Builds communautaires]] ===
+Vous saurez tout ou presque en [[:Catégorie:BuildsCommunautaires|suivant ce lien]]
+
+Référent : [[Utilisateur:dattaz|dattaz]]
+
+=== [[FirefoxOS/GroupeCommunication|Groupe de communication pour Firefox OS]] ===
+
+Un groupe de communication s'est formé avec l'aide de Mozilla et d'une agence marketing pour apprendre à la communauté à communiquer sur le Web et à travers les réseaux sociaux. Découvrez et joignez-vous à notre [[FirefoxOS/GroupeCommunication/contributeurs|petite équipe]] passionnée, foisonnante et sympathique qui travaille à faire connaître et progresser Firefox OS dans la francophonie. 
+
+Référent : [[Utilisateur:Mozinet|Mozinet]]
+
+== Autres activités ==
+
+Les cinq groupes de travail ci-dessus constituent le cœur d’activité de Mozilla francophone, mais ses membres ont aussi l’occasion de mener des projets plus personnels ou ponctuels. Les moyens de mozfr.org (site web, liste de diffusion…) seront mis à la disposition des projets qui les demandent !
+
+== Firefox OS ==
+
+Le système d'exploitation mobile de Mozilla, [[FirefoxOS|Firefox OS]], est arrivé en France. La communauté francophone participe à son lancement, notamment dans les [[FirefoxOS/LancementEnFrance/Leclerc|Leclerc]] en fin d'été. La communauté se mobilise pour le faire connaître, assister ses utilisateurs et créer (ou traduire) du contenu relatif à cet OS libre.
+
+Un [[FirefoxOS/GroupeCommunication|groupe de communication ]] a été mis en place avec l'aide d'une agence marketing pour apprendre à la communauté à communiquer sur le Web et à travers les réseaux sociaux.
+
+Venez ! Vous aussi vous pouvez vous faire plaisir avec des gens sympas et qui partagent les mêmes idées que vous, ainsi que votre passion des autres et de la liberté.
