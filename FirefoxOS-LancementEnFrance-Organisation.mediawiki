@@ -1,0 +1,31 @@
+= Organisation du lancement de Firefox OS en France =
+<br/>
+:'''''Team Lead''''' / Responsable global (''aka'' Grand Manitou) : [[Utilisateur:Flore|Flore Allemandou]]
+''Main liaison, may participate in sales training, local insights.''
+
+:'''''Communications Rep''''' / Responsable communication : Ibrahima SAAR
+''Will work closely with the Mozilla PR team and local agencies.''
+
+:'''''Trainers''''' / Formateurs
+''Will help educate local sales staff on Firefox OS phones.''<br/>
+Formateurs des vendeurs des rayons téléphonie chez Leclerc. Donc ça concerne des personnes qui ont déjà au moins utilisé Firefox OS.
+
+:'''''Marketing Lead''''' / Responsable Marketing : ([[Utilisateur:Dattaz|Dattaz]] si besoin en complément)<br/>
+''Leads the Mobilizers*, hosting the launch parties, etc.
+
+:'''''Developer Lead''''': [[Utilisateur:Dattaz|Dattaz]]
+''Keep connected to evangelism efforts and scout for good local apps for
+the marketplace.''<br/>
+Voir [[FirefoxOS/LancementEnFrance/Applications|Applications]]
+
+:'''''Social Media Lead''''' / Responsable réseaux sociaux : [[Utilisateur:Mozinet|Mozinet]]
+''Leading the local social story in liaison with user engagement team.''<br/>
+Son rôle sera de promouvoir Firefox OS, de diffuser les infos le plus largement possible, écrire / publier des billets.<br/>
+Voir [[FirefoxOS/LancementEnFrance/RéseauxSociaux|Réseaux sociaux]]
+
+
+''Lead'' = Coordinateur et interlocuteur privilégié de Mozilla dans son domaine.
+
+''Mobilizers'' (Mobilisateurs ?) : nous sommes tous des ''mobilizers'', de la même façon qu'on conseillait Firefox sur les ordinateurs, on peut conseiller d'utiliser des téléphones Firefox OS.
+
+Pad : [https://frenchmoz.etherpad.mozilla.org/Sortie-FirefoxOS Sortie Firefox OS]
