@@ -26,8 +26,6 @@ Chaque groupes de travail de la communauté Mozilla Francophone a sa catégorie 
 [[:Catégorie:Devops|Devops]] |
 [[:Catégorie:Assistance|Assistance]] |
 [[:Catégorie:Techno|Techno]] |
-[[:Catégorie:Communication|Communication]] |
-[[:Catégorie:Rust|Rust]] |
 [[:Catégorie:BuildsCommunautaires|Builds communautaires]] |
 [[Webmaker|Webmaker]]
 
