@@ -1,0 +1,8 @@
+==La question des apostrophes==
+Pour d'obscures raisons d'encodage, les apostrophes doivent être remplacées par le caractère "échappé" '''\u0027''' mais seulement pour les fichiers qui se trouvent dans un répertoire '''android''' et se terminent par '''_strings.dtd'''
+
+la photo ci-dessous n'est pas contractuelle, les noms et emplacements de fichiers peuvent changer :)
+[[Fichier:Android_apostrophes.png]]
+
+
+[[Catégorie:Traduction]]
