@@ -1,0 +1,37 @@
+Besoin d'un compte sur un des blogs de MozFr pour y publier un billet ? des droits sur les dépôts github et/ou le serveur pour aider à mettre les sites à jour ? Oui, mais à qui demander ?
+
+== Mails @mozfr.org ==
+* Demander par mail à admins@mozfr.org
+
+== Permissions pour modifier les sites de mozfr.org ==
+* Pas besoin de droits particuliers, il suffit de faire une pull request sur le bon dépôt [[Github]] de MozFr : https://github.com/mozfr/
+* Si les fichiers ou le site en question ne sont pas sur les dépots, demander par mail à admins@mozfr.org
+; Personnes pouvant merger une pull request (valider les modifications proposées sur le dépôt de MozFr)
+: https://github.com/organizations/mozfr/teams/185308
+; Personnes pouvant ajouter des gens à la liste précédente
+: https://github.com/organizations/mozfr/teams/178389
+
+== Les blogs (communication, technique et French Mozilla) ==
+Pour obtenir un compte, demandez à l'une des personnes suivantes :
+* Pandark
+* Jeremie
+* Goofy
+* PascalC
+* Kaze
+
+== Bonjour Mozilla ==
+* Gestion du blog, des utilisateurs, etc.
+** Pandark
+** PascalC
+* Gestion du nom de domaine, du serveur, du mail, etc.
+** Vivien
+
+== Les pads « frenchmoz »==
+Par définition les pads publics ne demandent aucun droit d'accès. Si un pad "privé" vous demande des identifiants, la procédure est automatisée, d'un clic vous pouvez les demander et d'un clic Goofy vous ouvre les droits (il suffit d'un mail valide associé au pseudo). Ugh.
+Les admins du blog qui peuvent nettoyer des pads inutiles et autres opérations de gestion sont :
+
+* Goofy
+* Claire
+* tchevalier
+* Alice
+* BenoitL
