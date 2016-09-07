@@ -1,0 +1,861 @@
+{|
+| 12345
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.12345
+|-
+| 15-ans
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.15-ans
+|-
+| About the future of Thunderbird
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.27
+|-
+| CampagneFacebookJeuxOlympiques
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.28
+|-
+| KumaTheUpdatedEditorExperience
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.29
+|-
+| 32
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.32
+|-
+| tech.tard - IonMonkey arrive dans Firefox 18
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.35
+|-
+| tech.trad - Optimizing JavaScript variable access
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.36
+|-
+| tech.trad - Les tenants et aboutissants d'une invalidation
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.42
+|-
+| tech.trad - Optimizing JavaScript variable access
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.43
+|-
+| Doléances pour geckozone
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.46
+|-
+| TRAD: Hacker FIrefox OS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.47
+|-
+| 51
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.51
+|-
+| 57
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.57
+|-
+| 62
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.62
+|-
+| MPL 2.0 FAQ
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.64
+|-
+| 68
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.68
+|-
+| mozorg-histoire
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.69
+|-
+| Tourism in Paris
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.72
+|-
+| Firefox OS Flame - changing ram settings
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.74
+|-
+| Firefox OS Flame - flashing a new Firefox OS image
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.75
+|-
+| Setting up your phone as a developper device
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.76
+|-
+| a-tale-of-box-of-bricks-and-lost-manual
+|
+[https://public.etherpad-mozilla.org/p/frenchmoz.a-tale-of-box-of-bricks-and-lost-manual  https://public.etherpad-mozilla.org/p/frenchmoz.a-tale-of-box-of-bricks-and-lost-manual]
+|-
+| about-rights
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.about-rights
+|-
+| aboutLang-test
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.aboutLang-test
+|-
+| aboutMozilla
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.aboutMozilla
+|-
+| Accessoires-FirefoxOS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Accessoires-FirefoxOS
+|-
+| Alternatiba
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Alternatiba
+|-
+| AMO-typofixing
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.AMO-typofixing
+|-
+| android
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.android
+|-
+| Announcing-the-Firefox-OS-Developer-Preview-Phone
+|
+[https://public.etherpad-mozilla.org/p/frenchmoz.Announcing-the-Firefox-OS-Developer-Pre  https://public.etherpad-mozilla.org/p/frenchmoz.Announcing-the-Firefox-OS-Developer-Pre]
+|-
+| appareils-firefoxos
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.appareils-firefoxos
+|-
+| Appdayslyon2014
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Appdayslyon2014
+|-
+| Applis-indispensable
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Applis-indispensable
+|-
+| apps
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.apps
+|-
+| appstore-desc
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.appstore-desc
+|-
+| astuces-australis
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.astuces-australis
+|-
+| australis-jonathan
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.australis-jonathan
+|-
+| australis-subs
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.australis-subs
+|-
+| australis-tips
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.australis-tips
+|-
+| australis
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.australis
+|-
+| bilan-mensuelle-mozfr-2014-08
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.bilan-mensuelle-mozfr-2014-08
+|-
+| bilan-sortie-FFOS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.bilan-sortie-FFOS
+|-
+| billet-framasoft-ffos
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.billet-framasoft-ffos
+|-
+| bonjourFriture
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.bonjourFriture
+|-
+| BonjourMozilla-reloaded
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.BonjourMozilla-reloaded
+|-
+| bonjourmozilla-translations
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.bonjourmozilla-translations
+|-
+| bonjourMozilla
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.bonjourMozilla
+|-
+| BugTest
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.BugTest
+|-
+| build-openc-commentaire
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.build-openc-commentaire
+|-
+| carte-de-visite
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.carte-de-visite
+|-
+| check-build-fr
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.check-build-fr
+|-
+| communaute2011
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.communaute2011
+|-
+| Contribute-M
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Contribute-M
+|-
+| contribute-reponses
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.contribute-reponses
+|-
+| contribute-stories
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.contribute-stories
+|-
+| contributeLang
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.contributeLang
+|-
+| cookies-cache-cows
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.cookies-cache-cows
+|-
+| coupe-du-monde
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.coupe-du-monde
+|-
+| CP-Australis
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.CP-Australis
+|-
+| data-privacy-day
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.data-privacy-day
+|-
+| decembre
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.decembre
+|-
+| dnt
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.dnt
+|-
+| dotjs-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.dotjs-2015
+|-
+| draft4bzblog
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.draft4bzblog
+|-
+| Encryption-and-User-Data
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Encryption-and-User-Data
+|-
+| essai4
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.essai4
+|-
+| faq-rapport
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.faq-rapport
+|-
+| faq
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.faq
+|-
+| Features-in-2012
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Features-in-2012
+|-
+| FF-V-2014-01
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FF-V-2014-01
+|-
+| FF-V
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FF-V
+|-
+| FFetV
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FFetV
+|-
+| ffos-domaine
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ffos-domaine
+|-
+| ffos-formation
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ffos-formation
+|-
+| ffox-campagne
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ffox-campagne
+|-
+| fhr
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.fhr
+|-
+| Firefox-ESR
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Firefox-ESR
+|-
+| firefox-family
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.firefox-family
+|-
+| firefox-os
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.firefox-os
+|-
+| FirefoxEtVous
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxEtVous
+|-
+| FirefoxEtVous2014
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxEtVous2014
+|-
+| firefoxHealth
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.firefoxHealth
+|-
+| FirefoxMarketPlace
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxMarketPlace
+|-
+| FirefoxOS-a-traduire
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-a-traduire
+|-
+| FirefoxOS-FAQ
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-FAQ
+|-
+| FirefoxOS-Flyer
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-Flyer
+|-
+| FirefoxOS-Leclerc
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-Leclerc
+|-
+| firefoxos-magasin
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.firefoxos-magasin
+|-
+| FirefoxOS-presse
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-presse
+|-
+| FirefoxOS-sortie
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS-sortie
+|-
+| FirefoxOS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.FirefoxOS
+|-
+| Firefoxtesting
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Firefoxtesting
+|-
+| fossa2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.fossa2015
+|-
+| fx13subs
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.fx13subs
+|-
+| google-play
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.google-play
+|-
+| googlePlayDescription
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.googlePlayDescription
+|-
+| gplayDescription
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.gplayDescription
+|-
+| guide-orga
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.guide-orga
+|-
+| hackasaurus-itw
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.hackasaurus-itw
+|-
+| hello
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.hello
+|-
+| huma2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.huma2015
+|-
+| index
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.index
+|-
+| instructionbase-app
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.instructionbase-app
+|-
+| JDLL2012-blogpost
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.JDLL2012-blogpost
+|-
+| JDLL2014
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.JDLL2014
+|-
+| JDLL2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.JDLL2015
+|-
+| Leclerc2
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Leclerc2
+|-
+| lettre-ouverte-microsoft
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.lettre-ouverte-microsoft
+|-
+| lightbeam-page
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.lightbeam-page
+|-
+| locasprint3
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.locasprint3
+|-
+| LoiRenseignement
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.LoiRenseignement
+|-
+| LoiRenseignement2
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.LoiRenseignement2
+|-
+| macdoc
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.macdoc
+|-
+| mailman
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mailman
+|-
+| marketplace-fr
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.marketplace-fr
+|-
+| marketplacePartners
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.marketplacePartners
+|-
+| masterfirefoxos-videos
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.masterfirefoxos-videos
+|-
+| meetup-mozfr-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.meetup-mozfr-2015
+|-
+| meetupJuin2013
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.meetupJuin2013
+|-
+| mozfrMeeting
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mozfrMeeting
+|-
+| mozilla-home
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mozilla-home
+|-
+| mozilla-org-pad
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mozilla-org-pad
+|-
+| Mozilla-summit-bruxelles
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Mozilla-summit-bruxelles
+|-
+| Mozilla-summit-rust
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Mozilla-summit-rust
+|-
+| MozillaMarketplace-fr
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.MozillaMarketplace-fr
+|-
+| mwc-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mwc-2015
+|-
+| mwc
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.mwc
+|-
+| NewOne
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.NewOne
+|-
+| newsletter
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.newsletter
+|-
+| next-FFOS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.next-FFOS
+|-
+| Nightscience
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Nightscience
+|-
+| NightScienceContest
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.NightScienceContest
+|-
+| nitot
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot
+|-
+| nitot1
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot1
+|-
+| nitot2
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot2
+|-
+| nitot3
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot3
+|-
+| nitot4
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot4
+|-
+| nitot5
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot5
+|-
+| nitot6
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.nitot6
+|-
+| Now-teach-it
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Now-teach-it
+|-
+| opensourcesummit2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.opensourcesummit2015
+|-
+| openwebapp-fr
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.openwebapp-fr
+|-
+| ouaf
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ouaf
+|-
+| pages-septembre
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.pages-septembre
+|-
+| partners
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.partners
+|-
+| patrimoine-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.patrimoine-2015
+|-
+| pdf-js
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.pdf-js
+|-
+| pitika
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.pitika
+|-
+| privacy-coach
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.privacy-coach
+|-
+| privacy-day
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.privacy-day
+|-
+| privacy-tour
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.privacy-tour
+|-
+| projet-miage
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.projet-miage
+|-
+| radiomozilla
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.radiomozilla
+|-
+| rapport-annuel
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.rapport-annuel
+|-
+| redesign-manifeste
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.redesign-manifeste
+|-
+| rereading-the-mozilla-manifesto
+|
+[https://public.etherpad-mozilla.org/p/frenchmoz.rereading-the-mozilla-manifesto  https://public.etherpad-mozilla.org/p/frenchmoz.rereading-the-mozilla-manifesto]
+|-
+| responsive-web-typography-with-webrtc
+|
+[https://public.etherpad-mozilla.org/p/frenchmoz.responsive-web-typography-with-webrtc  https://public.etherpad-mozilla.org/p/frenchmoz.responsive-web-typography-with-webrtc]
+|-
+| reunion-mensuelle-mozfr-2014-08
+|
+[https://public.etherpad-mozilla.org/p/frenchmoz.reunion-mensuelle-mozfr-2014-08  https://public.etherpad-mozilla.org/p/frenchmoz.reunion-mensuelle-mozfr-2014-08]
+|-
+| roadmap2012
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.roadmap2012
+|-
+| salon-Primevere-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.salon-Primevere-2015
+|-
+| self-hosted-parallel-JS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.self-hosted-parallel-JS
+|-
+| SL2012-Description
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.SL2012-Description
+|-
+| slogAndroid
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.slogAndroid
+|-
+| snippets-aout-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-aout-2015
+|-
+| snippets-aout-win10
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-aout-win10
+|-
+| snippets-avril
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-avril
+|-
+| snippets-fevrier
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-fevrier
+|-
+| snippets-janvier
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-janvier
+|-
+| snippets-juillet-win10
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-juillet-win10
+|-
+| snippets-juillet
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-juillet
+|-
+| snippets-juin
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-juin
+|-
+| snippets-mars
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-mars
+|-
+| snippets-novembre
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-novembre
+|-
+| snippets-octobre-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-octobre-2015
+|-
+| snippets-septembre-2015
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-septembre-2015
+|-
+| snippets-septembre
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets-septembre
+|-
+| snippets
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.snippets
+|-
+| sondageAlaCon
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.sondageAlaCon
+|-
+| sondageAlaCon2
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.sondageAlaCon2
+|-
+| SondageMozillaJuillet2012
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.SondageMozillaJuillet2012
+|-
+| Sortie-FirefoxOS
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Sortie-FirefoxOS
+|-
+| StateOfMozilla2012-FAQ
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.StateOfMozilla2012-FAQ
+|-
+| sync
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.sync
+|-
+| tb13wn
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.tb13wn
+|-
+| TB16-whatsnew
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.TB16-whatsnew
+|-
+| testimages
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.testimages
+|-
+| theo
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.theo
+|-
+| ThinkGlobal
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ThinkGlobal
+|-
+| tiles-update
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.tiles-update
+|-
+| todo
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.todo
+|-
+| traduction
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.traduction
+|-
+| Traduisons-MarketPlace
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.Traduisons-MarketPlace
+|-
+| tricky-firefox-os-questions
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.tricky-firefox-os-questions
+|-
+| undefined
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.undefined
+|-
+| unsubscribe
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.unsubscribe
+|-
+| video-flame
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.video-flame
+|-
+| videosumoaustralis
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.videosumoaustralis
+|-
+| vignettes-suggerees
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.vignettes-suggerees
+|-
+| webmaker-epn
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmaker-epn
+|-
+| webmaker
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmaker
+|-
+| webmakernight
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakernight
+|-
+| webmakers-1
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-1
+|-
+| webmakers-2
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-2
+|-
+| webmakers-3
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-3
+|-
+| webmakers-4
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-4
+|-
+| webmakers-5
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-5
+|-
+| webmakers-6
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-6
+|-
+| webmakers-7
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-7
+|-
+| webmakers-8
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-8
+|-
+| webmakers-9
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers-9
+|-
+| webmakers
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.webmakers
+|-
+| whatsnew-36
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.whatsnew-36
+|-
+| whatsnew-37
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.whatsnew-37
+|-
+| ZTE-contributeurs
+|
+https://public.etherpad-mozilla.org/p/frenchmoz.ZTE-contributeurs
+|}
