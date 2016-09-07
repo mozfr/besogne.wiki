@@ -1,0 +1,28 @@
+Mozfr tient à choyer les nouveaux arrivants : aspirants contributeurs, ou curieux débordants de questions, nous sommes décidés à faire en sorte que vous trouviez chaussure à votre pied ! 
+C'est pourquoi, nous avons créé un système de "parrains" (ou de "mentors"). Chaque nouvel arrivant qui le souhaite se verra attribuer un parrain qui répondra à ses questions et l'accompagnera dans ses contributions.<br/>
+<br/> 
+Si vous êtes un "noob" de la contribution, et que vous aimeriez être parrainé, inscrivez-vous ! Ou contactez [[User:Clarista]]<br/>
+<br/>
+Vous pouvez également consulter la liste de nos parrains ci-dessous. Une liste qui va s'étoffer à n'en pas douter ! 
+
+== Les parrains Mozfr ==
+
+* [[User:Clarista|Clarista]] est le panda de référence du groupe communication. Elle n'est pas technique, mais est là pour vous aider à organiser des événements, ou répondre à vos questions sur Mozilla.  
+* [[User:padenot|Paul]] (padenot sur irc) est un développeur plateforme, travaillant principalement sur le support audio et video de Firefox, mais qui peut aider dans d'autres domaines.
+* [[User:nical|Nico]] (nical sur irc) est un développeur plateforme, travaillant sur le rendu graphique de Firefox.
+* [[User:bjacob|Benoit]] (bjacob sur irc) est un développeur plateforme, travaillant sur le rendu graphique de Firefox et sur WebGL.
+* [[User:nbp|Nicolas]] (nbp sur irc) est un développeur plateforme, travaillant principalement sur la machine virtuelle JavaScript de Firefox.
+* [[User:ametaireau|Alexis]] (alexis sur irc) est un développeur python, travaillant sur les services web (sync par exemple) et les outils de montée en charge associés, peut répondre à vos questions techniques (coté serveur) ou vous aiguiller.
+* [[User:Yoric|Yoric]] (Yoric sur irc) est un développeur plateforme. Il travaille principalement sur les performances de Firefox, en C++ et JS, et peut répondre à pas mal de questions techniques – ou indiquer les personnes qui pourront vous répondre.
+* [[User:Adrian|Adrian]] (adrian sur irc) est un développeur Web dans l'équipe WebTools, travaillant principalement sur Socorro. Il peut répondre aux questions techniques sur les technos Web, HTML, JS, Python, etc. – ou indiquer les personnes qui pourront vous répondre.
+* [[User:Goofy|Goofy]] est le référent des traductions/localisations. Il peut vous guider si vous souhaitez contribuer et accompagner vos premiers travaux en les révisant avant publication.
+* [[User:Pascalc|Pascal]] travaille sur l'internationalisation des sites web associés aux logiciels de Mozilla (pages de téléchargement /ex) depuis 10 ans. Il peut vous guider dans le projet Mozilla en général.
+
+== Vous voulez être parrainé&#160;? ==
+
+Inscrivez-vous dans cette section (lien modifier à droite) ! Et soyez les bienvenus !
+
+* Goldorak (Programmeur Web) Liège (Be) - HTML/CSS/JS, PHP/MYSQL, XUL/XULRUNNER - Peux aider pour ces langages et débuger CSS/JS.
+* [[User:feedoo|Fred]] (feedoo sur irc) est thésard en traduction automatique mais s'oriente plus pour le moment sur l'aspect communication / rencontre, d'une formation universitaire (master recherche en informatique), il peut également à l'occasion apporter une contribution technique. Partage son temps entre Paris et Le Mans principalement.
+* [[User:Cedric31|Cedric]], traducteur de logiciels libres en langue occitane (Ubuntu, Openoffice...), jusqu'à présent un peu isolé. J'attends beaucoup de l'expérience de la communauté francophone !
+* [[User:Audrey|Audrey]] - intégrateur web (html(5) / css) - experte accessibilité. Je peux donc filer un coup de main dans cette gamme de compétences :) Des compétences en scénario pédagogiques également, et tout ce qui a trait à l'éducation et à la vulgarisation (scientifique).
