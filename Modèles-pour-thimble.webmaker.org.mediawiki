@@ -1,0 +1,27 @@
+== Des modèles en français pour Thimble ==
+
+=== Localisation des modèles existants de Mozilla Thimble ===
+
+==== [https://thimble.webmaker.org/en-US/projects/openwebville Openville] ====
+
+* Galerie de Libre-Webville&nbsp;: [https://pandark.makes.org/thimble/la-galerie-de-libre-webville/edit aperçu], [http://htmlpad.org/webmaker-opengallery-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/opengallery/edit Original]. ([https://webpagemaker-dev.allizom.org/p/g6/ dev-l10n] [http://transifex-thimble.toolness.org/?locale=fr#/p/g6/ edit])
+* Discothèque de Libre-Webville&nbsp;: [https://pandark.makes.org/thimble/discothque-de-librewebville/edit aperçu], [http://htmlpad.org/webmaker-opendisco-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/opendisco/edit Original].
+* Cinéma de Libre-Webville&nbsp;: [https://pandark.makes.org/thimble/cin%C3%A9ma-de-libre-webville/edit aperçu], [http://htmlpad.org/webmaker-opencinema-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/opencinema/edit Original].
+* Créez votre propre chef d'œuvre à Libre-Webville&nbsp;: [https://pandark.makes.org/thimble/MTE4OTgwNjA4MA==/chef-d%C5%93uvre-de-libre-webville/edit aperçu], [http://htmlpad.org/webmaker-openmasterpiece-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/openmasterpiece/edit Original].
+
+==== [https://thimble.webmaker.org/en-US/webarcade Web Arcade] ====
+
+* Apprenez rapidement le HTML en créant votre propre page web&nbsp;: [https://pandark.makes.org/thimble/MTI1NjkxNDk0NA==/apprenez-rapidement-le-html-en-cr%C3%A9ant-votre-propre-page-web/edit aperçu], [http://htmlpad.org/webmaker-wrangler-fr/edit pad de travail], [http://thimble.webmaker.org/projects/wrangler/edit Original].
+* '''EN COURS''' Créez une carte de votre monde sur le Web&nbsp;: [https://pandark.makes.org/thimble/MTI5MDQ2OTM3Ng==/hackez-une-carte/edit aperçu], [http://htmlpad.org/webmaker-map-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/map/edit Original].
+* '''TODO''' Jouez à "Bringue à la boulangerie"&nbsp;:<!--[https://thimble.webmaker.org/p/XXXXXX/edit aperçu], -->[http://htmlpad.org/webmaker-bakery-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/bakery/edit Original].
+* Avatar-o-Matic&nbsp;: [https://pandark.makes.org/thimble/MTIyMzM2MDUxMg==/avatar-o-matic/edit aperçu], [http://htmlpad.org/webmaker-avataromatic-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/avataromatic/edit Original].
+* '''TODO''' Créez votre propre mème&nbsp;:<!--[https://thimble.webmaker.org/p/XXXXXX/edit aperçu], -->[http://htmlpad.org/webmaker-meme-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/meme/edit Original].
+* '''TODO''' Retournez dans le passé corriger les pages moches des années 90&nbsp;:<!--[https://thimble.webmaker.org/p/XXXXXX/edit aperçu], -->[http://htmlpad.org/webmaker-stuck-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/stuck/edit Original].
+* '''TODO''' Créez votre propre "How-to" basé sur le Web&nbsp;:<!--[https://thimble.webmaker.org/p/XXXXXX/edit aperçu], -->[http://htmlpad.org/webmaker-webstructable-fr/edit pad de travail], [https://thimble.webmaker.org/en-US/projects/webstructable/edit Original].
+
+=== Modèles originaux en français pour Mozilla Thimble ===
+
+* '''TODO''' 
+
+[[Catégorie:Traduction]]
+[[Catégorie:Techno]]
