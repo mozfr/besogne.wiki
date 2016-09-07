@@ -1,0 +1,77 @@
+= Qu'est-ce que c'est ? =
+
+'''Une boîboîte créant un Intranet (''non'' connecté à Internet) accessible en WiFi à toute personne à proximité, dans le cadre par exemple d'un stand, d'une conférence ou d'un atelier.'''
+
+== D'où ça vient ? ==
+
+L'idée m'est venue à la suite du Fosdem. Un des Reps anglais (FuzzyFox) avait un ordinateur portable avec un formulaire de contact, mais celui-ci n'était disponible que quand il était sur le stand. Le reste du temps, cela se passait sur papier, quand on y pensait.
+
+Plus tard, j'ai pris conscience que ce n'était pas la seule chose qui manquait pour les événements.
+
+Lors de l'Ubuntu Party, les différents participants n'avaient pas les mêmes domaines de compétences. Leurs réponses aux questions posées étaient donc différentes, or ces personnes n'étaient pas toutes présentes en même temps. Plus tard, en lisant le compte-rendu, je me suis aperçu que certaines questions posées n'avaient pas du tout étés rapportées.
+
+Lors d'autres événements, j'ai entendu de très bonnes réponses assez exhaustives données spontanément, et regretté que les réponses ne soient pas notées, améliorées et complétées au fil du temps.
+
+En en discutant avec d'autres Mozilliens, il est rapidement apparu qu'il pourrait y avoir encore d'autres utilisations, comme y placer des démos par exemple.
+
+L'idée de base du serveur accessible en wireless non connecté à Internet est inspirée de la PirateBox.
+
+= Intérêts =
+
+* Possibilité de se passer d'internet
+* Éventuellement possibilité de se passer de courant suivant le matériel utilisé (la batterie et la consommation)
+
+Il arrive que la connexion WiFi fournie lors d'un événement ou sur un salon soit surchargée. Il existe aussi des problèmes d'instabilité de connexion, voire de courant électrique dans certains pays ou régions.
+
+= Réalisation technique =
+
+== Matériel ==
+* un routeur + un disque/une clé USB
+* '''ou''' un netbook avec une carte WiFi en mode Master
+* '''ou''' un plug-computer + clé WiFi (en mode Master)
+[[MozEventBox/Materiel]]
+
+== Logiciel ==
+
+* Système : [https://openwrt.org/ OpenWRT] ou [http://www.dd-wrt.com/site/index DD-WRT] (routeur) ou [http://www.debian.org/ Debian] (ordinateur portable ou [http://fr.wikipedia.org/wiki/Plug_computer plug])
+* Serveur SSH
+* Serveur DHCP
+* Serveur DNS uniquement pour tout rediriger vers le serveur lui-même.
+* Serveur Web léger : Nginx
+* Base de donnée : MySQL, SQLite ?
+* Interpréteur : PHP-fpm, Python, node, … ?
+
+= Contenus possibles =
+
+== Présentation ==
+
+* Présentation (slideshow ? mini site ?) de Mozilla
+* …et de la communauté francophone
+
+== Un formulaire de contact ==
+
+* Permettre aux gens de laisser un contact en précisant ce qui les intéresse (pourquoi ils veulent être contactés)
+* Permettre de laisser un CV
+
+== Des démos ==
+
+* Héberger démos
+* Héberger des activités à la Hackasaurus ?
+
+
+* https://github.com/mozilla/webowonder-demos
+
+== Un livre d'or ==
+
+* Permettre aux gens de noter leurs remarques et suggestions.
+
+== Un recensement des questions posées ==
+
+* Noter les questions posées, la réponse donnée sur le moment.
+* Reprendre les questions après coup et ajouter éléments de réponses
+* Se servir de cette base pour mieux répondre aux questions les fois suivantes
+
+L'idée n'est pas de faire une usine à gaz, on peut se contenter d'un wiki simple à mettre en place pour ça.
+
+[[Category:Communication]]
+[[Category:Devops]]
