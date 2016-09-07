@@ -1,0 +1,30 @@
+= Les ressources pour faire des jeux Web =
+
+== Documentation ==
+
+* [https://developer.mozilla.org/fr/docs/Games La documentation sur MDN]
+* [https://developer.mozilla.org/fr/docs/Games/Introduction Introduction au développement de jeux Web sur MDN]
+
+== Tutoriels ==
+
+* [http://billmill.org/static/canvastutorial/ Un casse-briques avec <canvas>] [en]
+
+== Moteurs de jeux ==
+
+* [http://html5gameengine.com/ HTML5 Game Engine], liste de moteurs de jeux Web
+* [https://developer.mozilla.org/en-US/docs/Web/Apps/Games/Engines_and_tools Liste de moteurs de jeux et d'outils Web sur MDN]
+
+== Graphismes et sons ==
+
+* [http://opengameart.org/ OpenGameArt], ressources graphiques et audio libres. Communauté et contenu grandissants. 
+* [http://game-icons.net/ Game Icons], des icônes libres pour vos jeux vidéo.
+
+= Exemples de jeux Web =
+
+* [http://browserquest.mozilla.org/ Browser Quest]
+* [https://developer.mozilla.org/en-US/demos/detail/bananabread BananaBread]
+* [http://www.unrealengine.com/html5/ Epic Citadel]
+
+= Autres =
+
+* [http://lqbs.fr/slides/webgames/ Présentation au meetup MozFR 2013]
