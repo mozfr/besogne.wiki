@@ -1,0 +1,53 @@
+
+* https://www.mozilla.org/en-US/products/
+* https://www.mozilla.org/en-US/projects/mozilla-based/
+
+== Projets de Mozilla ==
+
+; Popcorn.js
+: http://popcornjs.org/
+: http://mozillapopcorn.org/maker/
+
+; [https://github.com/mozilla/pdf.js pdf.js]
+: Lecteur de documents pdf entièrement écrit en JavaScript inclus dans Firefox.
+: Vous pouvez poser vos questions à Vivien Nicolas.
+
+; [https://services.mozilla.com/ Firefox Sync]
+: Synchronisation des préférences et des données du navigateur entre des ordinateurs, téléphones, etc.
+
+; [https://www.mozilla.org/en-US/persona/ Mozilla Persona (BrowserID)]
+: Système d'identification
+
+; [http://www.bugzilla.org/ Projet Bugzilla]
+: L'outil central de Mozilla, utilisé par de nombreux projets, et aussi bien par les développeurs que par les traducteurs. Son code a donc toujours besoin d'être amélioré !
+: Langage requis : Perl, HTML, CSS
+
+; [http://www.mozilla.org/projects/calendar/ Calendar Lightning]
+: Agenda
+
+; [http://www.seamonkey-project.org/ SeaMonkey]
+: Suite Internet
+
+== Projets basés sur des technologies de Mozilla ==
+
+; Le fork [http://getnightingale.com/ Nightingale] de feu Songbird (lecteur multimédia)
+: Référent&#160;: [[Utilisateur:GeekShadow|Antoine Turmel (GeekShadow)]] (historique)
+
+; [http://www.kompozer.net/ KompoZer]
+: Référent&#160;: [[Utilisateur:Kaze|Fabien Kazenave (Kazé)]]
+: Éditeur web WYSIWYG HTML/CSS/JS
+
+; [http://bluegriffon.org/ BlueGriffon]
+: Référent&#160;: Daniel Glazman
+: Éditeur web WYSIWYG HTML/CSS/JS
+
+== Autres groupes sous la coupole de Mozilla ==
+
+; [http://www.universalsubtitles.org/ Amara (anciennement Universal Subtitles)]
+: Sous-titrage ouvert et collaboratif de vidéos pour le Web
+
+; [https://webfwd.org/ WebFWD]
+: La pépinière de startups de Mozilla
+
+; [http://womoz.org/ WoMoz]
+: Groupe de réflexion et d'action autours de la situation des femmes par rapport à Mozilla et au monde des logiciels Libres en général.
