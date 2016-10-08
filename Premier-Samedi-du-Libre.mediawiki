@@ -1,0 +1,7 @@
+Pendant une après-midi, le GUL Parinux organise une install party où tout le monde peut venir se faire installer GNU/Linux sur son ordinateur. De nombreuses associations de distributions sont présents, tels que Ubuntu, Mageïa, Fedora ou encore OpenSuse, mais l'événement est aussi ouvert à d'autres associations du Libre, comme Wikipedia ou April. L'entrée est libre, gratuite et accessible à tous.
+
+Plus d'infos : http://premier-samedi.org/
+
+L'événement sur le Wiki Mozilla : https://wiki.mozilla.org/Premier_Samedi_Paris<br/>L'organisation : https://premier-samedi-csi.etherpad.mozilla.org/1
+
+[[Catégorie:Évènements]]
