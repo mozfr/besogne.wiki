@@ -1,0 +1,29 @@
+== Où ? ==
+* Sur [irc://irc.mozilla.org/mozfr le canal #mozfr] du serveur [[IRC]] de Mozilla
+* dans les [https://www.mozilla.org/en-US/contact/spaces/paris/ locaux parisiens de Mozilla] (16, bis boulevard Montmartre) pour ceux qui veulent, ou un autre endroit IRL pour ceux qui ne sont pas à Paris
+
+== Quand ? ==
+
+* le dernier jeudi soir de chaque mois. Le jour et l'heure pourront changer pour les prochaines réunions…
+
+    Prochaine réunion : '''[https://frenchmoz.etherpad.mozilla.org/bilan-mensuelle-mozfr-2014-08 jeudi 28 août à partir de 19:00 GMT (21:00 heure française / 12:00 PDT)]'''.
+
+Les soirées sont annoncées « officiellement » sur la [http://www.mozfr.org/liste liste de diffusion] quelques <strike>semaines</strike> jours avant leur tenue.
+
+== Qui ? ==
+
+Tous les gens de la communauté Mozilla francophone.
+
+== Pourquoi ? ==
+
+Pour faire le point, discuter des projets en cours, régler les éventuels problèmes, se motiver pour la suite.
+
+== Comment ? ==
+
+On annonce les sujets à l'avance sur le pad de la prochaine réunion, puis on voit comment ça se passe en vrai sur IRC.
+
+== Archives ==
+
+* [https://etherpad.mozilla.org/reunion-mensuelle-mozfr jeudi 27 septembre 2012, à 21h (19h GMT)] → [[Réunion Mensuelle/Compte rendu 2012-09-27|Compte rendu]]
+
+[[Catégorie:Évènements]]
