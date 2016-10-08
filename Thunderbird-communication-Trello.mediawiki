@@ -1,0 +1,46 @@
+'''Guide du débutant sur Trello'''
+
+Une [https://trello.com/thunderbirdfr équipe Trello] regroupe un ensemble de tableaux collaboratifs en ligne.
+
+==Je découvre le tableau Trello==
+
+Voyez le [https://trello.com/b/4cPG83ol/thunderbirdfr tableau @Thunderbird]. 
+
+Il se présente sous la forme de listes dans lesquelles on crée des « cartes ». Par exemple, dans la liste « Tweets », on retrouve une carte par tweet prévu, programmé ou publié.
+
+''En attendant que les images internes fonctionnent :'' http://blogzinet.free.fr/images/tuto_ThunderbirdFr_Trello.png
+
+[[Image:Trello_tableau_de_bord.png|400px]]
+
+En cliquant sur la carte, celle-ci s’ouvre pour afficher non seulement son contenu mais également une colonne d’actions sur la droite.
+
+https://framadrive.org/index.php/s/n019loGb4aSh1ny
+
+[[Image:Exemple_carte_trello.png|400px]]
+
+On y retrouve :
+* une série d'étiquettes permettant de « classer » la nature de la carte ou des actions à effectuer comme par exemple « relecture demandée » ou « urgent » ;
+* un descriptif de son contenu ;
+* une date d'échéance ;
+* les éventuels liens extérieurs (PJ) ;
+* éventuellement une liste de tâches pour savoir où en est sa progression ;
+* tous les commentaires qui y ont été ajoutés par les contributeurs.
+<br>
+Le lien « Partager et plus… » en bas des actions à droite permet de récupérer l’adresse de la carte et une adresse email pour envoyer des commentaires par ce biais.
+
+Ce tableau de bord te permettra donc de récupérer de l’information plus précise sur une action particulière et d’y participer.
+
+Une petite chose encore : Trello est public, mais il faut être invité pour pouvoir agir sur les cartes (pas d'autre moyen). Signale-toi sur la liste de diffusion ou auprès de [[utilisateur:Mozinet|Mozinet]]
+
+==Je découvre le calendrier Trello==
+
+
+Pour ma part, alors qu’il était là devant mon nez depuis le début, je suis passé à côté du calendrier.
+
+Il est pourtant très pratique car il permet de programmer les cartes dans le temps et ainsi de voir quelles sont les actions prioritaires :
+
+[[Image:Calendrier_trello.png|400px]]
+
+''Ce tuto a été rédigé au départ par [[utilisateur:aldolinux|Aldo]] pour le [[FirefoxOS/GroupeCommunication|groupe de communication pour Firefox OS]].''
+
+[[catégorie:Thunderbird]] [[catégorie:Communication]]
