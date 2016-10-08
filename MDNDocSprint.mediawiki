@@ -1,0 +1,41 @@
+== Les Doc Sprints, c'est quoi&#160;? ==
+Un sprint de documentation est un moment intense, en général 2 à trois jours, ou les contributeurs et employés Mozilla se réunissent pour écrire de la documentation sur MDN.
+
+== Qu'est-ce que MDN&#160;? ==
+Pour mémoire, le Mozilla Developer Network (MDN) est une des ressources de documentation les plus populaires pour les développeurs Web.
+
+Fondamentalement, MDN est un wiki ouvert dont le contenu est gérer et mis à jour par une communauté d'éditeurs. Il met à la disposition de tous — Développeurs web, designers, développeurs d'application, d'extension ou de thème — la meilleur documentation qui soit avec des article de référence, des tutoriels et des outils. Tout le monde peut ajouter et éditer les contenus pour les améliorer. Il permet de créer une ressource indispensable pour améliorer le web sans limites liées à une quelconque marque, à un navigateur ou à une plateforme donnée.
+
+== Comment participer&#160;? ==
+Tout le monde peut participer en ligne. Pour chaque sprint, un Etherpad est créer pour garder une trace du travail réalisé et aider à la coordination des efforts. La coordination de l'évènement est assuré par Janet Swisher (:jms) via IRC sur le canal #devmo en anglais. Les francophone peuvent librement utiliser #mozfr s'il veulent se concerter entre eux. Pour ceux qui ne sont pas trop anglophone, pas de souci, [[Utilisateur:Jeremie|Jeremie]] et Teoli peuvent servir d'intermédiaire.
+
+Certain sprint sont également l'occasion de rencontre "en personne". Les modalités de participation changent au cas par cas, mais dans tous les cas, il vous suffit de contacter Janet (en anglais, jswisher at mozilla dot com) si vous voulez participer.
+
+== Que faire pendant un sprint&#160;? ==
+La documentation offre de nombreuses opportunité, que vous soyez plutôt littéraire ou plutôt développeur.
+* Traduire des contenus en français
+* Mettre à jours des contenu existant en français
+* Écrire de nouveau contenu en anglais
+* Faire des corrections techniques ou orthographique
+* Écrire des exemples de code
+* Compléter les tables de compatibilité
+
+Vous pouvez travailler sur le thème de votre choix, mais si vous êtes hésitant chaque sprint propose un sujet sur lequel concentrer vos efforts.
+
+== Programme des prochains sprint ==
+=== Juin 2013 ===
+Le sprint de Juin 2013 se déroule du samedi 22 juin au lundi 24 juin à 23h.
+
+Tous les détails (en anglais) sont disponibles ici : https://wiki.mozilla.org/MDN/Doc_sprints/2013June
+
+Ce sprint se passe en même temps que le meetup MozFr aux bureaux Mozilla de Paris. Cela se passe au 16bis Bd de Montmartre. Inscrivez-vous ici http://lanyrd.com/2013/mdnsprint/.
+
+
+=== Mai 2013 ===
+Le sprint de Mai 2013 se déroulera du vendredi 31 mai à 18h30 au dimanche 2 juin à 23h.
+
+Tous les détails (en anglais) sont disponibles ici : https://wiki.mozilla.org/MDN/Doc_sprints/2013May
+
+Pour les personnes qui sont à Paris (ou qui auront l'occasion d'y être), [[Utilisateur:Jeremie|Jeremie]] organise un rencontre "en personne" le samedi 1er juin dans les bureau de Paris au 16 Bd Montmartre. Si vous voulez participer, inscrivez vous sur http://lanyrd.com/2013/newonmdn/ afin que l'on puisse prévoir le boire et le manger ;)
+
+[[Catégorie:Évènements]]
