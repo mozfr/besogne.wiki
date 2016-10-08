@@ -1,7 +1,3 @@
-  {| align="right"
-  | [[Fichier:Github pour les nuls.png|none|220px|]]
-  |}
-
 '''En deux mots''' : Github propose un éditeur en ligne qui vous permet de contribuer à un projet, sans devoir importer puis gérer de dépôt local ni employer la moindre ligne de commande. Cette manœuvre peut convenir si votre contribution est occasionnelle ou mineure (corriger une coquille, un lien mort, un fragment de code...)
 
 === Prérequis ===
