@@ -1,0 +1,71 @@
+Voici donc une liste non exhaustive de domaines dans lesquels vous pourriez contribuer.
+
+== Programmation ==
+
+Pour choisir le projet auquel vous voulez contribuer, vous voudrez peut-être regarder dans cette [[Projets de Mozilla et apparentés|liste de projets de Mozilla]] ou aller voir sur [http://whatcanidoformozilla.org/ whatcanidoformozilla.org].
+
+; Correction de bugs dans les logiciels de Mozilla
+: [https://github.com/jdm/bugsahoy/ Bugs ahoy], un site recensant des bugs pour les geeks qui ont du duvet... En gros, on vous propose des bugs idéaux pour commencer, faire vos premiers patchs.
+: Référent&#160;: Yoric
+: Les langages de programmation utilisés vont de l'HTML au C++.
+
+; [https://quality.mozilla.org/ Assurance Qualité]
+: Vérifiez l'existence des bugs, écrivez des tests, participez à l'amélioration des logiciels de Mozilla.
+
+; Écriture d'extensions avec Jetpack (ou l'ancienne méthode)
+: Vous trouvez qu'il manque une fonctionnalité à votre navigateur préféré ? Il est probablement possible de combler ce manque à l'aide d'une extension. Les extensions simples utilisent les mêmes technologies que le Web (HTML, CSS, JavaScript)
+: Concernant [https://wiki.mozilla.org/Jetpack Jetpack], vous pouvez vous renseigner auprès d'Alexandre Poirot
+
+== Communication ==
+
+; [https://affiliates.mozilla.org Firefox Affiliates]
+: Bannières pour faire la promotion des logiciels de Mozilla sur vos sites ou sur les réseaux sociaux.
+
+; [http://bonjourmozilla.fr/ Bonjour Mozilla]
+: Presque tous les jours, une photographie accompagnée d'une petite description pour présenter des Mozilliens.
+: Envoyer un mail à admin@bonjourmozilla.fr ou renseignez-vous auprès de [[Utilisateur:Clarista|Clarista]] ou [[Utilisateur:Pandark|Pandark]].
+
+; [https://firefoxflicks.mozilla.org Firefox Flicks]
+: Concours de vidéos faisant la promotion de Firefox.
+
+== Traduction ==
+
+; Localisation d'extensions
+: http://www.babelzilla.org/
+: En cas de besoin, demander conseil à [[Utilisateur:Goofy|Goofy]]
+
+; Localisation du site [https://addons.mozilla.org/ addons.mozilla.org].
+: Voir [[AMO]] et se renseigner auprès de [[Utilisateur:Lissyx|Lissyx]]
+
+; Localisation des sites de Mozilla.
+: Référent&#160;: [[Utilisateur:Pascalc|Pascal Chevrel]]
+
+== Assistance ==
+
+; [https://support.mozilla.org SuMo]
+: Référent&#160;: Vincent (cameleon)
+
+; [http://forums.mozfr.org/ Geckozone]
+: Référent&#160;: ?
+
+== Documentation du Web ==
+
+; [https://developer.mozilla.org Mozilla Developer Network]
+: Référent&#160;: [[Utilisateur:Jeremie|Jérémie Patonnier]] et [[Utilisateur:DavidBruant|David Bruant]]
+: Documentation des technologies du web et de Mozilla, et traduction de cette documentation en français.
+
+== Éducation ==
+
+; [https://webmaker.org/ Web Maker]
+: Apprendre à tous, y compris aux enfants, à s'approprier le Web plutôt qu'à en être des consommateurs passifs.
+
+; [http://hackasaurus.org/ Hackasaurus]
+: Référent&#160;: Clochix
+: Outil pour apprendre comment fonctionne quelques technologies à la base du Web (HTML et CSS) en s'amusant, en visant un jeune public.
+
+; [https://p2pu.org/en/schools/school-of-webcraft/ P2PU School of WebCraft]
+: Enseignement en ligne des bases du Web
+
+; [http://www.openbadges.org/ OpenBadges]
+: Référent&#160;: [[Utilisateur:Julia|Julia]]
+: Système de reconnaissance de connaissances et de compétences, alternatif aux diplômes et examens du système éducatif classique.
