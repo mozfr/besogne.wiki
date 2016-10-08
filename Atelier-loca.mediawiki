@@ -1,4 +1,3 @@
-[[Catégorie:Traduction]] 
 == Propositions d'activités pour l'atelier localisation ==
 ====à la demande ! ====
 * Révision des pages du Firefox Marketplace. les pages à parcourir sont à partir d'ici https://marketplace-dev.allizom.org/?lang=fr, Le pad pour faire remonter les coquilles éventuelles est là https://frenchmoz.etherpad.mozilla.org/FirefoxMarketPlace
