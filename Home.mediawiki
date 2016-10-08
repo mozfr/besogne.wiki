@@ -12,7 +12,7 @@ __NOTOC__
 * Un [[Lexique|lexique de termes techniques ou spécifiques à Mozilla]]
 * La [[Questions_fréquentes|foire aux questions]]
 * Les [[Conférences|conférences]] réalisées par les contributeurs
-* La [https://github.com/mozfr/besogne liste des tâches à faire]]
+* La [https://github.com/mozfr/besogne liste des tâches à faire]
 * Un [https://etherpad.mozilla.org/mozfr-lepaddespads MoPad référençant la plupart des autres]  
 
 
@@ -21,7 +21,7 @@ __NOTOC__
 |}
 
 == Groupes de travail ==
-Chaque groupes de travail de la communauté Mozilla Francophone a sa catégorie sur le wiki&#160;:
+Chaque groupe de travail de la communauté Mozilla francophone a sa catégorie sur le wiki&#160;:
 [[:Catégorie:Traduction|Traduction]] |
 [[:Catégorie:Devops|Devops]] |
 [[:Catégorie:Assistance|Assistance]] |
@@ -47,7 +47,7 @@ Référent : [[Utilisateur:Pascalc|PascalC]]
 
 === [[:Catégorie:Assistance|Support]] ===
 * [http://forums.mozfr.org Forums Geckozone]
-* [http://support.mozilla.org SUMO], assistance de Mozilla pour Firefox, Thunderbird, Firefox OS… 
+* [http://support.mozilla.org SUMO], assistance de Mozilla pour Firefox, Thunderbird… 
 * …
 
 [[:Catégorie:Assistance|Plus d'informations]]
@@ -88,20 +88,6 @@ Vous saurez tout ou presque en [[:Catégorie:BuildsCommunautaires|suivant ce lie
 
 Référent : [[Utilisateur:dattaz|dattaz]]
 
-=== [[FirefoxOS/GroupeCommunication|Groupe de communication pour Firefox OS]] ===
-
-Un groupe de communication s'est formé avec l'aide de Mozilla et d'une agence marketing pour apprendre à la communauté à communiquer sur le Web et à travers les réseaux sociaux. Découvrez et joignez-vous à notre [[FirefoxOS/GroupeCommunication/contributeurs|petite équipe]] passionnée, foisonnante et sympathique qui travaille à faire connaître et progresser Firefox OS dans la francophonie. 
-
-Référent : [[Utilisateur:Mozinet|Mozinet]]
-
 == Autres activités ==
 
 Les cinq groupes de travail ci-dessus constituent le cœur d’activité de Mozilla francophone, mais ses membres ont aussi l’occasion de mener des projets plus personnels ou ponctuels. Les moyens de mozfr.org (site web, liste de diffusion…) seront mis à la disposition des projets qui les demandent !
-
-== Firefox OS ==
-
-Le système d'exploitation mobile de Mozilla, [[FirefoxOS|Firefox OS]], est arrivé en France. La communauté francophone participe à son lancement, notamment dans les [[FirefoxOS/LancementEnFrance/Leclerc|Leclerc]] en fin d'été. La communauté se mobilise pour le faire connaître, assister ses utilisateurs et créer (ou traduire) du contenu relatif à cet OS libre.
-
-Un [[FirefoxOS/GroupeCommunication|groupe de communication ]] a été mis en place avec l'aide d'une agence marketing pour apprendre à la communauté à communiquer sur le Web et à travers les réseaux sociaux.
-
-Venez ! Vous aussi vous pouvez vous faire plaisir avec des gens sympas et qui partagent les mêmes idées que vous, ainsi que votre passion des autres et de la liberté.
