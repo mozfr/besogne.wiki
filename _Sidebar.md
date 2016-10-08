@@ -1,4 +1,4 @@
-**Introduction**
+**📘Introduction📘**
 * [Accueil](Home)
 * [[Idées de contribution]]
 * [[IRC]]
@@ -9,7 +9,7 @@
 * [[Projets de Mozilla et apparentés]]
 * [[Lexique]]
 
-**Événements**
+**📅Événements📅**
 * [[Actualités]]
 * [[Mercredi Doc]]
 * [[Apero petits nouveaux]]
@@ -20,12 +20,12 @@
 * [[Webmaker]]
 
 
-**Traduction / Localisation**
+**📝Traduction / Localisation📝**
 * [[Traduction]]
 * [[Atelier loca]]
 * [[Mercredi Doc]]
 * [[Firefox & Vous]]
-* [[Premier pas avec Verbatim]]
+* [[Premiers pas avec Verbatim]]
 * [[Traduction de Firefox pour Android]]
 * [[Traduction de Sumo]]
 * [[Guide stylistique pour la traduction]]
@@ -37,19 +37,19 @@
 * [[MDNDocSprint]]
 * [[Typographie]]
 
-**Assistance**
+**👷Assistance👷**
 * [[Assistance]]
 * [[Contact Répondre aux mails]]
 * [[:Catégorie:Assistance]]
 
-**Communication**
+**📢Communication📢**
 * [[Communication]]
 * [[Guide pratique du rédacteur]]
 * [[Petit guide du contributeur BonjourMozilla]]
 * [[Thunderbird communication]]
 * [[Thunderbird communication Trello]]
 
-**Techno / Code**
+**:octocat:Techno / Code:octocat:**
 * [[Techno]]
 * [[Contribuer à MDN]]
 * [[Devops]]
