@@ -1,3 +1,5 @@
+![Logo Mozfr](https://wiki.mozfr.org/skins/mozfr_128.jpg)
+
 **📘Introduction📘**
 * [Accueil](Home)
 * [[Idées de contribution]]
