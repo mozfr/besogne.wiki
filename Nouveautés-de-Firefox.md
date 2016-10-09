@@ -1,0 +1,59 @@
+Cette page du groupe de travail Communication TK sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla (toutes les 6 semaines ou à peu près).
+
+## Firefox 50
+
+(Aurora DevEd depuis le 5/8/2016, bêta depuis le 27/9/2016, sortie prévue le 8/11/2016)  
+https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/  
+https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/
+
+Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
+
+Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/
+
+https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
+
+6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
+
+25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/
+
+26 août 2016 : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/
+
+
+## Firefox 51
+
+(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
+https://www.mozilla.org/en-US/firefox/51.0a2/auroranotes/  
+https://www.mozilla.org/en-US/firefox/android/51.0a2/auroranotes/  
+Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/51/
+
+29/9 : WebExtensions in Firefox 51, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/29/webextensions-in-firefox-51/
+
+6/8 : Firefox 51: SocialAPI deprecation – gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/
+
+16 août 2016 : WebVR 1.0 available in Firefox Nightly, Kearwood "Kip" Gilbert, Mozilla VR Blog https://blog.mozvr.com/webvr-1-0-available-in-firefox-nightly/
+
+17 août 2016 : Firefox 51: custom zoom level in address bar, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/17/firefox-51-custom-zoom-level-in-address-bar/
+
+19 août 2016 : Firefox 51: new Search Restore feature, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/19/firefox-51-search-restore-feature/
+
+24 août 2016 : Mozilla plans to add Webp support to Firefox, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/24/mozilla-webp-support-firefox/
+> Il semble que Mozilla ait changé son fusil d'épaule et qu'il implémente le format d'images WebP de Google promettant une taille de fichier plus petite sans perdre la qualité de l'image. La prise en charge est désactivé par défaut derrière une préférence cachée.
+
+5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm
+
+## Firefox 52
+
+(Nightly depuis le 19/9/2016)
+
+Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/52/
+
+
+## Firefox 53
+
+27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
+
+## Test Pilot
+
+18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
+
+1er oct. 2016 : Devenez pilote d’essai des nouveautés de Firefox - Communauté Mozilla francophone https://blog.mozfr.org/post/2016/10/Devenez-pilote-essai-des-nouveautes-Firefox
