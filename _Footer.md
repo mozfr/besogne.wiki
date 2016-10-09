@@ -1,4 +1,4 @@
-![Logo Mozfr](./images/mozfr_128.jpg)
+![Logo Mozfr](./wiki/images/mozfr_128.jpg)
 * [Le site Mozilla francophone 🌐](http://mozfr.org/)
 * [Les tickets:octocat:](https://github.com/mozfr/besogne/issues "Signalez un bogue ou une amélioration pour tout ce qui concerne la communauté")
 * [Le blog 📒](https://blog.mozfr.org/ "Le blog principal de la communauté") - [Bidouilleux 💾](https://tech.mozfr.org/ "Bidouilleux d'Web, le blog technique de la communauté") - [Mozilla et la vie publique 🌍](https://notreinternet.mozfr.org/ "Articles du département politiques Internet chez Mozilla traduits par la communauté francophone")
