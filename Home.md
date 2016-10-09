@@ -21,7 +21,8 @@ Passons tout de suite à une présentation rapide des groupes de travail…
 
 ### Traduction
 Vous saurez tout ou presque en [suivant ce lien](../Traduction)
-Référent : __Goofy__
+
+Référent : __[Goofy](https://twitter.com/goofy)__
 
 ### Développement
 * Addons et applications Mozilla
@@ -44,7 +45,7 @@ Référent : __personne pour le moment, n'hésitez pas à vous porter volontaire
 Pour tout ceux qui veulent parler des techno web, expliquer leur usage et promouvoir les standards du Web.
 Plus de détails sur [la page dédiée](Techno)
 
-Référent : __[Jeremie](http://twitter.com/JeremiePat)
+Référent : __[Jeremie](http://twitter.com/JeremiePat)__
 
 ### Communication
 
@@ -61,7 +62,7 @@ Référent : __[Mozinet](https://twitter.com/Mozinet)__
 
 ### Webmaker
 
-[[Webmaker|Webmaker / Mozilla Learning – Liste des ateliers avec fiches descriptives sur la mise en place]] :
+[Webmaker / Mozilla Learning – Liste des ateliers avec fiches descriptives sur la mise en place](https://github.com/WebmakerFR/)
 * Protection de la vie privée en ligne
 * Initiation à la programmation de site web avec HTML et CSS
 
