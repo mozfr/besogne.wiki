@@ -5,12 +5,9 @@ Cette page du groupe de travail [[Communication]] sert à recenser les nouveaut�
 
 (Aurora DevEd depuis le 5/8/2016, bêta depuis le 27/9/2016, sortie prévue le 8/11/2016)  
 https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/  
-https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/
-
-Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
-
-Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/
-
+https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/  
+Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/  
+Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/  
 https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
@@ -18,6 +15,8 @@ https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/
 
 26 août 2016 : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/
+
+28 août 2016 : Des nouvelles des WebExtensions dans Firefox 50 https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/ Andy McKay blog add-ons
 
 
 ## Firefox 51
@@ -48,6 +47,13 @@ Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 
 Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/52/
 
+19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source ; testable dans Firefox Nightly https://m.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm nextinpact
+
+Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML ( A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
+
+30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! imgur.com/a/ExOpP
+
+4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776
 
 ## Firefox 53
 
