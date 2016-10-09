@@ -56,7 +56,6 @@
 * [[Contribuer à MDN]]
 * [[Devops]]
 * [[TupperVim]]
-* [[Rust talk rustFr]]
 * [[GitHub]]
 * [[Jeux Web]]
 * [[MozEventBox]]
