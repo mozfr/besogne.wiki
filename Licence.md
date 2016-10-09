@@ -30,4 +30,4 @@ Certains contenus proviennent du précédent wiki dont les conditions de reprise
 
 La copie de ces informations ne change pas les droits concédés sous cette licence plus permissive. Il vous appartient de vérifier l’étendue des droits concédés alors.
 
-Toute modification, sans mention contraire, place ce nouveau contenu sous la licence par défaut telle que décrite ci-dessus.
+Toute modification, sans mention contraire, place ce nouveau contenu sous la licence par défaut du présent wiki.
