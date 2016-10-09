@@ -28,7 +28,7 @@ Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 
 29/9 : WebExtensions in Firefox 51, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/29/webextensions-in-firefox-51/
 
-6/8 : Firefox 51: SocialAPI deprecation – gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/
+6/8 : Le ménage continue : la majorité de la SocialAPI sera retirée de Firefox 51 : Firefox 51: SocialAPI deprecation, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/
 
 16 août 2016 : WebVR 1.0 available in Firefox Nightly, Kearwood "Kip" Gilbert, Mozilla VR Blog https://blog.mozvr.com/webvr-1-0-available-in-firefox-nightly/
 
