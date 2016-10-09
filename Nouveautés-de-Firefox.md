@@ -1,4 +1,4 @@
-Cette page du groupe de travail Communication TK sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla (toutes les 6 semaines ou à peu près).
+Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla (toutes les 6 semaines ou à peu près).
 
 ## Firefox 50
 
