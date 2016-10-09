@@ -4,7 +4,7 @@ Chaque auteur d’une contribution à une de ces pages accepte qu’elle soit so
 
 ##Texte
 
-Sauf mention expresse contraire, tout le contenu textuel est disponible sous la licence *Creative Commons* [CC By-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr "Creative Commons — Attribution - Partage dans les Mêmes Conditions 4.0 International — CC BY-SA 4.0") ou supérieure (([texte officiel](https://creativecommons.org/licenses/by-sa/4.0/legalcode "Creative Commons — Attribution-ShareAlike 4.0 International — CC BY-SA 4.0")).
+Sauf mention expresse contraire, tout le contenu textuel est disponible sous la licence *Creative Commons* [CC By-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr "Creative Commons — Attribution - Partage dans les Mêmes Conditions 4.0 International — CC BY-SA 4.0") ou supérieure ([texte officiel](https://creativecommons.org/licenses/by-sa/4.0/legalcode "Creative Commons — Attribution-ShareAlike 4.0 International — CC BY-SA 4.0")).
 
 Vous êtes autorisé à :
 
