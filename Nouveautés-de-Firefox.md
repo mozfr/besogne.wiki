@@ -14,7 +14,7 @@ https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 
 25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/
 
-26 août 2016 : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/
+26 août 2016 : Réduire les risques d'attaque par confusion de type MIME dans Firefox : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/
 
 28 août 2016 : Des nouvelles des WebExtensions dans Firefox 50 https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/ Andy McKay blog add-ons
 
