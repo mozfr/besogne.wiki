@@ -18,6 +18,9 @@ https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 
 28 août 2016 : Des nouvelles des WebExtensions dans Firefox 50 https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/ Andy McKay blog add-ons
 
+6 août 2016 : Le certificat racine de Let's Encrypt sera reconnu par Firefox dès la version 50, David Legrand, Nextinpact http://www.nextinpact.com/news/100908-le-certificat-racine-lets-encrypt-sera-reconnu-par-firefox-des-version-50.htm  
+5 août 2016 : Let's Encrypt Root to be Trusted by Mozilla, Josh Aas, Let's Encrypt https://letsencrypt.org/2016/08/05/le-root-to-be-trusted-by-mozilla.html
+
 
 ## Firefox 51
 
