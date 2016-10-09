@@ -1,3 +1,0 @@
-== 2014 ==
-* https://air.mozilla.org/rustmeetupparis-mozilla-servo-by-simon-sapin/
-* https://air.mozilla.org/rustmeetupparis-mozilla-what-new-in-rust-by-felix-s-klock-ii-special-mutapocalypse/
