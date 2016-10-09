@@ -1,4 +1,3 @@
-![Logo Mozfr](https://wiki.mozfr.org/skins/mozfr_128.jpg)
 ***
 * [Le site Mozilla francophone 🌐](https://mozfr.org/)
 * [Les tickets:octocat:](https://github.com/mozfr/besogne/issues "Signalez un bogue ou une amélioration pour tout ce qui concerne la communauté")
