@@ -11,6 +11,8 @@ Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site C
 Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/  
 https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 
+28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
+
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
 25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/
