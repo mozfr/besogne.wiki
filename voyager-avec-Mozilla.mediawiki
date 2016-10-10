@@ -21,7 +21,7 @@ Enregistrez-vous en ligne auprès de votre compagnie aérienne. C'est générale
 
 Le guide de voyage de Mozilla déconseille d'enregistrer vos bagages en soute et de ne prendre avec soi en cabine que de bagages à main (souvent une petite valise et un sac à main ou une sacoche à ordinateur portable).
 
-Avant de partir faites attention aux tailles et poids des bagages autorisés pour votre classe de billets (''low cost'', économiques…) sur le site de votre/vos compagnies. Si vous dépassez la taille ou le poids du ou des bagages cabine autorisés, vous aurez à payer un supplément. Avant la pesée, pensez que souvent l'ordinateur portable est autorisé comme un bagage séparé. Vous pouvez donc le retirer avant la pesée.
+Avant de partir faites attention aux tailles et poids des bagages autorisés pour votre classe de billets (''low cost'', économiques…) sur le site de votre/vos compagnie(s). Si vous dépassez la taille ou le poids du ou des bagages cabine autorisés, vous aurez à payer un supplément. Avant la pesée, pensez que souvent l'ordinateur portable est autorisé comme un bagage séparé. Vous pouvez donc le retirer avant la pesée.
 
 Regardez aussi les articles interdits et ceux autorisés à bord, ainsi que les conditions spécifiques à chacun.
 
@@ -70,7 +70,7 @@ Conservez ces documents sur vous.
 
 ==Documents de voyage==
 
-Il vous est conseillé  de scanner vos documents de voyage (passeport, carte nationale d'identité, permis de conduire…) sur un espace personnel en ligne et protégé par un mot de passe (services de cloud ou coffre-fort électronique comme Digiposte). Cela vous aidera à les faire remplacer et obtenir l'aide consulaire jusque-là.
+Il vous est conseillé  de scanner vos documents de voyage (passeport, carte nationale d'identité, permis de conduire…) sur un espace personnel en ligne et protégé par un mot de passe (services de ''cloud'' ou coffre-fort électronique comme [https://secure.digiposte.fr/ Digiposte]). Cela vous aidera à les faire remplacer et obtenir l'aide consulaire jusque-là.
 
 ==Banque==
 
