@@ -1,5 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
+[Firefox 50](#firefox-50) | [Firefox 51](#firefox-51) | [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Test Pilot](#test-pilot)
 
 ## Firefox 50
 
