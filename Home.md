@@ -53,9 +53,8 @@ Objectifs du groupe :
 * Accueillir et guider les nouveaux arrivants
 * Trouver des représentants pour les événements
 * Trouver de nouveaux membres
-* Rédaction hors documentation (blog, newsletters, etc.)
-* Bonjour Mozilla : [le site](http://bonjourmozilla.fr/) / [le pad de travail](https://frenchmoz.etherpad.mozilla.org/bonjourMozilla) / le [Petit guide du contributeur BonjourMozilla|petit guide du contributeur BonjourMozilla]]
-* [Twitter](https://twitter.com/mozilla_fr) / Identi.ca / Facebook / [Diaspora*](https://free-beer.ch/u/mozfr) / Google+ / etc.
+* Rédaction hors documentation (blogs…)
+* [Twitter](https://twitter.com/mozilla_fr), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
 Référent : __[Mozinet](https://twitter.com/Mozinet)__
