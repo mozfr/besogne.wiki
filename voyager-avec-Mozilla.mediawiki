@@ -70,7 +70,7 @@ Conservez ces documents sur vous.
 
 ==Documents de voyage==
 
-Il vous est conseillé  de scanner vos documents de voyage (passeport, carte nationale d'identité, permis de conduire…) sur un espace personnel en ligne et protégé par un mot de passe (services de ''cloud'' ou coffre-fort électronique comme [https://secure.digiposte.fr/ Digiposte]). Cela vous aidera à les faire remplacer et obtenir l'aide consulaire jusque-là.
+Il vous est conseillé  de scanner vos documents de voyage (passeport, carte nationale d'identité, permis de conduire…) sur un espace personnel en ligne et protégé par un mot de passe (services de ''cloud'' ou coffre-fort numérique comme [https://secure.digiposte.fr/ Digiposte]). Cela vous aidera à les faire remplacer et obtenir l'aide consulaire jusque-là.
 
 ==Banque==
 
