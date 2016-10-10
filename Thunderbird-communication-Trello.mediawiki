@@ -2,6 +2,8 @@
 
 Une [https://trello.com/thunderbirdfr équipe Trello] regroupe un ensemble de tableaux collaboratifs en ligne.
 
+En attendant la mise à jour de ce tutoriel, consultez le [http://blogzinet.free.fr/annexes/Guide_du_debutant_communication_MozFr.html Guide du débutant  – communication MozFr].
+
 ==Je découvre le tableau Trello==
 
 Voyez le [https://trello.com/b/4cPG83ol/thunderbirdfr tableau @Thunderbird]. 
