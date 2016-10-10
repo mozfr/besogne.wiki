@@ -47,9 +47,7 @@
 **📢Communication📢**
 * [[Communication]]
 * [[Guide pratique du rédacteur]]
-* [[Petit guide du contributeur BonjourMozilla]]
 * [[Thunderbird communication]]
-* [[Thunderbird communication Trello]]
 
 **:octocat:Techno / Code:octocat:**
 * [[Techno]]
