@@ -61,6 +61,8 @@ Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrit
 
 4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776
 
+7 oct. 2016 : Firefox sandbox on Linux tightened, Gian-Carlo Pascutto, Garf's blog http://www.morbo.org/2016/10/firefox-sandbox-on-linux-tightened.html
+
 ## Firefox 53
 
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
