@@ -1,7 +1,0 @@
-[[Catégorie:devops]]
-
-== Deprecated ==
-
-L’ensemble du contenu a été transféré vers [http://tuppervim.org tuppervim.org].
-Nous vous invitons à vous rendre sur ce « nouveau » site pour avoir des 
-informations toujours à jour (ou pas).
