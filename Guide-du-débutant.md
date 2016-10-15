@@ -117,11 +117,11 @@
     <p>Ça y est, vous voilà éclairé sur le fonctionnement du groupe, voici
       encore quelques trucs pour participer plus activement&nbsp;:</p>
     <h3><span class="mw-headline" id="1._Je_souhaite_cr.C3.A9er_un_article">7.1. Je souhaite créer un article</span></h3>
-    <p>La première chose à faire est de consulter <a href="/Guide_pratique_du_redacteur">le guide pratique du rédacteur</a> sur le wiki. Ses règles peuvent et doivent
+    <p>La première chose à faire est de consulter <a href="/mozfr/besogne/wiki/Guide-pratique-du-r%C3%A9dacteur">le guide pratique du rédacteur</a> sur le wiki. Ses règles peuvent et doivent
       s’appliquer à tous les supports que nous produisons. </p>
     <p>Afin que d’autres puissent lire votre article, le commenter voire y
       apporter des modifications, il est d’usage de créer un document partagé
-      <!-- (un pad ou un Google Doc typiquement). --></p>
+      </p>
     <h3><span class="mw-headline" id="2._Je_souhaite_cr.C3.A9er_une_illustration">7.2. Je souhaite créer une illustration</span></h3>
     Si vous avez des talents de graphiste, n’hésite pas à nous les faire
     partager en proposant des illustrations pour embellir nos articles et nos
