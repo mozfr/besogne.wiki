@@ -49,6 +49,10 @@ Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog https://
 
 5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm
 
+13 oct. 2016 : Tor Project and Mozilla Making It Harder for Malware to Unmask Users, Joseph Cox, Motherboard https://motherboard.vice.com/read/tor-project-and-mozilla-making-it-harder-for-malware-to-unmask-users?update  
+Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent démasquer les utilisateurs (Richard Barnes, Firefox security lead, cité)
+> At the moment, Firefox’s support will only work on platforms that have those sockets, like macOS and Linux. Barnes said support will be included with Firefox 51, which will be released in January.
+
 ## Firefox 52
 
 (Nightly depuis le 19/9/2016)
