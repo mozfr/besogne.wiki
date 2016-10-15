@@ -46,6 +46,7 @@
 
 **📢Communication📢**
 * [[Communication]]
+* [[Guide du débutant]]
 * [[Guide pratique du rédacteur]]
 * [[Thunderbird communication]]
 
