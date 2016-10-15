@@ -9,7 +9,8 @@ https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/
 https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/  
 Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/  
 Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/  
-https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
+https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/  
+Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/01/compatibility-for-firefox-50/
 
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
 
@@ -30,7 +31,8 @@ https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/
 (Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
 https://www.mozilla.org/en-US/firefox/51.0a2/auroranotes/  
 https://www.mozilla.org/en-US/firefox/android/51.0a2/auroranotes/  
-Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/51/
+Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/51/  
+Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/10/13/compatibility-for-firefox-51/
 
 29/9 : WebExtensions in Firefox 51, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/29/webextensions-in-firefox-51/
 
