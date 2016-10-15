@@ -1,4 +1,4 @@
- <h1>Guide du débutant – communication MozFr</h1>
+ <h1>Guide du débutant</h1>
     <p>«&nbsp;<i>Ça y est&nbsp;! Je veux participer à la communication
         communautaire !</i> </p>
     <p><i>Mais qu’ai-je donc fait là&nbsp;? Dans quoi me suis-je embarqué&nbsp;?
