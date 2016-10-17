@@ -65,7 +65,11 @@ Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrit
 
 30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! imgur.com/a/ExOpP
 
-4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776
+4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776  
+17 oct. 2016 : These Weeks in Firefox: Issue 3, mconley, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/these-weeks-in-firefox-issue-3/
+>ddurst happily reports that [Nightly is currently blocking all NPAPI plugins except for Flash](https://bugzilla.mozilla.org/show_bug.cgi?id=1269807)!
+>This is done behind a pref, which will be disabled for ESR 52, but enabled for release 52. In the next cycle, the pref will be removed and this will be hardcoded.
+
 
 7 oct. 2016 : Firefox sandbox on Linux tightened, Gian-Carlo Pascutto, Garf's blog http://www.morbo.org/2016/10/firefox-sandbox-on-linux-tightened.html
 
