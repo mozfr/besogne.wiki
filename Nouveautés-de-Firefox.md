@@ -53,6 +53,10 @@ Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog https://
 Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent démasquer les utilisateurs (Richard Barnes, Firefox security lead, cité)
 > At the moment, Firefox’s support will only work on platforms that have those sockets, like macOS and Linux. Barnes said support will be included with Firefox 51, which will be released in January.
 
+18 oct. 2016 : Phasing Out SHA-1 on the Public Web, J.C. Jones, Mozilla Security Blog https://blog.mozilla.org/security/2016/10/18/phasing-out-sha-1-on-the-public-web/
+> This policy has been included as an option in Firefox 51, and we plan to gradually ramp up its usage.  Firefox 51 is currently in Developer Edition, and is currently scheduled for release in January 2017. We intend to enable this deprecation of SHA-1 SSL certificates for a subset of Beta users during the beta phase for 51 (beginning November 7) to evaluate the impact of the policy on real-world usage. As we gain confidence, we’ll increase the number of participating Beta users. Once Firefox 51 is released in January, we plan to proceed the same way, starting with a subset of users and eventually disabling support for SHA-1 certificates from publicly-trusted certificate authorities in early 2017.
+
+
 ## Firefox 52
 
 (Nightly depuis le 19/9/2016)
