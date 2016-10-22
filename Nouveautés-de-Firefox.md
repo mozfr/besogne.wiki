@@ -66,7 +66,7 @@ Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm  
 > Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML ( A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
 
-30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! imgur.com/a/ExOpP
+30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! http://imgur.com/a/ExOpP
 
 4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776  
 17 oct. 2016 : These Weeks in Firefox: Issue 3, mconley, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/these-weeks-in-firefox-issue-3/
