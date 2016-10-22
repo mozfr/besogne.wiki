@@ -79,6 +79,8 @@ Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrit
 
 20 oct. 2016 : Intent to ship: TLS 1.3 draft, Martin Thomson, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/sfeqeMkyxCI
 
+17 oct. 2016 : De meilleurs marque-pages par défaut pour Firefox Nightly : Better default bookmarks for Nightly, Pascal Chevrel, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/better-default-bookmarks-for-nightly/
+
 ## Firefox 53
 
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
