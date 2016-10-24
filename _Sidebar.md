@@ -11,7 +11,7 @@
 * [[Projets de Mozilla et apparentés]]
 * [[Lexique]]
 
-**📅 Événements 📅**
+**:calendar: Événements :calendar:**
 * [[Actualités]]
 * [[Mercredi Doc]]
 * [[Apero petits nouveaux]]
