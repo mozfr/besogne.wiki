@@ -1,4 +1,4 @@
-![Logo Mozfr](/images/mozfr_128.jpg)
+[[/images/mozfr_128.jpg]]
 
 **📘Introduction📘**
 * [Accueil](Home)
