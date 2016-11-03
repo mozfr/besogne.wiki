@@ -25,6 +25,8 @@ Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog https:
 6 août 2016 : Le certificat racine de Let's Encrypt sera reconnu par Firefox dès la version 50, David Legrand, Nextinpact http://www.nextinpact.com/news/100908-le-certificat-racine-lets-encrypt-sera-reconnu-par-firefox-des-version-50.htm  
 5 août 2016 : Let's Encrypt Root to be Trusted by Mozilla, Josh Aas, Let's Encrypt https://letsencrypt.org/2016/08/05/le-root-to-be-trusted-by-mozilla.html
 
+3 nov. 2016 : Un démarrage et une fermeture plus rapides avec des modules présents : Faster Firefox startup &amp; shutdown with add-ons present, Nicholas Nethercote https://blog.mozilla.org/nnethercote/2016/11/03/faster-firefox-startup-shutdown-with-add-ons-present/
+
 
 ## Firefox 51
 
