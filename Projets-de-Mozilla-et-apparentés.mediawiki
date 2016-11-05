@@ -15,9 +15,6 @@
 ; [https://services.mozilla.com/ Firefox Sync]
 : Synchronisation des préférences et des données du navigateur entre des ordinateurs, téléphones, etc.
 
-; [https://www.mozilla.org/en-US/persona/ Mozilla Persona (BrowserID)]
-: Système d'identification
-
 ; [http://www.bugzilla.org/ Projet Bugzilla]
 : L'outil central de Mozilla, utilisé par de nombreux projets, et aussi bien par les développeurs que par les traducteurs. Son code a donc toujours besoin d'être amélioré !
 : Langage requis : Perl, HTML, CSS
@@ -32,10 +29,6 @@
 
 ; Le fork [http://getnightingale.com/ Nightingale] de feu Songbird (lecteur multimédia)
 : Référent&#160;: [[Utilisateur:GeekShadow|Antoine Turmel (GeekShadow)]] (historique)
-
-; [http://www.kompozer.net/ KompoZer]
-: Référent&#160;: [[Utilisateur:Kaze|Fabien Kazenave (Kazé)]]
-: Éditeur web WYSIWYG HTML/CSS/JS
 
 ; [http://bluegriffon.org/ BlueGriffon]
 : Référent&#160;: Daniel Glazman
