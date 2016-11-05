@@ -6,7 +6,6 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * [https://github.com/Flaburgan/presentations-mozilla Modèles en HTML 5 sur le dépôt GitHub de Flaburgan]
 * [https://assets.mozillalabs.com/Communications/Presentations/ Modèle en HTML et PPT fournis par Mozilla]
 * [https://github.com/lissyx/mozbeamer Modèle Beamer créé par Lissyx]
-* [http://wiki.mozfr.org/images/f/fb/Pr%C3%A9sentation_Dino_rouge.odp Modèle Dino rouge inspiré du site Mozilla Francophone au format LibreOffice Impress par Armony]
 
 === C'est quoi la communauté francophone et comment y contribuer ? ===
 * Évènement : Apéro "petits nouveaux" du 12 mars 2014
