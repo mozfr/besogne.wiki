@@ -1,9 +1,8 @@
-[[Catégorie:Traduction]]
 Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[http://www.frenchmozilla.fr/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
 
-Pour commencer, j'ai repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l'on fait réellement.
+Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l'on fait réellement.
 
-Vous pouvez également consulter le [http://wiki.mozfr.org/Typographie guide des règles typographiques que nous utilisons].
+Vous pouvez également consulter le [https://github.com/mozfr/besogne/wiki/Typographie guide des règles typographiques que nous utilisons].
 
 == Impératif et formule de politesse ==
 La formule de politesse ''Please'' est souvent employée en anglais pour indiquer des instructions à l'utilisateur. Il est préférable de la traduire par un impératif comme dans l'exemple suivant :
