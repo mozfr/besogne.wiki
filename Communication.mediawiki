@@ -1,4 +1,4 @@
-'''Récupération sur [https://web.archive.org/web/20150315080036/http://wiki.mozfr.org/Cat%C3%A9gorie:Communication archive.org] de la page de [http://wiki.mozfr.org/Cat%C3%A9gorie:Communication catégorie communication] renvoyant des erreurs.'''
+'''Récupération sur [https://web.archive.org/web/20150315080036/http://wiki.mozfr.org/Cat%C3%A9gorie:Communication archive.org] de la page de communication renvoyant des erreurs.'''
 
 == A quoi sert le groupe "Communication" ? ==
 
