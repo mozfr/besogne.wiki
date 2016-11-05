@@ -27,17 +27,15 @@
 * [[Atelier loca]]
 * [[Mercredi Doc]]
 * [[Firefox & Vous]]
-* [[Premiers pas avec Verbatim]]
+* [[Premiers pas avec Pontoon]]
 * [[Traduction de Firefox pour Android]]
 * [[Traduction de Sumo]]
 * [[Guide stylistique pour la traduction]]
 * [[Migration de l10n central vers aurora]]
 * [[Mise à jour de la traduction des produits Mozilla]]
 * [[Proposer un correctif de traduction pour Firefox]]
-* [[Proposer un patch avec SVN]]
 * [[Localisation avec bugzilla]]
 * [[MDNDocSprint]]
-* [[Typographie]]
 
 **👷Assistance👷**
 * [[Assistance]]
