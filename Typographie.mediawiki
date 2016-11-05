@@ -1,5 +1,3 @@
-[[Catégorie:Traduction]]
-
 Ce petit guide permet de recenser les différentes règles typographiques appliquées aux logiciels Mozilla.
 
 == Règles générales ==
