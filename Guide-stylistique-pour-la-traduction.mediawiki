@@ -1,12 +1,10 @@
-Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[http://www.frenchmozilla.fr/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
+Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[https://web.archive.org/web/20160821182818/http://frenchmozilla.org/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
 
 Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l’on fait réellement.
 
 == Règles typographiques ==
 
 De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Ces mêmes règles sont rappelées dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. L’espace justifiante étant simplement l’espace normale.
-
-* Excepté pour Firefox OS, nous n’utilisons pas l’espace fine insécable. Elle est alors remplacée par une espace insécable.
 
 * Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «», précédés d’une espace insécable.
 
