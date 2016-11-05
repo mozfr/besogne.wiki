@@ -35,6 +35,8 @@ Pour se connecter à un serveur IRC, il faut un client IRC. Il en existe plusieu
 * Client pour terminal :
 ** [http://irssi.org/ irssi]
 ** [http://www.weechat.org/ weechat]
+* Application Android :
+** [https://play.google.com/store/apps/details?id=com.androirc AndroIRC]
 * Application Firefox OS :
 ** [https://marketplace.firefox.com/app/firesea-irc/ Firesea IRC] ([https://firefoxos.mozfr.org/post/2015/06/Firesea-IRC-un-client-simple-pour-Firefox-OS présentation])
 
