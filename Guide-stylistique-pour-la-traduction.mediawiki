@@ -1,6 +1,6 @@
 Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[http://www.frenchmozilla.fr/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
 
-Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l'on fait réellement.
+Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l’on fait réellement.
 
 == Règles typographiques ==
 
@@ -14,10 +14,6 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
-=== Cas particulier : Firefox pour Android ===
-
-Pour d’obscures raisons d’encodage, les apostrophes doivent être remplacées par le caractère « échappé » \u0027 mais seulement pour les fichiers qui se trouvent dans un répertoire android et se terminent par _strings.dtd 
-
 === Disposition clavier ===
 
 La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractères. L’apostrophe typographique s’obtenant par exemple avec le raccourci ''ALTGr + g''.
@@ -25,7 +21,7 @@ La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractè
 Si vous disposez d’un clavier QWERTY, nous recommandons l’usage de la disposition [http://fabi1cazenave.github.io/qwerty-lafayette/ Qwerty-Lafayette] qui permet une saisie plus rapide de l’ensemble des caractères pour respecter ces règles typographiques.
 
 == Impératif et formule de politesse ==
-La formule de politesse ''Please'' est souvent employée en anglais pour indiquer des instructions à l'utilisateur. Il est préférable de la traduire par un impératif comme dans l'exemple suivant :
+La formule de politesse ''Please'' est souvent employée en anglais pour indiquer des instructions à l’utilisateur. Il est préférable de la traduire par un impératif comme dans l’exemple suivant :
 
  Please enter your password
  Saisissez votre mot de passe
@@ -59,21 +55,21 @@ L’anglais emploie souvent des verbes et formes interrogatives dans les titres,
  Insertion de cellules
 
  What is an array
- Définition d'une matrice
+ Définition d’une matrice
 
 Les tournures interrogatives de la forme (How to) Comment exécuter une installation interactive sont à proscrire.
 
-Cette règle s’applique également à la traduction de titre de boites de dialogue, de menus, de groupes d’options et de palettes d'outils. 
+Cette règle s’applique également à la traduction de titre de boites de dialogue, de menus, de groupes d’options et de palettes d’outils. 
 
 == Traduction de la forme anglaise en -ing ==
-Cette forme est principalement rencontrée dans les titres de chapitres et paragraphes. Comme indiqué précédemment, il faut la traduire sous la forme d'un substantif.
+Cette forme est principalement rencontrée dans les titres de chapitres et paragraphes. Comme indiqué précédemment, il faut la traduire sous la forme d’un substantif.
 
  Adding and saving documents to folders
  Ajout et enregistrement de documents dans un dossier
 
-Note : nous n'avons pas toujours respecté la règle suivante.
+Note : nous n’avons pas toujours respecté la règle suivante.
 
-Notez également qu’il est inutile de rajouter l’expression « en cours » si le message anglais contient des points de suspension, le substantif sous-entend déjà l'action en question :
+Notez également qu’il est inutile de rajouter l’expression « en cours » si le message anglais contient des points de suspension, le substantif sous-entend déjà l’action en question :
 
  Loading images…
  Chargement des images…
@@ -81,32 +77,32 @@ Notez également qu’il est inutile de rajouter l’expression « en cours » s
 Les formules Chargement des images en cours… sont à proscrire.
 
 == Traduction d’exemples ==
-Les exemples, tels que les noms de personnes, les lieux, les événements, etc. doivent être traduits de manière appropriée et culturellement adaptée aux pays utilisant la langue cible. N’oubliez pas que dans notre cas il y en a plusieurs (France, Canada, Belgique, Maroc, Algérie, Suisse, etc.). En cas de doute sur la compréhensibilité d'un exemple par tous les francophones, renseignez-vous sur la liste de discussion. 
+Les exemples, tels que les noms de personnes, les lieux, les événements, etc. doivent être traduits de manière appropriée et culturellement adaptée aux pays utilisant la langue cible. N’oubliez pas que dans notre cas il y en a plusieurs (France, Canada, Belgique, Maroc, Algérie, Suisse, etc.). En cas de doute sur la compréhensibilité d’un exemple par tous les francophones, renseignez-vous sur la liste de discussion. 
 
 Les références aux personnes, lieux et événements existants sont à éviter.
  
 == Utilisation des temps ==
-Le recours à la voix passive est moins usuel en français qu’en anglais. D'une manière générale, lorsque la tournure à la voix passive comporte un complément d'agent, essayez de la remplacer par une tournure à la voix active : 
+Le recours à la voix passive est moins usuel en français qu’en anglais. D’une manière générale, lorsque la tournure à la voix passive comporte un complément d’agent, essayez de la remplacer par une tournure à la voix active : 
 
  The file can be accessed by all users.
  Tous les utilisateurs peuvent accéder au fichier.
 
-En anglais le futur est souvent employé pour exprimer un présent, il est donc nécessaire de le traduire par un présent en français sauf si l'action décrite s'inscrit véritablement dans le futur (ou pour des raisons de concordance des temps). 
+En anglais le futur est souvent employé pour exprimer un présent, il est donc nécessaire de le traduire par un présent en français sauf si l’action décrite s’inscrit véritablement dans le futur (ou pour des raisons de concordance des temps). 
 
  This chapter will describe the procedures to install a client/server system.
- Ce chapitre documente les procédures d'installation d'un système client/serveur.
+ Ce chapitre documente les procédures d’installation d’un système client/serveur.
 
-La formule anglaise « infinitif + all » doit être traduite « Tout + infinitif » en français. « Tout » est un adverbe de quantité qui se place avant l'infinitif qu'il accompagne : 
+La formule anglaise « infinitif + all » doit être traduite « Tout + infinitif » en français. « Tout » est un adverbe de quantité qui se place avant l’infinitif qu’il accompagne : 
 
  Select all
  Tout sélectionner
 
 Note : ne suivez pas le mauvais exemple des logiciels fournis avec Windows qui utilisent « Sélectionner tout ».
 
-== S'adresser à l'utilisateur : le genre neutre ==
-Lorsque vous vous adressez à l'utilisateur, n'oubliez pas qu'il n'est pas forcément de genre masculin. Comme il n'existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l'accord des adjectifs.
+== S’adresser à l’utilisateur : le genre neutre ==
+Lorsque vous vous adressez à l’utilisateur, n’oubliez pas qu’il n’est pas forcément de genre masculin. Comme il n’existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l’accord des adjectifs.
 
-La solution la plus bête (et la moins jolie) est d'adapter la terminaison entre parenthèses :
+La solution la plus bête (et la moins jolie) est d’adapter la terminaison entre parenthèses :
 
  You are now connected.
  Vous êtes à présent connecté(e).
@@ -125,7 +121,7 @@ Les formats de date et heure doivent être adaptés au français, à savoir :
 * la date au format jour (un ou deux chiffres) mois (en toute lettre, commençant par une minuscule) et année (4 chiffres) : le 14 février 1986, abrégé au format JJ/MM/AAAA : 14/02/1986 ;
 * les heures au format « hh:mm » sur 24 heures : 18:30.
 
-Lorsque vous rencontrez des dates au format strftime, par ex. « %a %d %b %Y », référez-vous à la documentation de strftime. Par exemple, « %a %d %b %Y » produit « Sun 10 Feb 2008 » en anglais et « dim 10 fév 2008 » en français, ce qui convient dans les deux cas. Par contre, il faut traduire « %I:%M %p » en « %H:%M » pour passer du format d'heure sur 12 heures (avec am/pm) au format 24h.
+Lorsque vous rencontrez des dates au format strftime, par ex. « %a %d %b %Y », référez-vous à la documentation de strftime. Par exemple, « %a %d %b %Y » produit « Sun 10 Feb 2008 » en anglais et « dim 10 fév 2008 » en français, ce qui convient dans les deux cas. Par contre, il faut traduire « %I:%M %p » en « %H:%M » pour passer du format d’heure sur 12 heures (avec am/pm) au format 24h.
 
 == Unités de mesure ==
 Les unités de mesures anglaises doivent être converties en unités du système international, sauf quelques exceptions comme la diagonale des moniteurs (en pouces). Par exemple :
@@ -133,4 +129,4 @@ Les unités de mesures anglaises doivent être converties en unités du système
  The monitor weights 74 lb.
  Le moniteur pèse 33,5 kg.
 
-De même en français la séparation entre la partie entière et la partie décimale d'un nombre s'effectue à l'aide une virgule, et la séparation en centaines, milliers, millions, etc. est marquée par une espace insécable.
+De même en français la séparation entre la partie entière et la partie décimale d’un nombre s’effectue à l’aide une virgule, et la séparation en centaines, milliers, millions, etc. est marquée par une espace insécable.
