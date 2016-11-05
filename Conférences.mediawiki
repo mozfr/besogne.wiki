@@ -216,7 +216,7 @@ Mini-conférence (20mn) pour faire découvrir l'accessibilité numérique et inv
 * Événement : Meetup Mozfr Paris juin 2013
 * Conférencière : [[User:Armony]]
 * Mots-clés : Mozilla, accessibilité
-* Support de présentation : Télécharger le [http://fr.slideshare.net/armonyaltinier/2013-0622conf-accessibilite diaporama sur Slideshare (PDF)] ou en [http://wiki.mozfr.org/images/0/0f/Diaporama_%C3%A9ditable_sur_l%27accessibilit%C3%A9_num%C3%A9rique.odp version éditable (ODP, 2,6 Mo)]
+* Support de présentation : Télécharger le [http://fr.slideshare.net/armonyaltinier/2013-0622conf-accessibilite diaporama sur Slideshare (PDF)]
 * Licence [http://creativecommons.org/licenses/by-sa/3.0/fr/ CC-BY-SA France 3.0] ou ultérieure
 
 === Rust ===
