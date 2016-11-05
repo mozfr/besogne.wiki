@@ -1,22 +1,22 @@
+Cette page devrait simplement pointer vers la documentation de Pontoon, mais celle-ci est en cours de révision https://developer.mozilla.org/fr/docs/Mozilla/Localization/Localizing_with_Pontoon
+
 ==Pontoon, qu'est-ce que c'est ?==
 Une plateforme en ligne de traduction (anglais vers autres langues) des pages Mozilla.
 
 ==Créer un compte pour Pontoon ==
-L'adresse à rejoindre est https://localize.mozilla.org/
+L'adresse à rejoindre est https://pontoon.mozilla.org/
 
 On choisit un nom d'utilisateur, une adresse courriel, un mot de passe. Puis on reçoit un courriel, un clic sur le lien et c'est terminé.
 Une fois le compte confirmé, on peut se connecter.
 
 == Choisir une tâche==
 On trouve deux manières de cibler le travail : 
-* par projet (partie de droite)
 * par locale (à gauche)
+* par projet (partie de droite)
 
 En choisissant le français, on voit  l'ensemble des projets qui ont des chaînes à traduire dans cette langue avec un résumé de l'avancement, un code couleur.
 
 L'avancement reflète le nombre de chaînes qui n'ont pas encore été validées par quelqu'un qui a les droits . 
-
-(Ont les droits au 15/08/2012 Frederic, Goofy, Benoit)
 
 Ensuite par projet il peut y avoir plusieurs fichiers
 
