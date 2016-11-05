@@ -35,7 +35,6 @@
 **👷Assistance👷**
 * [[Assistance]]
 * [[Contact Répondre aux mails]]
-* [[:Catégorie:Assistance]]
 
 **📢Communication📢**
 * [[Communication]]
