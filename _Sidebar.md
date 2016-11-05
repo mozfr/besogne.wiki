@@ -36,7 +36,7 @@
 * [[Assistance]]
 * [[Contact Répondre aux mails]]
 
-**📢Communication📢**
+**:loudspeaker: Communication :loudspeaker:**
 * [[Communication]]
 * [[Guide du débutant]]
 * [[Guide pratique du rédacteur]]
