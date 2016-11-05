@@ -14,6 +14,10 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
+=== Cas particulier : Firefox pour Android ===
+
+Pour d’obscures raisons d’encodage, les apostrophes doivent être remplacées par le caractère « échappé » \u0027 mais seulement pour les fichiers qui se trouvent dans un répertoire android et se terminent par _strings.dtd 
+
 === Disposition clavier ===
 
 La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractères. L’apostrophe typographique s’obtenant par exemple avec le raccourci ''ALTGr + g''.
