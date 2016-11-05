@@ -10,9 +10,13 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «», précédés d’une espace insécable.
 
+* Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
+
 * Pour l’ensemble des logiciels et la majorité des sites web, les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
 
-* Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
+=== Cas particulier : Firefox pour Android ===
+
+Pour d’obscures raisons d’encodage, et si des apostrophes droites doivent être utilisées, elles doivent être remplacées par le caractère « échappé » \u0027 mais seulement pour les fichiers qui se trouvent dans un répertoire android et se terminent par _strings.dtd 
 
 === Disposition clavier ===
 
