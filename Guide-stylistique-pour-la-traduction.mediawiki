@@ -1,5 +1,5 @@
 [[Catégorie:Traduction]]
-Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[http://www.frenchmozilla.fr/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla. La dernière version connue de ce document est celle de mai 2006 [http://www.webstrat.fr/sites/www.webstrat.fr/files/guide-localisation-sun.pdf].
+Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [[http://www.frenchmozilla.fr/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf]] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
 
 Pour commencer, j'ai repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l'on fait réellement.
 
