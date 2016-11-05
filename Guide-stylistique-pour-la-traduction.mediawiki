@@ -6,7 +6,7 @@ Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org
 
 De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Ces mêmes règles sont rappelées dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. L’espace justifiante étant simplement l’espace normale.
 
-* Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «», précédés d’une espace insécable.
+* Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «», précédés d’une espace insécable après le guillemet ouvrant et d'une autre avant le guillemet fermant.
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
