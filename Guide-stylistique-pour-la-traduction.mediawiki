@@ -2,7 +2,23 @@ Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typ
 
 Pour commencer, nous avons repris les mêmes conseils que sur [http://traduc.org/gnomefr/GuideStylistique gnomefr], ils seront progressivement adaptés à ce que l'on fait réellement.
 
-Vous pouvez également consulter le [https://github.com/mozfr/besogne/wiki/Typographie guide des règles typographiques que nous utilisons].
+== Règles typographiques ==
+
+De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Ces mêmes règles sont rappelées dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. L’espace justifiante étant simplement l’espace normale.
+
+* Excepté pour Firefox OS, nous n’utilisons pas l’espace fine insécable. Elle est alors remplacée par une espace insécable.
+
+* Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «», précédés d’une espace insécable.
+
+* Pour l’ensemble des logiciels, les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
+
+* Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
+
+=== Disposition clavier ===
+
+La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractères. L’apostrophe typographique s’obtenant par exemple avec le raccourci ''ALTGr + g''.
+
+Si vous disposez d’un clavier QWERTY, nous recommandons l’usage de la disposition [http://fabi1cazenave.github.io/qwerty-lafayette/ Qwerty-Lafayette] qui permet une saisie plus rapide de l’ensemble des caractères pour respecter ces règles typographiques.
 
 == Impératif et formule de politesse ==
 La formule de politesse ''Please'' est souvent employée en anglais pour indiquer des instructions à l'utilisateur. Il est préférable de la traduire par un impératif comme dans l'exemple suivant :
