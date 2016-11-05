@@ -12,7 +12,8 @@ Présentez-vous, faites-vous connaître !
 
 * Le plus sûr est de s'inscrire sur la [http://mozfr.org/liste liste de discussion MozFr] où ont lieu les échanges concernant les projets en cours. Dans votre premier message sur la liste, faites un petit coucou, présentez-vous succinctement et dites en quoi vous souhaitez/pouvez contribuer.
 * Pour les tâches ponctuelles et les discussions informelles nous vous donnons rendez-vous sur IRC : irc://irc.mozilla.org/frenchmoz . Pour les discussions liées à la traduction, nous utilisons ce canal : irc://irc.mozilla.org/l10n-fr . Pour accéder à ces canaux, utilisez [http://blog.frenchmozilla.org/index.php?category/Chatzilla Chatzilla], [https://www.mozilla.org/fr/thunderbird/ Thunderbird] ou [http://www.instantbird.com/ Instantbird], par exemple. Si vous ne souhaitez pas installer un client de messagerie instantanée, vous pouvez utiliser Mibbit en ligne. Allez sur [http://w.mibbit.com/?server=irc.mozilla.org&channel=%23frenchmoz cette page], choisissez un pseudo et cliquez sur ''Connect''.
-* [http://wiki.mozfr.org/IRC_et_la_communaut%C3%A9_francophone En savoir plus sur IRC et la communauté francophone].
+* [https://github.com/mozfr/besogne/wiki/IRC En savoir plus sur IRC et la communauté francophone].
+d] ou [http://www.instantbird.com/ Instantbird], par exemple. Si vous ne souhaitez pas installer un client de messagerie instantanée, vous pouvez utiliser Mibbit en ligne. Allez sur [http://w.mibbit.com/?server=irc.mozilla.org&channel=%23frenchmoz cette page], choisissez un pseudo et cliquez sur ''Connect''.
 
 == La traduction des logiciels : Firefox, Thunderbird, SeaMonkey… ==
 L'équipe Mozilla francophone est au point là-dessus, mais accueillera volontiers :
@@ -44,11 +45,12 @@ Trois catégories :
 # '''les sites dynamiques''' qui sont en réalité des applications web, en particulier [https://addons.mozilla.org/fr/firefox/ addons.mozilla.org] (AMO). Pour traduire ces sites, tout se passe sur [https://pontoon.mozilla.org/fr Pontoon], ce qui permet à chacun de contribuer, même de façon minime, même si vous débutez. Pas d'autorisation à demander, il suffit de créer un compte sur [https://pontoon.mozilla.org/fr Pontoon]. Vos traductions seront alors marquées comme « suggestions » et seront relues et validées par les contributeurs réguliers (voir ci après « qui fait quoi »). N’hésitez pas à indiquer sur le canal IRC [irc://irc.mozilla.org/l10n-fr l10n-fr] que vous avez ajouté des suggestions afin de s’assurer qu’elles soient bien relues.
 
 # '''www.mozilla.org''' qui est essentiellement un ensemble de pages HTML statiques. La traduction de ce site comporte de nombreuses spécificités (travail par page, format .lang, mise en production quasi immédiate, volume de chaînes très faible mais aussi délais très courts, importance cruciale de ces traductions car les pages de téléchargements de tous les logiciels sont sur ce site, volume de visite annuel énorme, 3 milliards de visiteurs du site en 2013). Contactez Théo et Pascal sur [[IRC]] sur le canal #l10n-fr pour participer à la traduction.
-* IMPORTANT : toutes les contributions sur ces tâches sont les bienvenues. Généralement, lorsque le contenu est volumineux et demande plusieurs passes pour l’harmoniser, nous ouvrons des « pads ». Nous envoyons généralement un message sur la liste MozFr pour signaler l'ouverture d'un nouveau pad.
+* IMPORTANT : toutes les contributions sur ces tâches sont les bienvenues. Généralement, lorsque le contenu est volumineux et demande plusieurs passes pour l’harmoniser, nous ouvrons des « pads ». Il s'agit de "brouillons" collaboratifs en ligne et en temps réel très utiles pour un travail en commuin de premier jet. Notez qu'ils sont ouverts à tous, traducteurs confirmés ou non, que vous souhaitiez traduire un document entier ou rectifier une simple coquille.
+ Nous envoyons généralement un message sur la liste MozFr pour signaler l'ouverture d'un nouveau pad.
 
 == Quels outils pour tout cela ? ==
 * Git, HTML, éditeur de texte, ça vous parle ?
-Git c'est comme du FTP mais pour du travail collaboratif, le principal avantage c'est que ça garde un historique des changements que vous faites sur un fichier, donc ça permet de revenir en arrière.
+Git c'est comme du FTP mais pour du travail collaboratif, le principal avantage c'est que ça garde un historique des changements que vous faites sur un fichier, donc ça permet de revenir en ar* [http://wiki.mozfr.org/Firefox%26Vous Firefox + Vous] : Jean-Bernard Marcon, Pierre-Louis Augey, Alizée Aubertin se chargent de « finaliser », mais tout le monde est chaque mois invité à participer sur un pad ouvert à tous.rière.
 On utilise souvent Git et la plateforme GitHub pour les sites web. Pour vous permettre de vous initier à l'usage de Git, vous pouvez [https://github.com/mozilla-l10n/git-migration-faq consulter ce petit guide].
 
 * Un ''bon'' éditeur de texte vous sera souvent nécessaire car traduire en local pour envoyer en ligne est une précaution parfois utile compte tenu des limites de fiabilité des plateformes de traduction en ligne. Chacun a sa préférence, mais veillez à ce qu'il gère par défaut l'UTF-8 sans BOM. Au choix : [http://notepad-plus-plus.org/fr/ Notepad++] (sous Windows), [http://www.geany.org/ Geany] ou Scite (sous Gnu/Linux et Windows), etc.
@@ -58,15 +60,13 @@ On utilise souvent Git et la plateforme GitHub pour les sites web. Pour vous per
 
 == Qui fait quoi et avec quel outil ? ==
 * Firefox, Thunderbird, Seamonkey, Calendar, Firefox OS, Firefox pour Android… : Benoit Leseul alias Benoit sur IRC et Théo Chevalier alias tchevalier. Utilise Mercurial. Nécessite un accès au dépôt Mercurial. Il faut obtenir un accès spécial  en s'engageant auprès de Mozilla sur un document papier (il paraît qu'il faut signer de son sang).
-* Chatzilla : Alexandre Lissy alias gerard-majax sur IRC. Utilise git/svn.
-* Pages d'AMO : Alexandre Lissy alias gerard-majax. Utilise git/SVN. Il existe une version sur Verbatim mais elle n'est que rarement à jour, donc attention. Demander à Alexandre quel est le travail en cours.
+* Pages d'AMO : Alexandre Lissy alias gerard-majax. Utilise git/SVN. Demander à Alexandre quel est le travail en cours.
 * Pages de SUMO (documentation pour l'aide aux utilisateurs). Scoobidiver s'en occupait jusqu'à présent mais a jeté l'éponge. Jean-Bernard Marcon alias Goofy est réviseur. Pour contribuer, commencer par cette page https://support.mozilla.org/fr/kb/traduire-aide-firefox. Le besoin est quasi permanent
 * Extensions sur BabelZilla : Jean-Bernard Marcon alias Goofy. Utilise le WTS de BabelZilla. C'est ici [http://www.babelzilla.org BabelZilla]. Pour s'inscrire, il faut un mail valide. On traduit toujours de l'anglais vers le français. Il existe un [http://babelwiki.babelzilla.org/index.php?title=Quick_Starting_Guide_for_the_extension_translator guide du traducteur débutant sur BabelZilla], en anglais.
 * Pages mozilla.org : demandes effectuées par Pascal Chevrel alias pascalc, pas de référent, traduction collaborative ponctuelle suivant demande. Utilisation d'un pad et de Bugzilla. Pour savoir quelles sont les tâches à effectuer, il faut suivre le [http://l10n.mozilla-community.org/webdashboard/?locale=fr web dashboard]. La plupart du temps le travail collaboratif initial est :
 ** annoncé de façon rapide et informelle sur IRC ;
 ** diffusé sur la [http://www.mozfr.org/liste liste mozfr] ;
 ** réalisé par tous ceux qui le souhaitent sur un pad dont l'adresse est de type https://public.etherpad-mozilla.org/p/… ;
-* [http://wiki.mozfr.org/Firefox%26Vous Firefox + Vous] : Jean-Bernard Marcon, Pierre-Louis Augey, Alizée Aubertin se chargent de « finaliser », mais tout le monde est chaque mois invité à participer sur un pad ouvert à tous.
 * les pages de MDN :  sur IRC contacter teoli, jeremie (Jérémie Patonnier) ou [[Utilisateur:Sphinx_Knight|Sphinx (Julien G)]]
 
 == Quelles sont les traductions à faire ou en cours ? ==
