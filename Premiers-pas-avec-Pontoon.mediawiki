@@ -1,7 +1,7 @@
-==Verbatim, qu'est-ce que c'est ?==
+==Pontoon, qu'est-ce que c'est ?==
 Une plateforme en ligne de traduction (anglais vers autres langues) des pages Mozilla.
 
-==Créer un compte pour Verbatim ==
+==Créer un compte pour Pontoon ==
 L'adresse à rejoindre est https://localize.mozilla.org/
 
 On choisit un nom d'utilisateur, une adresse courriel, un mot de passe. Puis on reçoit un courriel, un clic sur le lien et c'est terminé.
@@ -35,7 +35,5 @@ On peut suggérer une chaîne corrigée/complétée si celles qui existent ne fo
 
 Pour aller rapidement d'une chaîne non traduite ou non validée à la suivante, il faut cliquer sur le lien indiquant le nombre de mots à examiner dans la colonne Résumé à droite du fichier .po à traduire. Ensuite, on navigue entre ces chaînes en utilisant les boutons ''Précédent'' ou ''Suivant''
 
-==Aller plus loin avec Verbatim==
+==Aller plus loin avec Pontoon==
 Il est possible de traduire localement des fichiers .po entiers (utilisez PoEdit par exemple), on les télécharge puis renvoie en ligne grâce à l'interface.
-
-[[Catégorie:Traduction]]
