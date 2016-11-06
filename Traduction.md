@@ -2,8 +2,8 @@
 <table border="2">
   <tr>
     <td bgcolor="#E9FFE5">Cette page et ce site sont consacrés à la traduction vers le français. 
-* Si vous souhaitez plutôt traduire vers une autre langue, suivez [les instructions sur MozillaWiki](https://wiki.mozilla.org/L10n:Contribute) (en anglais) pour créer ou rejoindre une équipe existante. 
-* Si l'anglais n'est pas votre fort mais que vous voulez traduire depuis le français vers votre langue, n’hésitez pas à nous contacter.</td>
+<ul><li> Si vous souhaitez plutôt traduire vers une autre langue, suivez <a href="https://wiki.mozilla.org/L10n:Contribute">les instructions sur MozillaWiki</a> (en anglais) pour créer ou rejoindre une équipe existante.</li>
+<li>Si l'anglais n'est pas votre fort mais que vous voulez traduire depuis le français vers votre langue, n’hésitez pas à nous contacter.</li></ul></td>
   </tr>
 </table>
 ### Contacter l'équipe
