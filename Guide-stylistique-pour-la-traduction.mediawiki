@@ -1,4 +1,4 @@
-Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français'' [https://web.archive.org/web/20160821182818/http://frenchmozilla.org/FTP/TEMP/guide_stylistique_December05.pdf Télécharger le Guide de Sun Microsystems en .pdf] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
+Ce document reprend des conseils provenant du chapitre ''Style, grammaire et typographie'' du ''Guide stylistique pour le français''. Vous pouvez [https://web.archive.org/web/20160821182818/http://frenchmozilla.org/FTP/TEMP/guide_stylistique_December05.pdf télécharger le Guide de Sun Microsystems en .pdf] (décembre 2005, révision E), ainsi que les conventions propres à FrenchMozilla.
 
 Pour commencer, nous avons repris les recommandations de [http://traduc.org/gnomefr/GuideStylistique gnomefr], qui seront progressivement adaptées à ce que nous faisons réellement.
 
