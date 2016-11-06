@@ -32,8 +32,6 @@ Pour savoir ce qui se passe dans la tête des développeurs et que la modificati
 
 (Pour une version beta, remplacer aurora par beta.)
 
-; Pour Firefox OS master : https://hg.mozilla.org/gaia-l10n/en-US
-
 Le champ de recherche se trouve en haut à droite. Y coller le nom du fichier et frapper violemment sur Entrée. Identifier le premier résultat de la liste et cliquer sur "diff". (Il peut être nécessaire de remonter plusieurs changements en arrière si on a laissé un peu les choses filer ou que plusieurs modifications ont eu lieu le même jour).
 
 === Téléchargement ou mise à jour des fichiers de la traduction ===
@@ -77,15 +75,6 @@ Voici où peuvent être suivies les mises à jour :
 ; pour aurora : http://hg.mozilla.org/releases/l10n/mozilla-aurora/fr/
 ; pour beta : http://hg.mozilla.org/releases/l10n/mozilla-beta/fr/
 ; pour release : http://hg.mozilla.org/releases/l10n/mozilla-release/fr/
-
-(beta et release ne devraient presque jamais être modifiés, ils sont listés ici juste pour référence).
-
-== Validation ==
-Lorsqu'une version aurora ou beta est verte (et idéalement qu'elle a été testée sous toutes les plateformes), il peut être utile de la valider. La page de l'équipe indique probablement qu'une validation est suggérée et il est temps de faire un ''sign-off''. Cela indique que la traduction courante est prête et peut être utilisée pour produire des versions beta et finales distribuées à des millions d'utilisateurs. Si l'on oublie cette opération, ils recevront les nouvelles chaînes en anglais et ne pourront offrir aucun retour utile.
-
-== Faire attention aux dates pour la validation des versions beta ==
-{{Boite important|Les ''signs-off'' pour le canal beta sont très importants et doivent respecter un calendrier très strict. Passé la date limite, il vous sera impossible de faire valider des chaînes et vous pouvez vous retrouver avec dans chaînes non traduites dans la version finale, alors que vous les avez probablement déjà traduites depuis bien longtemps.
-Les ''signs-off'' doivent absolument être effectués avant les dates de '''l10n freeze for release''' indiquées sur cet [https://www.google.com/calendar/embed?src=bW96aWxsYS5jb21fZGJxODRhbnI5aTh0Y25taGFiYXRzdHY1Y29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ agenda].}}
 
 == Mode difficile : migrer de central vers aurora ==
 Toutes les [https://wiki.mozilla.org/RapidRelease/Calendar 6 semaines], selon le [https://wiki.mozilla.org/Releases#Upcoming_Releases cycle de développement de Mozilla], les changements apportés sur l10n-central doivent être portés vers aurora. On le remarque très vite parce que tout ce qui concerne aurora devient rouge avec de nombreuses chaînes manquantes. Pas de panique, c'est normal.
