@@ -83,6 +83,9 @@ Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 
 17 oct. 2016 : De meilleurs marque-pages par défaut pour Firefox Nightly : Better default bookmarks for Nightly, Pascal Chevrel, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/better-default-bookmarks-for-nightly/
 
+7 nov. 20106 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
+Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
+
 ## Firefox 53
 
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
