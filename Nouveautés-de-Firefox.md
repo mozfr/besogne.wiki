@@ -27,6 +27,7 @@ Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog https:
 
 3 nov. 2016 : Un démarrage et une fermeture plus rapides avec des modules présents : Faster Firefox startup &amp; shutdown with add-ons present, Nicholas Nethercote https://blog.mozilla.org/nnethercote/2016/11/03/faster-firefox-startup-shutdown-with-add-ons-present/
 
+12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html
 
 ## Firefox 51
 
