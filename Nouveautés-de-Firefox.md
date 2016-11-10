@@ -90,6 +90,10 @@ Simulate slow connections with the network throttling tool, Soledad Penadés, Fi
 
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
 
+10 nov. 2016 : Faire respecter la sécurité des contenus par défaut dans Firefox (centralisation des contrôles dans Necko)  
+Enforcing Content Security By Default within Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/11/10/enforcing-content-security-by-default-within-firefox/
+> For an in-depth description of our implementation, which will be fully enforced within Firefox (v. 53)…
+
 ## Test Pilot
 
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
