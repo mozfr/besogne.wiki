@@ -131,4 +131,7 @@ Les unités de mesures anglaises doivent être converties en unités du système
  The monitor weights 74 lb.
  Le moniteur pèse 33,5 kg.
 
-De même en français la séparation entre la partie entière et la partie décimale d’un nombre s’effectue à l’aide une virgule, et la séparation en centaines, milliers, millions, etc. est marquée par une espace insécable.
+De même en français la séparation entre la partie entière et la partie décimale d’un nombre s’effectue à l’aide d’une virgule, et la séparation en centaines, milliers, millions, etc. est marquée par une espace insécable.
+
+== Divers ==
+Nous utilisons l’orthographe réformée pour « évènement » (et non « événement »)
