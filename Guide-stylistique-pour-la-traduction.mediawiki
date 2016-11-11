@@ -134,4 +134,6 @@ Les unités de mesures anglaises doivent être converties en unités du système
 De même en français la séparation entre la partie entière et la partie décimale d’un nombre s’effectue à l’aide d’une virgule, et la séparation en centaines, milliers, millions, etc. est marquée par une espace insécable.
 
 == Divers ==
-Nous utilisons l’orthographe réformée pour « évènement » (et non « événement »)
+'''Évènement''' : nous utilisons l’orthographe réformée pour « évènement » (et non « événement »).
+
+'''Web vs. web''' : lorsque web est utilisé comme un adjectif, il ne prend pas de majuscule. Lorsqu’il est utilisé comme un nom, il prend une majuscule. Ainsi, on écrira « le Web, du Web… » et « page web, site web, console web… ».
