@@ -94,6 +94,9 @@ Simulate slow connections with the network throttling tool, Soledad Penadés, Fi
 Enforcing Content Security By Default within Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/11/10/enforcing-content-security-by-default-within-firefox/
 > For an in-depth description of our implementation, which will be fully enforced within Firefox (v. 53)…
 
+Bugzilla@Mozilla : Bug 1305453 – Prevent non-esr stand alone installers from installing on XP/Vista (Fx53 and up) https://bugzilla.mozilla.org/show_bug.cgi?id=1305453
+> We plan to eol XP/Vista by first moving those users out to ESR 52. Once 52 merges to aurora, we should land changes to the stand alone installer to prevent install by XP and Vista users. Initially there shouldn't be an issue with running but eventually we'll import a system dependency that will break browser startup.
+
 ## Test Pilot
 
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
