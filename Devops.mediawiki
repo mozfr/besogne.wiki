@@ -1,7 +1,7 @@
 === Devops ===
 * addons et applications Mozilla
 * développement web
-* outils maison, ex. [http://www.frenchmozilla.org/transvision/ Transvision (glossaire)]
+* outils maison, ex. [https://transvision.mozfr.org/ Transvision (glossaire)]
 * adminsys (ex. de mozfr.org)
 * …
 ====Ressource pour contribuer à Mozilla====
