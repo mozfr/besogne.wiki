@@ -1,19 +1,17 @@
 Voici la procédure habituellement utilisée pour mettre à jour la traduction des produits Mozilla.
 
 == Contexte ==
-Traditionnellement, l'équipe FrenchMozilla traduit les produits à la source et le plus tôt possible. Cela signifie que nous essayons de traduire chaque version dès sa phase ''nightly'' sans attendre son passage en ''aurora'' ou ''beta''. Cela permet de travailler par petites touches selon les disponibilités de chacun et de ne pas stresser à l'approche d'une sortie importante.
+Traditionnellement, l'équipe MozFr traduit les logiciels à la source et le plus tôt possible. Cela signifie que nous essayons de traduire chaque version dès sa phase ''nightly'' sans attendre son passage en ''aurora'' ou ''beta''. Cela permet de travailler par petites touches selon les disponibilités de chacun et de ne pas stresser à l'approche d'une sortie importante.
 
 Nous n'utilisons pas vraiment d'outils en ligne spécifiques à la traduction (sauf le glossaire [http://transvision.mozfr.org/?locale=fr Transvision] bien entendu), mais plutôt des éditeurs de texte et la ligne de commande.
 
 == Procédure de mise à jour ==
 === Identification de la tâche à réaliser ===
-Pour savoir ce qu'il y a à traduire, le plus important est de surveiller la [https://l10n.mozilla.org/teams/fr page de l'équipe] ou le [https://l10n.mozilla.org/shipping/dashboard?locale=fr Dashboard]. Les deux reprennent les mêmes informations présentées différemment.
+Pour savoir ce qu'il y a à traduire, le plus important est de surveiller le [https://l10n.mozilla.org/teams/fr tableau de bord pour le français].
 
-Lorsque de nouvelles chaînes sont ajoutées en anglais, un script de comparaison le signale automatiquement sous la forme d'une mention ''missing'' en rouge dans la colonne ''Translation status'' (ou d'une case rouge sur le dashboard) pour le ''Tree'' correspondant. Il s'agit d'une combinaison d'un logiciel et d'une étape de développement (par exemple : Firefox Aurora, Thunderbird Beta, SeaMonkey Central, etc.)
+Lorsque de nouvelles chaînes sont ajoutées en anglais, un script de comparaison le signale automatiquement sous la forme d'une mention ''xx missing'' en rouge pour le ''Tree'' correspondant. Il s'agit d'une combinaison d'un logiciel et d'une étape de développement (par exemple : Firefox Aurora, Thunderbird Beta, SeaMonkey Central, etc.)
 
 Les cases qui correspondent à la phase ''nightly'' sont celles qui se terminent par "Central". Ce sont celles sur lesquelles on travaille le plus souvent puisque c'est là que se fait le développement de nouvelles fonctionnalités. Plus rarement, certains changements apparaissent en phase ''aurora'', et les versions beta devraient rester tout le temps dans le vert.
-
-[[Image:Aurora_6_missing.png|thumb|alt=fx_aurora - 6 missing|center|upright=2.5|Exemple : 6 chaînes sont manquantes pour Firefox Aurora]]
 
 Si une mention ''missing'' apparait sur la page de l'équipe, cliquer dessus pour arriver sur la page de comparaison (lettre "C" (=comparaison) dans la colonne Stats du Dashboard).
 
@@ -43,8 +41,6 @@ Par exemple :
 Pour la manière de créer ses clés et de les utiliser sous différents OS, voir les articles suivants :
 * [[Utilisation de Mercurial avec SSH sous Linux]]
 * [[Utilisation de Mercurial avec SSH sous Windows]] 
-
-'''TODO''' : Récupérer les informations pertinentes de [http://wiki.frenchmozilla.org/index.php/Mercurial]
 
 Si on a déjà une copie de travail locale, on peut juste faire un ''pull -u''.
 
