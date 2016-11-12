@@ -10,17 +10,17 @@
 Présentez-vous, faites-vous connaître !
 
 * Le plus sûr est de s'inscrire sur la [liste de discussion MozFr](http://mozfr.org/liste) où ont lieu les échanges concernant les projets en cours. Dans votre premier message sur la liste, faites un petit coucou, présentez-vous succinctement et dites en quoi vous souhaitez/pouvez contribuer.
-* Pour les tâches ponctuelles et les discussions informelles nous vous donnons rendez-vous sur IRC : irc://irc.mozilla.org/frenchmoz . Pour les discussions liées à la traduction, nous utilisons ce canal : irc://irc.mozilla.org/l10n-fr . Pour accéder à ces canaux, utilisez [Chatzilla](http://chatzilla.hacksrus.com/intro), [Thunderbird](https://www.mozilla.org/fr/thunderbird/) ou [Instantbird](http://www.instantbird.com/), par exemple. Si vous ne souhaitez pas installer un client de messagerie instantanée, vous pouvez utiliser Mibbit en ligne. Allez sur [cette page](http://w.mibbit.com/?server=irc.mozilla.org&channel=%23frenchmoz), choisissez un pseudo et cliquez sur _Connect_.
+* Pour les tâches ponctuelles et les discussions informelles nous vous donnons rendez-vous sur IRC : irc://irc.mozilla.org/frenchmoz . Pour les discussions liées à la traduction, nous utilisons ce canal : irc://irc.mozilla.org/l10n-fr . Pour accéder à ces canaux, utilisez [Chatzilla](http://chatzilla.hacksrus.com/intro), [Thunderbird](https://www.mozilla.org/fr/thunderbird/) ou [Instantbird](http://www.instantbird.com/), par exemple. Si vous ne souhaitez pas installer un client de messagerie instantanée, vous pouvez utiliser Mibbit en ligne. Allez sur [cette page](http://w.mibbit.com/?server=irc.mozilla.org&channel=%23l10n-fr), choisissez un pseudo et cliquez sur _Connect_.
 * [En savoir plus sur IRC et la communauté francophone](IRC)
 
 ### La traduction des logiciels : Firefox, Thunderbird, SeaMonkey…
 L'équipe Mozilla francophone est au point là-dessus, mais accueillera volontiers :
 
-* un contributeur de haut niveau pouvant à la fois disposer de compétences techniques (connaissance du Mercurial en particulier) et de compétences linguistiques : pouvoir communiquer en anglais sur les listes de diffusion de Mozilla et disposer d'un bon niveau de langue française pour assurer les traductions de la meilleure qualité possible.
+* un contributeur de haut niveau pouvant à la fois disposer de compétences techniques (connaissance de Mercurial en particulier) et de compétences linguistiques : pouvoir communiquer en anglais sur les listes de diffusion de Mozilla et disposer d'un bon niveau de langue française pour assurer les traductions de la meilleure qualité possible.
 * des [rapports de bogues de traduction](https://github.com/mozfr/besogne/issues) ;
-* des rapports de test de versions bêta. 
+* des rapports de test de versions bêta ou alpha. 
 
-Les référents sont Benoit, Théo Chevalier/tchevalier et Pascal Chevrel/pascalc.
+Les référents sont [Benoit](https://mozillians.org/u/benoit/), [Théo Chevalier](https://mozillians.org/u/tchevalier/) et [Pascal Chevrel](https://mozillians.org/u/pascalc/).
 
 La traduction des logiciels se fait via [Mercurial](https://fr.wikipedia.org/wiki/Mercurial), un système de contrôle de versions décentralisé utilisé pour gérer le code source de tous les produits Mozilla. La pratique d'un certain nombre de rituels occultes, pouvant impliquer l'utilisation d'instruments diaboliques aujourd'hui méconnus tels que le fax, est nécessaire pour y obtenir un accès en écriture. Mais une fois que c'est fait, il suffit de suivre cette procédure de [[mise à jour de la traduction des produits Mozilla]].
 
