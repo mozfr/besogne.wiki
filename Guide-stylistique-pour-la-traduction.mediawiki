@@ -4,7 +4,7 @@ Pour commencer, nous avons repris les recommandations de [http://traduc.org/gnom
 
 == Règles typographiques ==
 
-De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. L’espace justifiante étant simplement l’espace normale.
+De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. Notez que l’espace justifiante est simplement l’espace normale.
 
 * Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «». La règle impose d’utiliser une espace insécable après les guillemets ouvrants et avant les guillemets fermants.
 
