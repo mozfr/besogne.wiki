@@ -6,7 +6,9 @@ Cette page du groupe de travail [[Communication]] sert à recenser les nouveaut�
 | Version | Notes finales | Notes bêta | Notes Aurora | Notes développeurs | Compatibilité des sites | Compatibilité des modules |
 |---------| ------------- | ---------- | ------------ | ------------------ | ----------------------- | --------------- |
 | 50 Desktop | 15 nov. 2016  | [27 sept. 2016](https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/) | [5 août 2016](https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/) |  [50 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/50 "Firefox 50 for developers – Mozilla – MDN")  | [50](https://www.fxsitecompat.com/en-CA/versions/50/ "Firefox 50 Site Compatibility – Firefox Site Compatibility") | [1er sept. 2016](https://blog.mozilla.org/addons/2016/09/01/compatibility-for-firefox-50/ "Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog") |
-| 50 Android | 15 nov. 2016 | [27 sept. 2016](https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/) | [5 août 2016](https://www.mozilla.org/en-US/firefox/android/50.0a2/releasenotes/) |  |  |   |
+| 50 Android | 15 nov. 2016 | [27 sept. 2016](https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/) | [5 août 2016](https://www.mozilla.org/en-US/firefox/android/50.0a2/releasenotes/) |  |  |  |
+| 51 Desktop | 23 janv. 2017  | [X nov. 2016](https://www.mozilla.org/en-US/firefox/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/) |  [51 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/51 "Firefox 51 for developers – Mozilla – MDN")  | [51](https://www.fxsitecompat.com/en-CA/versions/51/ "Firefox 51 Site Compatibility – Firefox Site Compatibility") | [13 oct. 2016](https://blog.mozilla.org/addons/2016/10/13/compatibility-for-firefox-51/ "Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog") |
+| 51 Android | 23 janv. 2017 | [X nov. 2016](https://www.mozilla.org/en-US/firefox/android/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/android/51.0a2/releasenotes/) |  |  |  |
 
 
 ## Firefox 50
