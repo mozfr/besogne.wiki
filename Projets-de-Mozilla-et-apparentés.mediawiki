@@ -1,6 +1,6 @@
 
-* https://www.mozilla.org/en-US/products/
-* https://www.mozilla.org/en-US/projects/mozilla-based/
+* https://www.mozilla.org/products/
+* https://www.mozilla.org/projects/mozilla-based/
 
 == Projets de Mozilla ==
 
