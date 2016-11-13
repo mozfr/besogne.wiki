@@ -17,6 +17,8 @@ Sommaire : [Firefox 50](#firefox-50) | [Firefox 51](#firefox-51) | [Firefox 52](
  
 Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
 
+11 nov. 2016 : Firefox 50 new contributors, Josh Matthews, about:community https://blog.mozilla.org/community/2016/11/11/firefox-50-new-contributors/
+
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
