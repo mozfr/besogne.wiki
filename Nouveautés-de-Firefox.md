@@ -2,15 +2,18 @@ Cette page du groupe de travail [[Communication]] sert à recenser les nouveaut�
 
 [Firefox 50](#firefox-50) | [Firefox 51](#firefox-51) | [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Test Pilot](#test-pilot)
 
+
+| Version | Notes finales | Notes bêta | Notes Aurora | Notes développeurs | Compatibilité des sites | Compatibilité des modules |
+|---------| ------------- | ---------- | ------------ | ------------------ | ----------------------- | --------------- |
+| 50 Desktop | 15 nov. 2016  | [27 sept. 2016](https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/) | [5 août 2016](https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/) |  [50 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/50 "Firefox 50 for developers – Mozilla – MDN")  | [50](https://www.fxsitecompat.com/en-CA/versions/50/ "Firefox 50 Site Compatibility – Firefox Site Compatibility") | [1er sept. 2016](https://blog.mozilla.org/addons/2016/09/01/compatibility-for-firefox-50/ "Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog") |
+| 50 Android | 15 nov. 2016 | [27 sept. 2016](https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/) | [5 août 2016](https://www.mozilla.org/en-US/firefox/android/50.0a2/releasenotes/) |  |  |   |
+
+
 ## Firefox 50
 
-(Aurora DevEd depuis le 5/8/2016, bêta depuis le 27/9/2016, sortie prévue le 8/11/2016)  
-https://www.mozilla.org/en-US/firefox/50.0beta/releasenotes/  
-https://www.mozilla.org/en-US/firefox/android/50.0beta/releasenotes/  
-Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/  
-Firefox 50 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/50/  
-https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/  
-Add-on Compatibility for Firefox 50 (1er sept. 2016) Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/01/compatibility-for-firefox-50/
+(Aurora DevEd depuis le 5/8/2016, bêta depuis le 27/9/2016, sortie prévue le 15/11/2016)
+ 
+Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
 
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
 
