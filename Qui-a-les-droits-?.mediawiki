@@ -26,12 +26,8 @@ Pour obtenir un compte, demandez à l'une des personnes suivantes :
 * Gestion du nom de domaine, du serveur, du mail, etc.
 ** Vivien
 
-== Les pads « frenchmoz »==
-Par définition les pads publics ne demandent aucun droit d'accès. Si un pad "privé" vous demande des identifiants, la procédure est automatisée, d'un clic vous pouvez les demander et d'un clic Goofy vous ouvre les droits (il suffit d'un mail valide associé au pseudo). Ugh.
-Les admins du blog qui peuvent nettoyer des pads inutiles et autres opérations de gestion sont :
-
-* Goofy
-* Claire
+== piwik.mozfr.org ==
+Pour obtenir un compte, demandez à l’une des personnes suivantes :
 * tchevalier
-* Alice
-* BenoitL
+* pascalc
+* Anthony
