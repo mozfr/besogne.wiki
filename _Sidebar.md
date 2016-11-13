@@ -14,6 +14,7 @@
 **:calendar: Événements :calendar:**
 * [[Actualités]]
 * [[Mercredi Doc]]
+* [Locasprint](https://mozfr.org/locasprint/)
 * [[Apero petits nouveaux]]
 * [[TupperVim]]
 * [[Premier Samedi du Libre]]
