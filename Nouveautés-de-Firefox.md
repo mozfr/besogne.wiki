@@ -10,6 +10,7 @@ Sommaire : [Firefox 50](#firefox-50) | [Firefox 51](#firefox-51) | [Firefox 52](
 | 51 Desktop | 23 janv. 2017  | [X nov. 2016](https://www.mozilla.org/en-US/firefox/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/) |  [51 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/51 "Firefox 51 for developers – Mozilla – MDN")  | [51](https://www.fxsitecompat.com/en-CA/versions/51/ "Firefox 51 Site Compatibility – Firefox Site Compatibility") | [13 oct. 2016](https://blog.mozilla.org/addons/2016/10/13/compatibility-for-firefox-51/ "Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog") |
 | 51 Android | 23 janv. 2017 | [X nov. 2016](https://www.mozilla.org/en-US/firefox/android/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/android/51.0a2/releasenotes/) |  |  |  |
 
+~~nouveauté traitée dans le brouillon du futur article~~
 
 ## Firefox 50
 
