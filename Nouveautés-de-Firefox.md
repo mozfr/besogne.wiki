@@ -39,6 +39,8 @@ Test : http://http-password.badssl.com/
 
 12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html
 
+Bugzilla@Mozilla : Bug 1282410 – Using external app to open unsupported type media https://bugzilla.mozilla.org/show_bug.cgi?id=1282410
+
 ## Firefox 51
 
 (Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
