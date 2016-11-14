@@ -10,7 +10,7 @@ Sommaire : [Firefox 50](#firefox-50) | [Firefox 51](#firefox-51) | [Firefox 52](
 | 51 Desktop | 23 janv. 2017  | [X nov. 2016](https://www.mozilla.org/en-US/firefox/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/50.0a2/releasenotes/) |  [51 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/51 "Firefox 51 for developers – Mozilla – MDN")  | [51](https://www.fxsitecompat.com/en-CA/versions/51/ "Firefox 51 Site Compatibility – Firefox Site Compatibility") | [13 oct. 2016](https://blog.mozilla.org/addons/2016/10/13/compatibility-for-firefox-51/ "Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog") |
 | 51 Android | 23 janv. 2017 | [X nov. 2016](https://www.mozilla.org/en-US/firefox/android/51.0beta/releasenotes/) | [24 sept. 2016](https://www.mozilla.org/en-US/firefox/android/51.0a2/releasenotes/) |  |  |  |
 
-~~nouveauté traitée dans le brouillon du futur article~~
+Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
 ## Firefox 50
 
@@ -25,6 +25,7 @@ Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox 
 Test : http://http-password.badssl.com/  
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
 
+À vérifier, a priori ne sera pas dans Fx50  
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
 25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/
@@ -40,7 +41,7 @@ Test : http://http-password.badssl.com/
 
 12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html
 
-Bugzilla@Mozilla : Bug 1282410 – Using external app to open unsupported type media https://bugzilla.mozilla.org/show_bug.cgi?id=1282410
+~~Bugzilla@Mozilla : Bug 1282410 – Using external app to open unsupported type media https://bugzilla.mozilla.org/show_bug.cgi?id=1282410~~
 
 ## Firefox 51
 
