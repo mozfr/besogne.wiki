@@ -101,6 +101,8 @@ Simulate slow connections with the network throttling tool, Soledad Penadés, Fi
 
 ## Firefox 53
 
+(En Nightly depuis le 15/11/2016)
+
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
 
 10 nov. 2016 : Faire respecter la sécurité des contenus par défaut dans Firefox (centralisation des contrôles dans Necko)  
