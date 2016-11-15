@@ -28,11 +28,10 @@ Test : http://http-password.badssl.com/
 À vérifier, a priori ne sera pas dans Fx50  
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
-~~25 août 2016 : WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/~~
+~~25 août 2016 : Des nouvelles des WebExtensions dans Firefox 50  
+WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/~~
 
-26 août 2016 : Réduire les risques d'attaque par confusion de type MIME dans Firefox : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/
-
-28 août 2016 : Des nouvelles des WebExtensions dans Firefox 50 https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/ Andy McKay blog add-ons
+~~26 août 2016 : Réduire les risques d'attaque par confusion de type MIME dans Firefox : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/~~
 
 6 août 2016 : Le certificat racine de Let's Encrypt sera reconnu par Firefox dès la version 50, David Legrand, Nextinpact http://www.nextinpact.com/news/100908-le-certificat-racine-lets-encrypt-sera-reconnu-par-firefox-des-version-50.htm  
 5 août 2016 : Let's Encrypt Root to be Trusted by Mozilla, Josh Aas, Let's Encrypt https://letsencrypt.org/2016/08/05/le-root-to-be-trusted-by-mozilla.html
