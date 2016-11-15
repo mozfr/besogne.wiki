@@ -38,7 +38,7 @@ WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozil
 
 ~~3 nov. 2016 : Un démarrage et une fermeture plus rapides avec des modules présents : Faster Firefox startup &amp; shutdown with add-ons present, Nicholas Nethercote https://blog.mozilla.org/nnethercote/2016/11/03/faster-firefox-startup-shutdown-with-add-ons-present/~~
 
-12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html
+~~12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html~~
 
 ~~Bugzilla@Mozilla : Bug 1282410 – Using external app to open unsupported type media https://bugzilla.mozilla.org/show_bug.cgi?id=1282410~~
 
