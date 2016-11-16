@@ -96,6 +96,8 @@ Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 
 17 oct. 2016 : De meilleurs marque-pages par défaut pour Firefox Nightly : Better default bookmarks for Nightly, Pascal Chevrel, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/better-default-bookmarks-for-nightly/
 
+1er nov. 2016 : async/await support in Firefox, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/01/async-await-support-in-firefox/
+
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
 Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
 
