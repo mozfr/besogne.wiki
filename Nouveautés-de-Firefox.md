@@ -89,7 +89,6 @@ Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 >ddurst happily reports that [Nightly is currently blocking all NPAPI plugins except for Flash](https://bugzilla.mozilla.org/show_bug.cgi?id=1269807)!
 >This is done behind a pref, which will be disabled for ESR 52, but enabled for release 52. In the next cycle, the pref will be removed and this will be hardcoded.
 
-
 7 oct. 2016 : Firefox sandbox on Linux tightened, Gian-Carlo Pascutto, Garf's blog http://www.morbo.org/2016/10/firefox-sandbox-on-linux-tightened.html
 
 20 oct. 2016 : Intent to ship: TLS 1.3 draft, Martin Thomson, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/sfeqeMkyxCI
@@ -100,6 +99,8 @@ Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitec
 
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
 Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
+
+18 nov. 2016 : WebExtensions in Firefox 52, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/11/18/webextensions-in-firefox-52/
 
 ## Firefox 53
 
