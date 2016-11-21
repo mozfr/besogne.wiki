@@ -1,6 +1,6 @@
 [[/images/mozfr_128.jpg]]
 
-**📘Introduction📘**
+**:blue_book: Introduction :blue_book:**
 * [Accueil](Home)
 * [[Idées de contribution]]
 * [[IRC]]
@@ -22,7 +22,7 @@
 * [[Conférences]]
 * [[Webmaker]]
 
-**📝Traduction / Localisation📝**
+**:memo: Traduction / Localisation :memo:**
 * [[Traduction]]
 * [[Guide stylistique pour la traduction]]
 * [[Premiers pas avec Pontoon]]
@@ -33,7 +33,7 @@
 * [[Proposer un correctif de traduction pour Firefox]]
 * [[Localisation avec bugzilla]]
 
-**👷Assistance👷**
+**:construction_worker: Assistance :construction_worker:**
 * [[Assistance]]
 * [[Contact Répondre aux mails]]
 
@@ -43,7 +43,7 @@
 * [[Guide pratique du rédacteur]]
 * [[Thunderbird communication]]
 
-**:octocat:Techno / Code:octocat:**
+**:octocat: Techno / Code :octocat:**
 * [[Techno]]
 * [[Contribuer à MDN]]
 * [[Devops]]
@@ -54,7 +54,7 @@
 * [[MozEventBox Materiel]]
 * [[Firebug]]
 
-**Annexes**
+**:open_file_folder: Annexes :open_file_folder:**
 * [[Pads]]
 * [[Tutoriels]]
 * [[Licence]]
