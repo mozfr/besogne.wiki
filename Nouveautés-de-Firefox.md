@@ -14,43 +14,24 @@ Sommaire : [Firefox 51](#firefox-51) | [Firefox 52](#firefox-52) | [Firefox 53](
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
-## Firefox 50
+## Firefox 51
 
-(Aurora DevEd depuis le 5/8/2016, bêta depuis le 27/9/2016, sortie prévue le 15/11/2016)
- 
+(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
+
+----
+_Report de Firefox 50_
+
 Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
 
 11 nov. 2016 : Firefox 50 new contributors, Josh Matthews, about:community https://blog.mozilla.org/community/2016/11/11/firefox-50-new-contributors/
 
-À vérifier, a priori ne sera pas dans Fx50  
 Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox Beta https://bugzilla.mozilla.org/show_bug.cgi?id=1301772  
 Test : http://http-password.badssl.com/  
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
 
-À vérifier, a priori ne sera pas dans Fx50  
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
-~~25 août 2016 : Des nouvelles des WebExtensions dans Firefox 50  
-WebExtensions in Firefox 50, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/08/25/webextensions-in-firefox-50/~~
-
-~~26 août 2016 : Réduire les risques d'attaque par confusion de type MIME dans Firefox : Mitigating MIME Confusion Attacks in Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/08/26/mitigating-mime-confusion-attacks-in-firefox/~~
-
-~~6 août 2016 : Le certificat racine de Let's Encrypt sera reconnu par Firefox dès la version 50, David Legrand, Nextinpact http://www.nextinpact.com/news/100908-le-certificat-racine-lets-encrypt-sera-reconnu-par-firefox-des-version-50.htm  
-5 août 2016 : Let's Encrypt Root to be Trusted by Mozilla, Josh Aas, Let's Encrypt https://letsencrypt.org/2016/08/05/le-root-to-be-trusted-by-mozilla.html~~
-
-~~3 nov. 2016 : Un démarrage et une fermeture plus rapides avec des modules présents : Faster Firefox startup &amp; shutdown with add-ons present, Nicholas Nethercote https://blog.mozilla.org/nnethercote/2016/11/03/faster-firefox-startup-shutdown-with-add-ons-present/~~
-
-~~12 août 2016 : You can’t disable System Add-ons in Firefox 50, Venkat eswarlu, Techdows http://techdows.com/2016/08/system-add-ons-cant-disabled-firefox-50.html~~
-
-~~Bugzilla@Mozilla : Bug 1282410 – Using external app to open unsupported type media https://bugzilla.mozilla.org/show_bug.cgi?id=1282410~~
-
-## Firefox 51
-
-(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
-https://www.mozilla.org/en-US/firefox/51.0a2/auroranotes/  
-https://www.mozilla.org/en-US/firefox/android/51.0a2/auroranotes/  
-Firefox 51 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/51/  
-Add-on Compatibility for Firefox 51 (13 oct. 2016) Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/10/13/compatibility-for-firefox-51/
+----
 
 29/9 : WebExtensions in Firefox 51, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/29/webextensions-in-firefox-51/
 
