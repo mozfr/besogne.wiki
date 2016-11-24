@@ -16,7 +16,7 @@ Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
 ## Firefox 51
 
-(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016)  
+(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016, bêta depuis le 16/11/2016)  
 
 ----
 _Report de Firefox 50_
@@ -32,8 +32,6 @@ Test : http://http-password.badssl.com/
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
 ----
-
-29/9 : WebExtensions in Firefox 51, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/09/29/webextensions-in-firefox-51/
 
 6/8 : Le ménage continue : la majorité de la SocialAPI sera retirée de Firefox 51 : Firefox 51: SocialAPI deprecation, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/
 
@@ -58,12 +56,10 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 ## Firefox 52
 
-(Nightly depuis le 19/9/2016)
-
-Firefox 52 Site Compatibility – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/versions/52/
+(Nightly depuis le 19/9/2016, Aurora depuis le 24/11/2016)
 
 19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm  
-> Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML ( A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
+> Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML (A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
 
 30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! http://imgur.com/a/ExOpP
 
