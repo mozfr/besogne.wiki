@@ -54,6 +54,9 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 > This policy has been included as an option in Firefox 51, and we plan to gradually ramp up its usage.  Firefox 51 is currently in Developer Edition, and is currently scheduled for release in January 2017. We intend to enable this deprecation of SHA-1 SSL certificates for a subset of Beta users during the beta phase for 51 (beginning November 7) to evaluate the impact of the policy on real-world usage. As we gain confidence, we’ll increase the number of participating Beta users. Once Firefox 51 is released in January, we plan to proceed the same way, starting with a subset of users and eventually disabling support for SHA-1 certificates from publicly-trusted certificate authorities in early 2017.
 21 nov. 2016 : Google, Microsoft et Mozilla bloqueront les certificats SHA-1 (protocole de hachage cryptographique) en début d'année prochaine, Vincent Hermann, NextInpact http://www.nextinpact.com/news/102211-google-microsoft-et-mozilla-bloqueront-certificats-sha-1-en-debut-dannee-prochaine.htm
 
+23 nov. 2016 : Bugzilla@Mozilla : Bug 1319119 – Turn on Insecure Password Warning in Firefox Release https://bugzilla.mozilla.org/show_bug.cgi?id=1319119 The insecure password warning in the URL bar will ship in Firefox 51!  
+in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
+
 ## Firefox 52
 
 (Nightly depuis le 19/9/2016, Aurora depuis le 24/11/2016)
@@ -81,6 +84,12 @@ Simulate slow connections with the network throttling tool, Soledad Penadés, Fi
 
 14 oct. 2016 : Windows XP and Vista Long Term Support Plan (move Windows XP/Vista users to ESR 52), Peter Dolanjski, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/W6pUpP_FbZY
 
+23 nov. 2016 : Bugzilla@Mozilla : Bug 1282768 – Convert permission notifications to use two buttons instead of the drop-down menu https://bugzilla.mozilla.org/show_bug.cgi?id=1282768 New permission doorhanger UI has landed!  
+Bugzilla@Mozilla : Bug 1271765 – Visual refresh of media controls https://bugzilla.mozilla.org/show_bug.cgi?id=1271765 The new HTML-based visual video controls have landed!  
+They also note that work on the contextual warning for insecure passwords made great progress and is currently slated for Firefox 52. Flip `security.insecure_field_warning`.contextual.enabled to true and `signon.autofillForms.http` to false to test the feature. Bugzilla@Mozilla : Bug 1240829 – [userstory] Contextual Feedback on Insecure Passwords https://bugzilla.mozilla.org/show_bug.cgi?id=1240829  
+the ability to style -moz-appearance: none checkbox and radio input form fields has landed on central! Aiming to try to uplift to 52. Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
+in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
+
 ## Firefox 53
 
 (En Nightly depuis le 15/11/2016)
@@ -91,8 +100,12 @@ Simulate slow connections with the network throttling tool, Soledad Penadés, Fi
 Enforcing Content Security By Default within Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/11/10/enforcing-content-security-by-default-within-firefox/
 > For an in-depth description of our implementation, which will be fully enforced within Firefox (v. 53)…
 
+_voir aussi Fx52_  
 Bugzilla@Mozilla : Bug 1305453 – Prevent non-esr stand alone installers from installing on XP/Vista (Fx53 and up) https://bugzilla.mozilla.org/show_bug.cgi?id=1305453
 > We plan to eol XP/Vista by first moving those users out to ESR 52. Once 52 merges to aurora, we should land changes to the stand alone installer to prevent install by XP and Vista users. Initially there shouldn't be an issue with running but eventually we'll import a system dependency that will break browser startup.
+
+23 nov. 2016 : Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
+in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 ## Test Pilot
 
