@@ -79,7 +79,7 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
 Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
 
-18 nov. 2016 : WebExtensions in Firefox 52, Andy McKay, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2016/11/18/webextensions-in-firefox-52/
+14 oct. 2016 : Windows XP and Vista Long Term Support Plan, Peter Dolanjski, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/W6pUpP_FbZY
 
 ## Firefox 53
 
