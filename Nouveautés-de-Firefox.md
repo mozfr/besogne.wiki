@@ -107,6 +107,8 @@ Bugzilla@Mozilla : Bug 1305453 – Prevent non-esr stand alone installers from i
 23 nov. 2016 : Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
 in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
+25 nov. 2016 : Firefox 53: better doorhanger notifications, Martin Brinkmann, gHacks http://www.ghacks.net/2016/11/25/firefox-53-better-doorhanger-notifications/ Firefox 53 aura un meilleur panonceau de notification qui ne partira pas quand vous cliquez ailleurs  
+
 ## Test Pilot
 
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
