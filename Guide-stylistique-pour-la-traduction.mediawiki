@@ -16,10 +16,6 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Les majuscules doivent être accentuées dans tous les cas, y compris la préposition À. Avec un clavier français correctement configuré, les majuscules accentuées sont accessibles via le raccourci Alt Gr+Maj+lettre minuscule accentuée.
 
-=== Cas particulier : Firefox pour Android ===
-
-Pour d’obscures raisons d’encodage, et si des apostrophes droites doivent être utilisées, elles doivent être remplacées par le caractère « échappé » \u0027 mais seulement pour les fichiers qui se trouvent dans un répertoire android et se terminent par _strings.dtd 
-
 === Disposition clavier ===
 
 La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractères. L’apostrophe typographique s’obtenant par exemple avec le raccourci ''ALTGr + g''.
