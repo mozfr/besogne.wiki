@@ -90,6 +90,9 @@ They also note that work on the contextual warning for insecure passwords made g
 the ability to style -moz-appearance: none checkbox and radio input form fields has landed on central! Aiming to try to uplift to 52. Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
 in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
+14 nov. 2016 : Firefox L10n Report – Aurora 52, Francesco Lodolo, Mozilla L10N https://blog.mozilla.org/l10n/2016/11/14/firefox-l10n-report-aurora-52/
+> The entire /searchplugins folder was removed as part of Merge Day. Searchplugins are now stored directly in mozilla-central.
+
 ## Firefox 53
 
 (En Nightly depuis le 15/11/2016)
