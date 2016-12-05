@@ -93,6 +93,9 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 14 nov. 2016 : Firefox L10n Report – Aurora 52, Francesco Lodolo, Mozilla L10N https://blog.mozilla.org/l10n/2016/11/14/firefox-l10n-report-aurora-52/
 > The entire /searchplugins folder was removed as part of Merge Day. Searchplugins are now stored directly in mozilla-central.
 
+4 déc. 2016 : Firefox 51 Beta and 52 Developer Edition come with some important changes,  Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-51-beta-and-52-developer-edition-come-with-some-important-changes/
+> Firefox 52 will [enable touch event support on Windows desktop](https://www.fxsitecompat.com/en-CA/docs/2016/touch-event-support-has-been-re-enabled-on-windows-desktop/). As explained in the document, you should never rely on touch events to detect mobile, or your site will be unusable for people using a touchscreen laptop.
+
 ## Firefox 53
 
 (En Nightly depuis le 15/11/2016)
