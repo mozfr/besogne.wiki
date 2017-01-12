@@ -117,7 +117,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 12 janv. 2017 : Firefox 53 sortira avec un lecteur de JSON activé dans tous les canaux de distribution : Release, Beta et Aurora (DevEd) in Firefox 53: JSON Viewer on by default, Martin Brinkmann, gHacks http://www.ghacks.net/2017/01/12/firefox-53-json-viewer-on-by-default/
 
-
+12 janv. 2017 : Report Site Issue button in Firefox Nightly, Mike Taylor https://miketaylr.com/posts/2017/01/report-site-issue-button-in-firefox-nightly.html Un bouton pour signaler un site dans Firefox Nightly
 
 ## Test Pilot
 
