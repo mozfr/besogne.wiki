@@ -96,6 +96,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 4 déc. 2016 : Firefox 51 Beta and 52 Developer Edition come with some important changes,  Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-51-beta-and-52-developer-edition-come-with-some-important-changes/
 > Firefox 52 will [enable touch event support on Windows desktop](https://www.fxsitecompat.com/en-CA/docs/2016/touch-event-support-has-been-re-enabled-on-windows-desktop/). As explained in the document, you should never rely on touch events to detect mobile, or your site will be unusable for people using a touchscreen laptop.
 
+10 janv. 2016 : Mozilla prévoit de retirer le module de déchiffrement de contenu Adobe Primetime de Firefox 52 in Firefox 52: Adobe Primetime CDM removal, Martin Brinkmann, gHacks http://www.ghacks.net/2017/01/10/firefox-52-adobe-primetime-cdm-removal/
+
 ## Firefox 53
 
 (En Nightly depuis le 15/11/2016)
