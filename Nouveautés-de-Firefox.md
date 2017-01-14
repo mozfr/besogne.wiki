@@ -44,7 +44,8 @@ Test : http://http-password.badssl.com/
 24 août 2016 : Mozilla plans to add Webp support to Firefox, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/24/mozilla-webp-support-firefox/
 > Il semble que Mozilla ait changé son fusil d'épaule et qu'il implémente le format d'images WebP de Google promettant une taille de fichier plus petite sans perdre la qualité de l'image. La prise en charge est désactivé par défaut derrière une préférence cachée.
 
-5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm
+5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm  
+13 janvier 2017 : Chrome et Firefox s’apprêtent à supporter les fichiers audio FLAC pour les amoureux du son, Jean-Baptiste A., Kulture Geek http://kulturegeek.fr/news-102225/chrome-firefox-sappretent-supporter-fichiers-audio-flac-amoureux
 
 13 oct. 2016 : Tor Project and Mozilla Making It Harder for Malware to Unmask Users, Joseph Cox, Motherboard https://motherboard.vice.com/read/tor-project-and-mozilla-making-it-harder-for-malware-to-unmask-users?update  
 Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent démasquer les utilisateurs (Richard Barnes, Firefox security lead, cité)
