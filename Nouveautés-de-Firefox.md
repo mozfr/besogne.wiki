@@ -124,6 +124,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 12 janv. 2017 : Report Site Issue button in Firefox Nightly, Mike Taylor https://miketaylr.com/posts/2017/01/report-site-issue-button-in-firefox-nightly.html Un bouton pour signaler un site dans Firefox Nightly
 
+18 janv. 2017 : Deux nouveaux thèmes basés sur ceux de la DevEd devraient intégrer par défaut Firefox 53 actuellement en Nightly in These Weeks in Firefox: Issue 8, Mike Conley, Firefox Nightly News https://blog.nightly.mozilla.org/2017/01/18/these-weeks-in-firefox-issue-8/
+
 ## Test Pilot
 
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
