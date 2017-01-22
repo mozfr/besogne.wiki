@@ -60,6 +60,9 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 23 nov. 2016 : Bugzilla@Mozilla : Bug 1319119 – Turn on Insecure Password Warning in Firefox Release https://bugzilla.mozilla.org/show_bug.cgi?id=1319119 The insecure password warning in the URL bar will ship in Firefox 51!  
 in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
+17 janv. 2017 : Add-ons Update – 2017/01, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/01/17/add-ons-update-91/
+> [Multiprocess Firefox is enabled](https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/) for some users, and will be deployed for all users very soon. Make sure you’ve [tested your add-on](https://developer.mozilla.org/en-US/Add-ons/Working_with_multiprocess_Firefox) and either use WebExtensions or set the multiprocess compatible flag in your add-on manifest.
+
 ## Firefox 52
 
 (Nightly depuis le 19/9/2016, Aurora depuis le 24/11/2016)
