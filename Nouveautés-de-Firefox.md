@@ -25,11 +25,17 @@ _Report de Firefox 50_
 
 Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
 
+6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
+
+----
+
+### Alerte pour le mots de passe sans HTTPS
+
+20 janv. 2017 : Avertir des dangers du HTTP non sécurisé, Tanvi Vyas et Peter Dolanjski (Mozilla) traduits par la communauté Mozilla francophone https://blog.mozfr.org/post/2017/01/Avertir-dangers-HTTP-non-securise
+
 Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox Beta https://bugzilla.mozilla.org/show_bug.cgi?id=1301772  
 Test : http://http-password.badssl.com/  
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
-
-6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
 ----
 
