@@ -25,8 +25,6 @@ _Report de Firefox 50_
 
 Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
 
-11 nov. 2016 : Firefox 50 new contributors, Josh Matthews, about:community https://blog.mozilla.org/community/2016/11/11/firefox-50-new-contributors/
-
 Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox Beta https://bugzilla.mozilla.org/show_bug.cgi?id=1301772  
 Test : http://http-password.badssl.com/  
 28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
