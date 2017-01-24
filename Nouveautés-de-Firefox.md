@@ -18,7 +18,9 @@ Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
 ## Firefox 51
 
-(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016, bêta depuis le 16/11/2016)  
+(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016, bêta depuis le 16/11/2016)
+
+24 janv. 2017 : [Firefox 51 new contributors](https://blog.mozilla.org/community/2017/01/24/firefox-51-new-contributors/ "Firefox 51 new contributors (24 janv. 2017) Josh Matthews, about:community")
 
 ----
 _Report de Firefox 50_
