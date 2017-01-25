@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 51](#firefox-51) | [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 51](#firefox-51) | [Firefox 52](#firefox-52) | [Firefox 54](#firefox-54) | [Firefox 53](#firefox-53) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Aurora | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -137,6 +137,12 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 12 janv. 2017 : Report Site Issue button in Firefox Nightly, Mike Taylor https://miketaylr.com/posts/2017/01/report-site-issue-button-in-firefox-nightly.html Un bouton pour signaler un site dans Firefox Nightly
 
 18 janv. 2017 : Deux nouveaux thèmes basés sur ceux de la DevEd devraient intégrer par défaut Firefox 53 actuellement en Nightly in These Weeks in Firefox: Issue 8, Mike Conley, Firefox Nightly News https://blog.nightly.mozilla.org/2017/01/18/these-weeks-in-firefox-issue-8/
+
+## Firefox 54
+
+(En Nightly depuis le 23/01/2017)
+
+
 
 ## Test Pilot
 
