@@ -18,40 +18,40 @@ Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
 ## Firefox 51
 
-(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016, bêta depuis le 16/11/2016)
+(Nightly depuis le 1/8/2016, Aurora DevEd depuis le 24/9/2016, bêta depuis le 16/11/2016 stable le 24/01/2017)
 
 24 janv. 2017 : [Firefox 51 new contributors](https://blog.mozilla.org/community/2017/01/24/firefox-51-new-contributors/ "Firefox 51 new contributors (24 janv. 2017) Josh Matthews, about:community")
 
 ----
 _Report de Firefox 50_
 
-Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/
+~~Firefox 50 Beta and 51 Developer Edition are out! (24 sept. 2016) Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-50-beta-and-51-developer-edition-are-out/~~
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
 ----
 
-### Alerte pour le mots de passe sans HTTPS
+### ~~Alerte pour le mots de passe sans HTTPS~~
 
-20 janv. 2017 : Avertir des dangers du HTTP non sécurisé, Tanvi Vyas et Peter Dolanjski (Mozilla) traduits par la communauté Mozilla francophone https://blog.mozfr.org/post/2017/01/Avertir-dangers-HTTP-non-securise
+~~20 janv. 2017 : Avertir des dangers du HTTP non sécurisé, Tanvi Vyas et Peter Dolanjski (Mozilla) traduits par la communauté Mozilla francophone https://blog.mozfr.org/post/2017/01/Avertir-dangers-HTTP-non-securise~~
 
-Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox Beta https://bugzilla.mozilla.org/show_bug.cgi?id=1301772  
-Test : http://http-password.badssl.com/  
-28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/
-
-----
-### FLAC
-
-5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm  
-13 janvier 2017 : Chrome et Firefox s’apprêtent à supporter les fichiers audio FLAC pour les amoureux du son, Jean-Baptiste A., Kulture Geek http://kulturegeek.fr/news-102225/chrome-firefox-sappretent-supporter-fichiers-audio-flac-amoureux
+~~Bugzilla@Mozilla : Bug 1301772 – Turn on Insecure Password Warning in Firefox Beta https://bugzilla.mozilla.org/show_bug.cgi?id=1301772~~  
+~~Test : http://http-password.badssl.com/~~  
+~~28 janv. 2016 : No More Passwords over HTTP, Please! Tanvi Vyas https://blog.mozilla.org/tanvi/2016/01/28/no-more-passwords-over-http-please/~~
 
 ----
+### ~~FLAC~~
 
-6/8 : Le ménage continue : la majorité de la SocialAPI sera retirée de Firefox 51 : Firefox 51: SocialAPI deprecation, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/
+~~5 sept. 2016 : Firefox 51 gérera nativement le codec audio FLAC, Vincent Hermann, Nextinpact http://www.nextinpact.com/news/101229-firefox-51-gerera-nativement-codec-audio-flac.htm~~  
+~~13 janvier 2017 : Chrome et Firefox s’apprêtent à supporter les fichiers audio FLAC pour les amoureux du son, Jean-Baptiste A., Kulture Geek http://kulturegeek.fr/news-102225/chrome-firefox-sappretent-supporter-fichiers-audio-flac-amoureux~~
+
+----
+
+~~6/8 : Le ménage continue : la majorité de la SocialAPI sera retirée de Firefox 51 : Firefox 51: SocialAPI deprecation, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/06/firefox-51-socialapi-parts-removal/~~
 
 16 août 2016 : WebVR 1.0 available in Firefox Nightly, Kearwood "Kip" Gilbert, Mozilla VR Blog https://blog.mozvr.com/webvr-1-0-available-in-firefox-nightly/
 
-17 août 2016 : Firefox 51: custom zoom level in address bar, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/17/firefox-51-custom-zoom-level-in-address-bar/
+~~17 août 2016 : Firefox 51: custom zoom level in address bar, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/17/firefox-51-custom-zoom-level-in-address-bar/~~
 
 19 août 2016 : Firefox 51: new Search Restore feature, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/19/firefox-51-search-restore-feature/
 
@@ -66,11 +66,11 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 > This policy has been included as an option in Firefox 51, and we plan to gradually ramp up its usage.  Firefox 51 is currently in Developer Edition, and is currently scheduled for release in January 2017. We intend to enable this deprecation of SHA-1 SSL certificates for a subset of Beta users during the beta phase for 51 (beginning November 7) to evaluate the impact of the policy on real-world usage. As we gain confidence, we’ll increase the number of participating Beta users. Once Firefox 51 is released in January, we plan to proceed the same way, starting with a subset of users and eventually disabling support for SHA-1 certificates from publicly-trusted certificate authorities in early 2017.
 21 nov. 2016 : Google, Microsoft et Mozilla bloqueront les certificats SHA-1 (protocole de hachage cryptographique) en début d'année prochaine, Vincent Hermann, NextInpact http://www.nextinpact.com/news/102211-google-microsoft-et-mozilla-bloqueront-certificats-sha-1-en-debut-dannee-prochaine.htm
 
-23 nov. 2016 : Bugzilla@Mozilla : Bug 1319119 – Turn on Insecure Password Warning in Firefox Release https://bugzilla.mozilla.org/show_bug.cgi?id=1319119 The insecure password warning in the URL bar will ship in Firefox 51!  
-in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
+~~23 nov. 2016 : Bugzilla@Mozilla : Bug 1319119 – Turn on Insecure Password Warning in Firefox Release https://bugzilla.mozilla.org/show_bug.cgi?id=1319119 The insecure password warning in the URL bar will ship in Firefox 51!~~  
+~~in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/~~
 
-17 janv. 2017 : Add-ons Update – 2017/01, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/01/17/add-ons-update-91/
-> [Multiprocess Firefox is enabled](https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/) for some users, and will be deployed for all users very soon. Make sure you’ve [tested your add-on](https://developer.mozilla.org/en-US/Add-ons/Working_with_multiprocess_Firefox) and either use WebExtensions or set the multiprocess compatible flag in your add-on manifest.
+~~17 janv. 2017 : Add-ons Update – 2017/01, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/01/17/add-ons-update-91/~~
+> ~~[Multiprocess Firefox is enabled](https://blog.mozilla.org/addons/2016/08/02/multi-process-firefox-and-add-ons-a-call-to-action/) for some users, and will be deployed for all users very soon. Make sure you’ve [tested your add-on](https://developer.mozilla.org/en-US/Add-ons/Working_with_multiprocess_Firefox) and either use WebExtensions or set the multiprocess compatible flag in your add-on manifest.~~
 
 ## Firefox 52
 
