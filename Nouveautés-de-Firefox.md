@@ -76,6 +76,8 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 (Nightly depuis le 19/9/2016, Aurora depuis le 24/11/2016)
 
+[Notes WebRTC](https://wiki.mozilla.org/Media/WebRTC/ReleaseNotes/52)
+
 19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm  
 > Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML (A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
 
