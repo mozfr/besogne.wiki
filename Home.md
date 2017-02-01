@@ -5,7 +5,7 @@
 * Un [lexique de termes techniques ou spécifiques à Mozilla](Lexique)
 * Les [questions fréquentes](Questions-fr%C3%A9quentes)
 * Les [conférences](Conférences) réalisées par les contributeurs
-* La [liste des tâches à faire](https://github.com/mozfr/besogne)
+* La [liste des tâches à faire](https://github.com/mozfr/besogne/issues)
 * Un [pad qui liste la plupart des pads](https://etherpad.mozilla.org/mozfr-lepaddespads)
 
 ## Groupes de travail
