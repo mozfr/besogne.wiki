@@ -6,6 +6,12 @@
 <li>Si l'anglais n'est pas votre fort mais que vous voulez traduire depuis le français vers votre langue, n’hésitez pas à nous contacter.</li></ul></td>
   </tr>
 </table>
+
+<table style="background-color: #82D1F5;">
+  <tr>
+    <td><b>Vous souhaitez rejoindre notre équipe de btraducteurs énévoles ? Inscrivez-vous à <a href="https://blog.mozfr.org/post/2017/01/atelier-traduction-avril-2017-Mozilla-Paris">notre atelier d’initiation les 8 et 9 avril 2017 chez Mozilla Paris.</a></b></td>
+  </tr>
+</table>
 ### Contacter l'équipe
 Présentez-vous, faites-vous connaître !
 
