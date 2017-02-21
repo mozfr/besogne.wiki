@@ -1,7 +1,7 @@
 == Créer un compte utilisateur ==
 
 # Trouvez le bouton "Connexion" dans la barre d’en-tête, coincé entre le champ de recherche et l’onglet blanc "Mozilla"
-# Cliquez sur ce bouton puis fournissez une adresse e-mail et un mot de passe (le système de connexion utilise BrowserID)
+# Cliquez sur ce bouton puis fournissez une adresse e-mail et un mot de passe (le système de connexion utilise l'authentification via Github)
 # Sur la page suivante, on vous demandera un "Nom d’utilisateur" qui sera le nom affiché en face de vos contributions
 # Et voila, vous êtes prêt à contribuer.
 
