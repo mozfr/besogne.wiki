@@ -26,8 +26,8 @@ MDN dispose d'un système de tags permettant d'identifier les actions à faire s
 
 === Mettre à jour les contenus ===
 
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsUpdate&language=fr NeedsUpdate] : Pour les pages qui ont besoin d’êtres mise à jours
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsRewrite&language=fr NeedsRewrite] : Pour les pages qui ont besoin d’êtres complètement retravaillées.
+* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsUpdate&language=fr NeedsUpdate] : Pour les pages qui ont besoin d’être mises à jour
+* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsRewrite&language=fr NeedsRewrite] : Pour les pages qui ont besoin d’être complètement retravaillées.
 
 Et bien sur, vous pouvez vous-même placer ces tags sur les pages qui peuvent en avoir besoin (et c'est très important car beaucoup ne sont pas correctement tagguées).
 
