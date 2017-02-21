@@ -16,18 +16,18 @@ MDN dispose d'un système de tags permettant d'identifier les actions à faire s
 
 === Renseigner les tables de compatibilités ===
 
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsCompatTable NeedsCompatTable] : Pour les page qui n'ont pas du tout de table de compatibilité mais qui en ont besoin
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsBrowserCompatibility NeedsBrowserCompatibility] : Pour les pages ou les compatibilités navigateurs ne sont pas toutes renseignées.
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsMobileBrowserCompatibility NeedsMobileBrowserCompatibility] : Pour les pages qui ont besoin des compatibilité pour les navigateurs mobiles
+* [https://developer.mozilla.org/fr/docs/tag/NeedsCompatTable NeedsCompatTable] : Pour les page qui n'ont pas du tout de table de compatibilité mais qui en ont besoin
+* [https://developer.mozilla.org/fr/docs/tag/NeedsBrowserCompatibility NeedsBrowserCompatibility] : Pour les pages ou les compatibilités navigateurs ne sont pas toutes renseignées.
+* [https://developer.mozilla.org/fr/docs/tag/NeedsMobileBrowserCompatibility NeedsMobileBrowserCompatibility] : Pour les pages qui ont besoin des compatibilité pour les navigateurs mobiles
 
-=== Ecrire des exemples de code ===
+=== Écrire des exemples de code ===
 
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsExample NeedsExample] : Pour les pages qui ont besoin d'exemples de code
+* [https://developer.mozilla.org/fr/docs/tag/NeedsExample NeedsExample] : Pour les pages qui ont besoin d'exemples de code
 
 === Mettre à jour les contenus ===
 
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsUpdate&language=fr NeedsUpdate] : Pour les pages qui ont besoin d’être mises à jour
-* [https://developer.mozilla.org/en-US/Special:Tags?tag=NeedsRewrite&language=fr NeedsRewrite] : Pour les pages qui ont besoin d’être complètement retravaillées.
+* [https://developer.mozilla.org/fr/docs/tag/NeedsUpdate NeedsUpdate] : Pour les pages qui ont besoin d’être mises à jour
+* [https://developer.mozilla.org/fr/docs/tag/NeedsRewrite&language=fr NeedsRewrite] : Pour les pages qui ont besoin d’être complètement retravaillées.
 
 Et bien sur, vous pouvez vous-même placer ces tags sur les pages qui peuvent en avoir besoin (et c'est très important car beaucoup ne sont pas correctement tagguées).
 
