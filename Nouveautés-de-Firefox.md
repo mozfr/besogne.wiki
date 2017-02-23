@@ -20,6 +20,7 @@ Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 [Notes WebRTC](https://wiki.mozilla.org/Media/WebRTC/ReleaseNotes/52)
 
 [Firefox 52 ESR en rédaction sur LinuxFr.org](https://linuxfr.org/redaction/news/firefox-52-esr "Firefox 52 ESR - LinuxFr.org")
+
 _Report de Firefox 50, 51_
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
