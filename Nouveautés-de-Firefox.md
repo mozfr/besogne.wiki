@@ -117,3 +117,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
 
 1er oct. 2016 : Devenez pilote d’essai des nouveautés de Firefox - Communauté Mozilla francophone https://blog.mozfr.org/post/2016/10/Devenez-pilote-essai-des-nouveautes-Firefox
+
+18 févr. 2017 : Des expériences Test Pilot s’arrêtent, d’autres arrivent - Communauté Mozilla francophone https://blog.mozfr.org/post/2017/02/experiences-Test-Pilot-arretent-autres-arrivent
+
+22 févr. 2017 : SnoozeTabs and Pulse: New Experiments Coming to Firefox Test Pilot,  Nick Nguyen, The Mozilla Blog https://blog.mozilla.org/blog/2017/02/22/snoozetabs-and-pulse-new-experiments-coming-to-firefox-test-pilot/
