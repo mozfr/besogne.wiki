@@ -107,6 +107,12 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 18 janv. 2017 : Deux nouveaux thèmes basés sur ceux de la DevEd devraient intégrer par défaut Firefox 53 actuellement en Nightly in These Weeks in Firefox: Issue 8, Mike Conley, Firefox Nightly News https://blog.nightly.mozilla.org/2017/01/18/these-weeks-in-firefox-issue-8/
 
+16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
+> Firefox will run in multiprocess mode by default for all users, with some exceptions. If your add-on has the multiprocessCompatible flag set to false, Firefox will run in single process mode if the add-on is enabled.
+> Add-ons that are reported and confirmed as incompatible with Multiprocess Firefox (and don’t have the flag set to false) will be marked as incompatible and disabled in Firefox.
+> Add-ons will only be able to load binaries using the Native Messaging API.
+> No new legacy add-ons will be accepted on addons.mozilla.org (AMO). Updates to existing legacy add-ons will still be accepted.
+
 ## Firefox 54
 
 (En Nightly depuis le 23/01/2017)
