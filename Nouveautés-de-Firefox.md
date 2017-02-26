@@ -43,6 +43,7 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 25 févr. 2017 : La fin de SHA-1 sur le Web public - Communauté Mozilla francophone https://blog.mozfr.org/post/2017/02/fin-SHA-1-Web-public  
 25 févr. 2017 : The end of SHA-1 on the Public Web, James “J.C.” Jones, Mozilla Security Blog https://blog.mozilla.org/security/2017/02/23/the-end-of-sha-1-on-the-public-web/
 > Comme annoncé à l’automne dernier, nous avons désactivé SHA-1 pour un nombre de plus en plus grand d’utilisateurs de Firefox depuis la sortie de Firefox 51 avec une technique de retrait progressive. Demain, cette politique de dépréciation touchera tous les utilisateurs de Firefox. Elle est activée par défaut dans Firefox 52.
+24 oct. 2016 : SHA-1 certificates issued by public CA will no longer be accepted (Affecting) – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/docs/2016/sha-1-certificates-issued-by-public-ca-will-no-longer-be-accepted/
 
 19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm  
 > Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML (A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
