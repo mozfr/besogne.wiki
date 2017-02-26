@@ -117,7 +117,28 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 (En Nightly depuis le 23/01/2017)
 
+16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
+> Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
+> Sandboxing will be launched in Firefox 54. Additional security restrictions will prevent certain forms of file access from content processes.
 
+## Firefox 55
+
+16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
+> Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
+> Multiple content processes is being launched in Firefox 55. This enables multiple content processes, instead of the single content process currently used.
+
+## Firefox 56
+
+
+## Firefox 57
+
+16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
+> Firefox will only run WebExtensions.
+> AMO will continue to support listing and updating legacy add-ons after the release of 57 in order to have an easier transition. The exact cut-off time for this support hasn’t been determined yet.
+> Multiprocess compatibility shims are removed from Firefox. This doesn’t affect WebExtensions, but it’s one of the reasons went with this timeline.
+
+16 févr. 2017 : Improving Themes in Firefox, Justin Dolske, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/24/improving-themes-in-firefox/
+> Our goal is to have this in place before Firefox 57 ships in November, which will end support for Complete Themes. We currently expect early testing to begin in Nightly over the next few months.
 
 ## Test Pilot
 
