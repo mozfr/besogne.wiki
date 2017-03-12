@@ -4,6 +4,15 @@ L'équipe communication peut **vous aider** pour des conférences, des événeme
 
 La communication communautaire est diverse et offre des **opportunités de contribution** à plusieurs niveaux.
 
+<div style="margin: 1em; padding: 0.4em; border: 1px solid grey;">
+<h3>Table des matières</h3>
+<a href="#particularit%C3%A9-de-la-communication-de-la-communaut%C3%A9-mozilla-francophone">Particularité de la communication de la communauté Mozilla francophone</a><br />
+<a href="#nos-canaux-de-communication-communautaire">Nos canaux de communication communautaire</a><br />
+<a href="#quelques-propositions-de-contributions">Quelques propositions de contributions</a><br />
+<a href="#notre-organisation">Notre organisation</a><br />
+<a href="#l%C3%A9quipe">L'équipe</a>
+</div>
+
 ### Particularité de la communication de la communauté Mozilla francophone
 
 La **singularité** de la communication de Mozilla est due à la nature composite et à l'étendue du projet Mozilla. Il mêle pour remplir [sa mission](https://www.mozilla.org/fr/mission/ "Nous œuvrons à améliorer Internet – Mozilla") des aspects techniques et non techniques – éducation, documentation, politique, droit – et des **employé·e·s et des bénévoles**. À chaque niveau du projet, des bénévoles sont impliqués et peuvent proposer de participer. Ainsi, des profils vraiment différents de volontaires peuvent trouver leur place à leur rythme, et selon leurs compétences et leurs envies.
