@@ -17,13 +17,19 @@ La communication communautaire est diverse et offre des **opportunités de contr
 
 ### Particularité de la communication de la communauté Mozilla francophone
 
+#### Présentation
+
 La **singularité** de la communication de Mozilla est due à la nature composite et à l'étendue du projet Mozilla. Il mêle pour remplir [sa mission](https://www.mozilla.org/fr/mission/ "Nous œuvrons à améliorer Internet – Mozilla") des aspects techniques et non techniques – éducation, documentation, politique, droit – et des **employé·e·s et des bénévoles**. À chaque niveau du projet, des bénévoles sont impliqués et peuvent proposer de participer. Ainsi, des profils vraiment différents de volontaires peuvent trouver leur place à leur rythme, et selon leurs compétences et leurs envies.
 
 La communication communautaire vient en complément de la communication assez diverse de Mozilla qui est spécifique aux domaines couverts, à leur nature et à un projet ouvert. La communication communautaire ne va **pas refaire ce que fait Mozilla de son côté**. La communauté le fait à sa manière en apportant sa valeur ajoutée pour diffuser les messages autrement, pour adapter à sa langue et sa culture, et pour refléter l'analyse des membres locaux de la communauté.
 
 La communication communautaire est **indépendante de Mozilla**. Elle s'attache à amplifier dans son ère linguistique les messages de Mozilla qu'elle retient, mais elle produit aussi ses propres contenus sur les activités communautaires.
 
-Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu'ils organisent (nous avons la chance d'avoir de très beaux locaux parisiens qui servent à accueillir toute une gamme d'événements). Si vous avez besoin d'un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un· conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
+#### Événements avec présence Mozilla
+
+Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu'ils organisent (nous avons la chance d'avoir de très beaux locaux parisiens qui servent à accueillir toute une gamme d'événements). Si vous avez besoin d'un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un·e conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
+
+#### Vos projets
 
 Nous pouvons aussi **mettre en valeur un projet, un événement, une nouvelle** que vous avez à partager. Nous pouvons aider en **rédigeant** des articles, en **relisant** vos productions, en les **relayant** de façon constructive **sur nos réseaux sociaux**, indépendamment ou en collaboration. Ainsi, nous pouvons **aider à établir un plan de communication** pour un événement et voir si on peut s'y insérer avec nos canaux.
 
