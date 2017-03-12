@@ -59,10 +59,7 @@ Si vous voulez en ajouter d'autres, venez nous en parler.
 
 [Mozinet](https://mozillians.org/u/Mozinet/ "Mozillien : Pierre “Mozinet”"), référent
 
-[Hellosct1](https://mozillians.org/u/hellosct1/ "Mozillien : Christophe Villeneuve"), *Rep Mozilla*
-
-[Janus](https://mozillians.org/u/janus/ "Mozillien : Christophe Perrot")
-
-[Grégoire](https://mozillians.org/u/GregoireMoz/ "Mozillien : Grégoire Baudoin")
-
-*rajoutez votre nom*…
+* [Hellosct1](https://mozillians.org/u/hellosct1/ "Mozillien : Christophe Villeneuve"), *Rep Mozilla*
+* [Janus](https://mozillians.org/u/janus/ "Mozillien : Christophe Perrot")
+* [Grégoire](https://mozillians.org/u/GregoireMoz/ "Mozillien : Grégoire Baudoin")
+* *rajoutez votre nom*…
