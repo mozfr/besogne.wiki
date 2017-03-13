@@ -4,7 +4,7 @@ L'équipe communication peut **vous aider** pour des conférences, des événeme
 
 La communication communautaire est diverse et offre des **opportunités de contribution** à plusieurs niveaux.
 
-<table border="2">
+<table border="1">
 <tr><td>
 <h3>Table des matières</h3>
 <a href="#particularit%C3%A9-de-la-communication-de-la-communaut%C3%A9-mozilla-francophone">Particularité de la communication de la communauté Mozilla francophone</a><br />
