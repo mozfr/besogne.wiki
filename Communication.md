@@ -6,11 +6,13 @@ La communication communautaire est diverse et offre des **opportunités de contr
 
 <hr>
 <h3>Table des matières</h3>
+<ul>
 <li><a href="#particularit%C3%A9-de-la-communication-de-la-communaut%C3%A9-mozilla-francophone">Particularité de la communication de la communauté Mozilla francophone</a></li>
 <li><a href="#nos-canaux-de-communication-communautaire">Nos canaux de communication communautaire</a></li>
 <li><a href="#quelques-propositions-de-contributions">Quelques propositions de contributions</a></li>
 <li><a href="#notre-organisation">Notre organisation</a></li>
 <li><a href="#l%C3%A9quipe">L'équipe</a></li>
+</ul>
 <hr>
 <table border="1">
 <tr><td>
