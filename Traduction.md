@@ -7,11 +7,6 @@
   </tr>
 </table>
 
-<table style="background-color: #82D1F5;">
-  <tr>
-    <td><b>Vous souhaitez rejoindre notre équipe de traducteurs bénévoles ? Inscrivez-vous à <a href="https://blog.mozfr.org/post/2017/01/atelier-traduction-avril-2017-Mozilla-Paris">notre atelier d’initiation les 8 et 9 avril 2017 chez Mozilla Paris.</a></b></td>
-  </tr>
-</table>
 ### Contacter l'équipe
 Présentez-vous, faites-vous connaître !
 
