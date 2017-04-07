@@ -1,0 +1,28 @@
+# Locasprint (l10n)
+
+## Quoi ?
+
+[Locasprint](https://mozfr.org/locasprint/ "Mozilla Francophone - Locasprint") n° 5
+
+## Quand ?
+
+Les 8 et 9 avril 2017
+
+## Où ?
+
+**Mozilla Paris**<br>
+16 bis, boulevard Montmartre<br>
+Paris 9ᵉ
+
+**Métro** : Grands Boulevards, M8, M9, _sortie Musée Grévin_<br>
+Richelieu-Drouot, M8, M9, _sortie 3 boulevard Montmartre_
+
+_CityMapper_ : application [Android](https://play.google.com/store/apps/details?id=com.citymapper.app.release&amp;hl=fr "Citymapper: Bus, Métro, Trains – Applications Android sur Google Play") et [iOS](https://itunes.apple.com/fr/app/apple-store/id469463298?mt=8 "Citymapper - Bus, Métro, Train pour Paris et plus dans l’App Store") (bus, métro, train pour Paris)
+
+## Traduction
+
+### Communication
+
+Article (édition spéciale) : [Le chemin d'une traduction d'article chez Mozilla francophone](https://blog.mozfr.org/post/2017/04/chemin-traduction-article-Mozilla-francophone "Le chemin d'une traduction d'article chez Mozilla francophone (7 avr. 2017) Mozinet, Communauté Mozilla francophone")
+
+Page de ce wiki : [Communication](https://github.com/mozfr/besogne/wiki/Communication "Communication · mozfr/besogne Wiki")
