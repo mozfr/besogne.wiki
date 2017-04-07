@@ -4,7 +4,7 @@
 
 Cela débute par le repérage d'un article qui mérite d'être traduit.
 
-Cela peut venir des ses canaux personnels ou :
+Cela peut venir de ses canaux personnels ou :
 * de [Twitter](https://twitter.com/following "Personnes suivies par MozillaZine-fr.org (@MozillaZineFr) sur Twitter") ([mes listes](https://twitter.com/MozillaZineFr/lists "MozillaZine-fr.org (@MozillaZineFr) sur Twitter"))
 * du [blog de Mozilla](https://blog.mozilla.org/ "The Mozilla Blog – Dispatches from the Internet frontier") (vérifier s'il n'y a pas une traduction confiée à [une agence](https://blog.mozilla.org/press-fr/ "Section Presse Mozilla – Actualités et annonces Mozilla"))
 * de [Planet Mozilla](https://planet.mozilla.org/ "Planet Mozilla") pour les blogs de projets, des contributeurs et des employés
@@ -22,7 +22,7 @@ Lancer une traduction n'oblige pas à faire le principal soi-même. Il arrive de
 
 Pour l'anglais, j'utilise principalement :
 
-* [WordReference](http://www.wordreference.com/enfr/ "English-French Dictionary - WordReference.com"), surtout de l'anglais vers le français, avec un [moteur de recherche](http://mycroftproject.com/search-engines.html?name=wordreference "|Mycroft Project: Wordreference Search Engine Plugins - Firefox IE Chrome") intégré à Firefox
+* [WordReference](http://www.wordreference.com/enfr/ "English-French Dictionary - WordReference.com"), surtout de l'anglais vers le français, avec un [moteur de recherche](http://mycroftproject.com/search-engines.html?name=wordreference "Mycroft Project: Wordreference Search Engine Plugins - Firefox IE Chrome") intégré à Firefox
 * [Linguee](https://www.linguee.fr/francais-anglais/ "Linguee – Dictionnaire anglais-français"), surtout du français à l'anglais, toujours [via un moteur de recherche](http://mycroftproject.com/search-engines.html?name=linguee "Mycroft Project: Linguee Search Engine Plugins – Firefox IE Chrome") dans Firefox
 * d'autres sur [AMO](https://addons.mozilla.org/fr/firefox/search-tools/dictionaries-encyclopedias "Dictionnaires et encyclopédies – Outils de recherche – Modules pour Firefox") et [Mycroft](http://mycroftproject.com/ "Mycroft Project: Search Engine Plugins – Firefox IE Chrome")
 * [ajouter des moteurs de recherche](https://support.mozilla.org/t5/Manage-preferences-and-add-ons/Ajouter-ou-supprimer-un-moteur-de-recherche-dans-Firefox/ta-p/39480 "Ajouter ou supprimer un moteur de recherche dans Firefox – Mozilla Support Community") dans Firefox
@@ -34,6 +34,7 @@ Parmi les nombreuses [extensions](https://support.mozilla.org/t5/Manage-preferen
 * L'extension [ContextSearch](http://blogzinet.free.fr/blog/index.php?post/2013/10/13/Context-Search-%3A-un-perfectionnement-bienvenu-et-traduction-en-francais "Context Search : un perfectionnement bienvenu et traduction en français (MÀJ) (13 oct. 2013) BlogZiNet") pour utiliser les moteurs de recherche/traduction depuis le menu contextuel de Firefox ([AMO](https://addons.mozilla.org/fr/firefox/addon/context-search/ "Context Search – Module pour Firefox de Ben Basson"))
 * [Make Link](http://blogzinet.free.fr/blog/index.php?post/2010/05/14/Make-Link-%3A-copier-l-URL-et-le-titre-d-une-page-dans-le-presse-papiers "Make Link : copier l'URL et le titre d'une page dans le presse-papiers - extension pour Mozilla Firefox (14 mai 2010) BlogZiNet"), une extension pour formater les liens aux formats forums, wiki, HTML… ([AMO](https://addons.mozilla.org/fr/firefox/addon/make-link/ "Make Link – Module pour Firefox de Rory Parle")), voir aussi [FireLink](https://blog.mozfr.org/post/2016/12/Copie-mise-en-forme-des-liens-Calendrier-Avent-Jour-5 "Copie et mise en forme des liens – Calendrier de l’Avent - Jour 5 (5 déc. 2016) Communauté Mozilla francophone") ([AMO](https://addons.mozilla.org/fr/firefox/addon/firelink/ "FireLink – Copy link with keyboard shortcuts – Module pour Firefox d'ongaeshi"))
 
+<a href="/dotclear/public/communaute/traduction/contextsearch_344x300.png" title="Context Search dans Firefox"><img src="/dotclear/public/communaute/traduction/contextsearch_344x300.png" alt="Context Search dans Firefox" /></a> <a href="/dotclear/public/communaute/traduction/MakeLink_259x300.png" title="Make Link dans Firefox"><img src="/dotclear/public/communaute/traduction/MakeLink_259x300.png" alt="Make Link dans Firefox" /></a>
 
 ### Pad
 
