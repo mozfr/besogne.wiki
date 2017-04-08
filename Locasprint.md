@@ -1,6 +1,6 @@
 # Locasprint (l10n)
 
-Raccourci vers cette page : bit.ly/l10nparis
+Raccourci vers cette page : https://bit.ly/l10nparis
 
 ## Quoi ?
 
