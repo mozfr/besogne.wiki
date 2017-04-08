@@ -31,6 +31,8 @@ Page de ce wiki : [Communication](https://github.com/mozfr/besogne/wiki/Communic
 
 Mot-dièse/hashtag : #l10nParis
 
+Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
+
 Comptes Mozilla francophone : @mozilla_fr<br>
 Facebook : frmozilla<br>
 YouTube<br>
