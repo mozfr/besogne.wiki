@@ -33,6 +33,10 @@ Mot-dièse/hashtag : #l10nParis
 
 Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 
+## MDN 
+* [Présentation sur la localisation sur MDN](https://sphinxknight.github.io/Presentation-MDN-locasprint/) 
+* [La liste de diffusion MDN (anglophone)](https://lists.mozilla.org/listinfo/dev-mdc) 
+* [Le canal IRC mdn #dev-mdc](https://kiwiirc.com/client/irc.mozilla.org:6667/mdn/?nick=l10nFR?)
 
 ## Les adresses utiles
 * [Transvision](https://transvision.mozfr.org/) pour rechercher les traductions déjà existantes dans la base de données des traductions Mozilla.
