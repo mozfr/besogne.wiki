@@ -1,6 +1,7 @@
 # Locasprint (l10n)
 
-Raccourci vers cette page : https://bit.ly/l10nparis
+* Raccourci vers cette page : https://bit.ly/l10nparis
+* [Présentation](https://docs.google.com/presentation/d/11oHal-JX8ZNK6cShqZwXBd3VadzPP-z7oCDnv67uatE/edit)
 
 ## Quoi ?
 
