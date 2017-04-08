@@ -33,6 +33,13 @@ Mot-dièse/hashtag : #l10nParis
 
 Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 
+
+## Les adresses utiles
+* [Transvision](https://transvision.mozfr.org/) pour rechercher les traductions déjà existantes dans la base de données des traductions Mozilla.
+* [Pontoon](https://pontoon.mozilla.org/fr/) la plate-forme en ligne pour traduire à peu près tout…
+* [La liste de diffusion](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
+* Le guide de style 
+
 Comptes Mozilla francophone : @mozilla_fr<br>
 Facebook : frmozilla<br>
 YouTube<br>
