@@ -39,6 +39,7 @@ Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 * [Le canal IRC mdn #dev-mdc](https://kiwiirc.com/client/irc.mozilla.org:6667/mdn/?nick=l10nFR?)
 
 ## Les adresses utiles
+* [Présentation du Locasprint par Théo](https://docs.google.com/presentation/d/11oHal-JX8ZNK6cShqZwXBd3VadzPP-z7oCDnv67uatE)
 * [Transvision](https://transvision.mozfr.org/) pour rechercher les traductions déjà existantes dans la base de données des traductions Mozilla.
 * [Pontoon](https://pontoon.mozilla.org/fr/) la plate-forme en ligne pour traduire à peu près tout…
 * [La liste de diffusion](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
