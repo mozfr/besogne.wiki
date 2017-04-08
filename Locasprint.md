@@ -42,7 +42,9 @@ Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 * [Transvision](https://transvision.mozfr.org/) pour rechercher les traductions déjà existantes dans la base de données des traductions Mozilla.
 * [Pontoon](https://pontoon.mozilla.org/fr/) la plate-forme en ligne pour traduire à peu près tout…
 * [La liste de diffusion](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
-* Le guide de style 
+* [Le guide de style](https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction)
+* [Le canal IRC Mozilla francophone général](https://kiwiirc.com/client/irc.mozilla.org:6667/frenchmoz/?nick=locasprint5?)
+* [Le canal IRC Mozilla francophone sur la localisation (l10n)](https://kiwiirc.com/client/irc.mozilla.org:6667/l10n-fr/?nick=locasprint5l10n?)
 
 Comptes Mozilla francophone : @mozilla_fr<br>
 Facebook : frmozilla<br>
