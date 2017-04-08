@@ -26,6 +26,8 @@ _CityMapper_ : application [Android](https://play.google.com/store/apps/details?
 
 Référent : Pierre "Mozinet"
 
+Dossier MyPads des pads de traduction https://mypads.framapad.org/mypads/?/mypads/group/l10nparis-306bj97y6/view
+
 Article (édition spéciale) : [Le chemin d'une traduction d'article chez Mozilla francophone](https://blog.mozfr.org/post/2017/04/chemin-traduction-article-Mozilla-francophone "Le chemin d'une traduction d'article chez Mozilla francophone (7 avr. 2017) Mozinet, Communauté Mozilla francophone")
 
 Page de ce wiki : [Communication](https://github.com/mozfr/besogne/wiki/Communication "Communication · mozfr/besogne Wiki")
