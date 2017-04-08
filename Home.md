@@ -1,10 +1,5 @@
 #Bienvenue sur le wiki de Mozilla francophone
 
-## Les adresses utiles
-* [Transvision](https://transvision.mozfr.org/) pour rechercher les traductions déjà existantes dans la base de données des traductions Mozilla.
-* [Pontoon](https://pontoon.mozilla.org/fr/) la plate-forme en ligne pour traduire à peu près tout…
-* [La liste de diffusion](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
-* Le guide de style 
 ## Quelques pages à voir
 * [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
 * Un [agenda qui liste les événements ponctuels ou récurrents](Actualit%C3%A9s)
