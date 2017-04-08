@@ -14,6 +14,11 @@ Présentez-vous, faites-vous connaître !
 * Pour les tâches ponctuelles et les discussions informelles nous vous donnons rendez-vous sur IRC : irc://irc.mozilla.org/frenchmoz . Pour les discussions liées à la traduction, nous utilisons ce canal : irc://irc.mozilla.org/l10n-fr . Pour accéder à ces canaux, utilisez [Chatzilla](http://chatzilla.hacksrus.com/intro), [Thunderbird](https://www.mozilla.org/fr/thunderbird/) ou [Instantbird](http://www.instantbird.com/), par exemple. Si vous ne souhaitez pas installer un client de messagerie instantanée, vous pouvez utiliser Mibbit en ligne. Allez sur [cette page](http://w.mibbit.com/?server=irc.mozilla.org&channel=%23l10n-fr), choisissez un pseudo et cliquez sur _Connect_.
 * [En savoir plus sur IRC et la communauté francophone](IRC)
 
+### Terminologie
+Certains termes utilisés dans le domaine des logiciels et la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple on verra souvent : 
+* **localisation** (ou **l10n**) à la place de **traduction** ;
+* **chaîne** (de caractères), ou en anglais **string**, à la place de **segment** (de texte).
+
 ### La traduction des logiciels : Firefox, Thunderbird, SeaMonkey…
 L'équipe Mozilla francophone est au point là-dessus, mais accueillera volontiers :
 
