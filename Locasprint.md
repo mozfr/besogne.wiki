@@ -31,12 +31,12 @@ Page de ce wiki : [Communication](https://github.com/mozfr/besogne/wiki/Communic
 
 Mot-dièse/hashtag : #l10nParis
 
-Comptes Mozilla francophone : @mozilla_fr
-Facebook : frmozilla
-YouTube
+Comptes Mozilla francophone : @mozilla_fr<br>
+Facebook : frmozilla<br>
+YouTube<br>
 Flickr : compte et groupe mozfr pour verser vos photos du week-end
 
-Comptes Mozilla : @mozilla, @firefox...
-Facebook : Mozilla, Firefox
+Comptes Mozilla : @mozilla, @firefox...<br>
+Facebook : Mozilla, Firefox<br>
 Instagram : Mozillagram (nous y serons ce week-end)
 
