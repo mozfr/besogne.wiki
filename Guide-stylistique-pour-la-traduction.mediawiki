@@ -136,4 +136,6 @@ De même en français la séparation entre la partie entière et la partie déci
 == Divers ==
 '''Évènement''' : nous utilisons l’orthographe rectifiée pour « évènement » (et non « événement »).
 
-'''Web vs. web''' : lorsque ''web'' est utilisé comme un adjectif, il ne prend pas de majuscule. Lorsqu’il est utilisé comme un nom, il prend une majuscule. Ainsi, on écrira « le Web, du Web… » et « page web, site web, console web… ». La même règle s'applique pour ''internet''. Attention, il y a parfois confusion entre les deux termes même dans le texte source, demandez-vous toujours si l'on parle du réseau internet dans son ensemble (comprenant non seulement les sites web et leur contenu mais aussi les courriels, les échanges de fichiers via FTP ou P2P, etc.) et adaptez votre traduction en conséquence.
+'''Web vs. web''' : lorsque ''web'' est utilisé comme un adjectif, il ne prend pas de majuscule. Lorsqu’il est utilisé comme un nom, il prend une majuscule. Ainsi, on écrira « le Web, du Web… » et « page web, site web, console web… ». La même règle s'applique pour ''internet''. 
+
+Attention, il y a parfois confusion entre les deux termes même dans le texte source, demandez-vous toujours si l'on parle du réseau internet dans son ensemble (comprenant non seulement les sites web et leur contenu mais aussi les courriels, les échanges de fichiers via FTP ou P2P, etc.) ou seulement du Web sus-cité (les sites et leur contenu) et adaptez votre traduction en conséquence.
