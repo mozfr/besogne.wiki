@@ -50,6 +50,9 @@ Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 * [Le canal IRC Mozilla francophone général](https://kiwiirc.com/client/irc.mozilla.org:6667/frenchmoz/?nick=locasprint5?)
 * [Le canal IRC Mozilla francophone sur la localisation (l10n)](https://kiwiirc.com/client/irc.mozilla.org:6667/l10n-fr/?nick=locasprint5l10n?)
 
+## Restaurant
+Réservation chez [Kaitleen](https://www.lafourchette.com/restaurant/kaitleen/205581) à 19h30
+
 Comptes Mozilla francophone : @mozilla_fr<br>
 Facebook : frmozilla<br>
 YouTube<br>
