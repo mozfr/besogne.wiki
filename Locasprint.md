@@ -1,5 +1,7 @@
 # Locasprint (l10n)
 
+Raccourci vers cette page : bit.ly/l10nparis
+
 ## Quoi ?
 
 [Locasprint](https://mozfr.org/locasprint/ "Mozilla Francophone - Locasprint") n° 5
