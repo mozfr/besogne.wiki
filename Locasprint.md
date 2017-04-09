@@ -40,6 +40,7 @@ Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 * [Présentation sur la localisation sur MDN](https://sphinxknight.github.io/Presentation-MDN-locasprint/) 
 * [La liste de diffusion MDN (anglophone)](https://lists.mozilla.org/listinfo/dev-mdc) 
 * [Le canal IRC mdn #dev-mdc](https://kiwiirc.com/client/irc.mozilla.org:6667/mdn/?nick=l10nFR?)
+* [Liste des pages les plus vues en anglais qui sont à traduire ou à mettre à jour](https://public.etherpad-mozilla.org/p/top_mdn_l10n_fr)
 
 ## Les adresses utiles
 * [Présentation du Locasprint par Théo](https://docs.google.com/presentation/d/11oHal-JX8ZNK6cShqZwXBd3VadzPP-z7oCDnv67uatE)
