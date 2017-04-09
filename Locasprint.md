@@ -24,7 +24,7 @@ _CityMapper_ : application [Android](https://play.google.com/store/apps/details?
 
 ## Communication
 
-Référent : Pierre "Mozinet"
+Référent : Pierre "[Mozinet](https://mozillians.org/u/Mozinet "Fiches-horaires de Mozinet dans l'annuaire des Mozilliens")
 
 Dossier MyPads des pads de traduction https://mypads.framapad.org/mypads/?/mypads/group/l10nparis-306bj97y6/view
 
