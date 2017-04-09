@@ -18,7 +18,7 @@ Les 8 et 9 avril 2017
 Paris 9ᵉ
 
 **Métro** : Grands Boulevards, M8, M9, _sortie Musée Grévin_<br>
-Richelieu-Drouot, M8, M9, _sortie 3, boulevard Montmartre_
+Richelieu-Drouot, M8, M9, _sortie 3, rue Drouot_
 
 _CityMapper_ : application [Android](https://play.google.com/store/apps/details?id=com.citymapper.app.release&amp;hl=fr "Citymapper: Bus, Métro, Trains – Applications Android sur Google Play") et [iOS](https://itunes.apple.com/fr/app/apple-store/id469463298?mt=8 "Citymapper - Bus, Métro, Train pour Paris et plus dans l’App Store") (bus, métro, train pour Paris)
 
