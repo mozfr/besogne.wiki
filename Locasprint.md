@@ -32,6 +32,8 @@ Article (édition spéciale) : [Le chemin d'une traduction d'article chez Mozill
 
 Page de ce wiki : [Communication](https://github.com/mozfr/besogne/wiki/Communication "Communication · mozfr/besogne Wiki")
 
+A traduire : https://mensuel.framapad.org/p/Online_privacy_and_security
+
 Mot-dièse/hashtag : #l10nParis
 
 Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
