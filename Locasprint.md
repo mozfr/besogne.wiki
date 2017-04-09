@@ -58,6 +58,9 @@ Présentation de Mozinet : [bit.ly/l10ncom](https://bit.ly/l10ncom)
 
 [Mozillians.org](https://mozillians.org)
 
+## Sondage anonyme
+
+[Donnez-nous votre avis sur ce weekend !](https://www.surveygizmo.com/s3/3490223/Locasprint-fr)
 
 ## Restaurant
 Réservation chez [Kaitleen](https://www.lafourchette.com/restaurant/kaitleen/205581) à 19h30
