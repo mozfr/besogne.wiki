@@ -9,10 +9,13 @@ Les locaux parisiens de Mozilla sont prévus pour le travail des employés et l'
 Paris 9ᵉ ([plan libre](http://www.openstreetmap.org/node/2883451098 "Mozilla Paris sur OpenStreetMap"))
 
 ## Métro
+* station Richelieu-Drouot, M8, M9, _sortie 3, rue Drouot_, remontez ensuite le boulevard Montmartre
+* station Grands Boulevards, M8, M9, _sortie Musée Grévin_ : passez devant le musée Grévin et le Hard Rock Café, le bureau se trouvera sur votre droite, derrière une grande porte encadrée par deux colonnes 
 
-Grands Boulevards, M8, M9, _sortie Musée Grévin_
+![photo de l'entrée du bureau de Mozilla Paris](https://github.com/mozfr/besogne/blob/master/images/mozilla_paris.jpg)
 
-Richelieu-Drouot, M8, M9, _sortie 3, rue Drouot_
+
+
 
 ## Application pratique
 
