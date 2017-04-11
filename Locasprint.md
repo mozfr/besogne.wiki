@@ -80,7 +80,9 @@ Tout projet :
 
 [Mozillians.org](https://mozillians.org)
 
-Bien remplir ses comptes pour le travail sur le projet Mozilla et ses réseaux sociaux (accessibles aux Mozilliens au moins).
+Vous pouvez vous y inscrire en cliquant dans la page d'accueil sur « S'identifier » puis sur « Log in with email » et après avoir saisi votre adresse de courriel sur « Send email ». Un Mozillien qui connaît vos contributions viendra les décrire sur votre page et vous parrainer. Vous aurez ensuite accès aux informations classées pour les Mozilliens de l'annuaire.
+
+Merci de bien mentionner ses comptes pour le travail sur le projet Mozilla et ses réseaux sociaux (accessibles aux Mozilliens au moins).
 
 ## Sondage anonyme
 
