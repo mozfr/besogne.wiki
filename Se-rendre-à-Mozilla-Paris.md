@@ -2,6 +2,8 @@
 
 Les locaux parisiens de Mozilla sont prévus pour le travail des employés et l'accueil de réunions, ateliers, conférences et festivités.
 
+[raccourci vers cette page](http://bit.ly/mozillaparis)
+
 ## Adresse
 
 **Mozilla Paris**<br>
