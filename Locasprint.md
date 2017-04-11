@@ -39,6 +39,12 @@ _Référent : Pierre "[Mozinet](https://mozillians.org/u/Mozinet "Fiches-horaire
 * [Pad Fives issues that will determine the future of internet health](https://mypads.framapad.org/p/five-issues-that-will-determine-health-6p6cf97j5 "Pad Five issues that will determine...health - MyPads")
 
 Dérivé de ce dernier : [Online privacy and security](https://mensuel.framapad.org/p/Online_privacy_and_security "Online privacy and security – Framapad mensuel")
+### MDN 
+* 20 nouvelles pages
+* 152 révisions
+* 9 nouveaux contributeurs :)
+* Moins de 100 pages avec une revue éditoriale demandée
+* [Pad des pages les plus vues en anglais et qui doivent être traduites/mises à jour](https://public.etherpad-mozilla.org/p/top_mdn_l10n_fr)
 
 ## MDN
 
