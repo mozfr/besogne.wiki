@@ -61,13 +61,13 @@ Dérivé de ce dernier : [Online privacy and security](https://mensuel.framapad.
 ### Génériques
 
 * [La liste de diffusion](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
-* [Le canal IRC Mozilla francophone général](https://kiwiirc.com/client/irc.mozilla.org:6667/frenchmoz/?nick=locasprint5?)
-* [Le canal IRC Mozilla francophone de travail](https://kiwiirc.com/client/irc.mozilla.org:6667/mozfr/?nick=locasprint5?)
+* [Le canal IRC Mozilla francophone général #frenchmoz](https://kiwiirc.com/client/irc.mozilla.org:6667/frenchmoz/?nick=locasprint5?)
+* [Le canal IRC Mozilla francophone de travail #mozfr](https://kiwiirc.com/client/irc.mozilla.org:6667/mozfr/?nick=locasprint5?)
 
 ### L10n/Localisation
 
 Tout projet :
-* [Le canal IRC Mozilla francophone sur la localisation (l10n)](https://kiwiirc.com/client/irc.mozilla.org:6667/l10n-fr/?nick=locasprint5l10n?)
+* [Le canal IRC Mozilla francophone sur la localisation #l10n-fr](https://kiwiirc.com/client/irc.mozilla.org:6667/l10n-fr/?nick=locasprint5l10n?)
 
 ### MDN
 
