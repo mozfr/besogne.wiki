@@ -2,7 +2,7 @@ Les présentes conditions s’appliquent à tout le contenu présent sur des pag
 
 Chaque auteur d’une contribution à une de ces pages accepte qu’elle soit soumise aux conditions décrites dans cette page de Licence. Il lui appartient d’indiquer d’autres conditions de reprise et de mentionner tout droit contraire ou spécifique à sa connaissance.
 
-##Texte
+## Texte
 
 Sauf mention expresse contraire, tout le contenu textuel est disponible sous la licence *Creative Commons* [CC By-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr "Creative Commons — Attribution - Partage dans les Mêmes Conditions 4.0 International — CC BY-SA 4.0") ou supérieure ([texte officiel](https://creativecommons.org/licenses/by-sa/4.0/legalcode "Creative Commons — Attribution-ShareAlike 4.0 International — CC BY-SA 4.0")).
 
@@ -18,9 +18,9 @@ Selon les conditions suivantes :
 
 * Partage dans les mêmes conditions — Dans le cas où vous effectuez un remix, que vous transformez, ou créez à partir du matériel composant l’Œuvre originale, vous devez diffuser l’Œuvre modifiée dans les mêmes conditions, c’est à dire avec la même licence avec laquelle l’Œuvre originale a été diffusée.
 
-## Graphismes
+## Graphismes ou sons
 
-Tous les éléments graphiques du site – photos, dessins, images, thèmes, icônes… – ne sont pas couverts par la licence ci-dessus. Tous les droits sont réservés.
+Tous les éléments graphiques du site – photos, dessins, images, thèmes, icônes… – ne sont pas couverts par la licence ci-dessus. Tous les droits sont réservés. Il en va de même pour les fichiers son.
 
 Cela ne veut pas dire que vous ne pourriez en aucun cas les réutiliser, mais vous devez vous enquérir des conditions de réutilisation de chaque élément graphique ou demander une autorisation spécifique pour chacun.
 
