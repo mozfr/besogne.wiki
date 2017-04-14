@@ -28,6 +28,7 @@
 * [[Premiers pas avec Pontoon]]
 * [[Traduction de Sumo]]
 * [[Firefox & Vous]]
+* [[Étapes d'une traduction d'article]]
 * [[Migration de l10n central vers aurora]]
 * [[Mise à jour de la traduction des produits Mozilla]]
 * [[Proposer un correctif de traduction pour Firefox]]
