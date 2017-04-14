@@ -22,7 +22,7 @@ Selon les conditions suivantes :
 
 Tous les éléments graphiques du site – photos, dessins, images, thèmes, icônes… – ne sont pas couverts par la licence ci-dessus. Tous les droits sont réservés. Il en va de même pour les fichiers son.
 
-Cela ne veut pas dire que vous ne pourriez en aucun cas les réutiliser, mais vous devez vous enquérir des conditions de réutilisation de chaque élément graphique ou demander une autorisation spécifique pour chacun.
+Cela ne veut pas dire que vous ne pourriez en aucun cas les réutiliser, mais vous devez vous enquérir des conditions de réutilisation de chaque élément graphique ou sonore, ou demander une autorisation spécifique pour chacun.
 
 ## Contenus hérités
 
