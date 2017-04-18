@@ -107,6 +107,23 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Multiple content processes is being launched in Firefox 55. This enables multiple content processes, instead of the single content process currently used.
 
 18 avr. 2017 : [Firefox L10n Report – Nightly 55](https://blog.mozilla.org/l10n/2017/04/18/firefox-l10n-report-nightly-55/ "Firefox L10n Report – Nightly 55 (18 avr. 2017) Francesco Lodolo,Mozilla L10N"), Mozilla L10N
+> **Browser**
+>
+> Preferences are going to be [heavily reorganized](https://bugzilla.mozilla.org/show_bug.cgi?id=1335907). 13 existing files (513 strings) have been copied from /preferences to /preferences-old as part of merge day migration scripts.
+>
+> In some other cases, you will have to translate new strings twice, since the new preferences are currently only enabled in Nightly (hidden behind a preference), and might not move to Beta with Firefox 55.
+>
+> **Mobile**
+>
+> Searchplugins are now managed similarly to desktop. The entire mobile/searchplugins folder is not used anymore and has been removed as part of merge day.
+>
+> **New Languages**
+>
+> A few new languages are moving to Beta (and later release) with Firefox 54:
+>
+>* Burmese (my) for desktop.
+>* Bulgarian (bg) and Kabyle (kab) for Android.
+
 
 ## Firefox 56
 
