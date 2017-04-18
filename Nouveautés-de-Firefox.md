@@ -14,13 +14,9 @@ Sommaire : [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Firefox 54](
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
-## Firefox 52
+## Firefox 53
 
-(Nightly depuis le 19/9/2016, Aurora depuis le 24/11/2016, en bêta vers le 25/01/2017)
-
-[Notes WebRTC](https://wiki.mozilla.org/Media/WebRTC/ReleaseNotes/52)
-
-[Firefox 52 ESR en rédaction sur LinuxFr.org](https://linuxfr.org/redaction/news/firefox-52-esr "Firefox 52 ESR - LinuxFr.org")
+(En Nightly depuis le 15/11/2016, en Aurora vers le 27/01/2017, sortira le mercredi 19/04/2017 à cause du lundi de Pâques)
 
 _Report de Firefox 50, 51_
 
@@ -39,22 +35,8 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 ----
 
-18 oct. 2016 : Phasing Out SHA-1 on the Public Web, J.C. Jones, Mozilla Security Blog https://blog.mozilla.org/security/2016/10/18/phasing-out-sha-1-on-the-public-web/ 
-21 nov. 2016 : Google, Microsoft et Mozilla bloqueront les certificats SHA-1 (protocole de hachage cryptographique) en début d'année prochaine, Vincent Hermann, NextInpact http://www.nextinpact.com/news/102211-google-microsoft-et-mozilla-bloqueront-certificats-sha-1-en-debut-dannee-prochaine.htm  
-25 févr. 2017 : La fin de SHA-1 sur le Web public - Communauté Mozilla francophone https://blog.mozfr.org/post/2017/02/fin-SHA-1-Web-public  
-25 févr. 2017 : The end of SHA-1 on the Public Web, James “J.C.” Jones, Mozilla Security Blog https://blog.mozilla.org/security/2017/02/23/the-end-of-sha-1-on-the-public-web/
-> Comme annoncé à l’automne dernier, nous avons désactivé SHA-1 pour un nombre de plus en plus grand d’utilisateurs de Firefox depuis la sortie de Firefox 51 avec une technique de retrait progressive. Demain, cette politique de dépréciation touchera tous les utilisateurs de Firefox. Elle est activée par défaut dans Firefox 52.
-24 oct. 2016 : SHA-1 certificates issued by public CA will no longer be accepted (Affecting) – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/docs/2016/sha-1-certificates-issued-by-public-ca-will-no-longer-be-accepted/
-
-19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm  
+19 sept. 2016 : Firefox : une première ébauche du nouveau débogueur open source, Vincent Hermann, Nextinpact ; testable dans Firefox Nightly http://www.nextinpact.com/news/101422-firefox-premiere-ebauche-nouveau-debogueur-open-source.htm
 > Debugger rewrite in HTML, Console rewrite in HTML, Responsive Design Mode rewrite in HTML (A rewrite of Responsive Design Mode using HTML adds new features like a device selector (applies size, UA, dPR), UI redesign, and there's more still to come.) https://developer.mozilla.org/en-US/Firefox/Experimental_features#Developer_Tools
-
-30 sept. 2016 : Devtools: New Responsive Mode landed today in Firefox Nightly! http://imgur.com/a/ExOpP
-
-~~4 oct. 2016 : Enfin. La Nightly du jour abandonne la prise en charge des plugins autres que Flash. Plus d'applets Java ni de vidéos Silverlight. Firefox Site Compat @FxSiteCompat : Finally. Today's @FirefoxNightly drops plug-in support other than Flash. No more Java applets & Silverlight videos. https://bugzil.la/1269807 https://twitter.com/FxSiteCompat/status/783158803625803776~~  
-~~17 oct. 2016 : These Weeks in Firefox: Issue 3, mconley, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/these-weeks-in-firefox-issue-3/~~
->~~ddurst happily reports that [Nightly is currently blocking all NPAPI plugins except for Flash](https://bugzilla.mozilla.org/show_bug.cgi?id=1269807)!~~
->~~This is done behind a pref, which will be disabled for ESR 52, but enabled for release 52. In the next cycle, the pref will be removed and this will be hardcoded.~~
 
 7 oct. 2016 : Firefox sandbox on Linux tightened, Gian-Carlo Pascutto, Garf's blog http://www.morbo.org/2016/10/firefox-sandbox-on-linux-tightened.html
 
@@ -67,8 +49,6 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
 Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
 
-14 oct. 2016 : Windows XP and Vista Long Term Support Plan (move Windows XP/Vista users to ESR 52), Peter Dolanjski, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/W6pUpP_FbZY
-
 23 nov. 2016 : Bugzilla@Mozilla : Bug 1282768 – Convert permission notifications to use two buttons instead of the drop-down menu https://bugzilla.mozilla.org/show_bug.cgi?id=1282768 New permission doorhanger UI has landed!  
 Bugzilla@Mozilla : Bug 1271765 – Visual refresh of media controls https://bugzilla.mozilla.org/show_bug.cgi?id=1271765 The new HTML-based visual video controls have landed!  
 They also note that work on the contextual warning for insecure passwords made great progress and is currently slated for Firefox 52. Flip `security.insecure_field_warning`.contextual.enabled to true and `signon.autofillForms.http` to false to test the feature. Bugzilla@Mozilla : Bug 1240829 – [userstory] Contextual Feedback on Insecure Passwords https://bugzilla.mozilla.org/show_bug.cgi?id=1240829  
@@ -78,14 +58,12 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 14 nov. 2016 : Firefox L10n Report – Aurora 52, Francesco Lodolo, Mozilla L10N https://blog.mozilla.org/l10n/2016/11/14/firefox-l10n-report-aurora-52/
 > The entire /searchplugins folder was removed as part of Merge Day. Searchplugins are now stored directly in mozilla-central.
 
-4 déc. 2016 : Firefox 51 Beta and 52 Developer Edition come with some important changes,  Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-51-beta-and-52-developer-edition-come-with-some-important-changes/
+4 déc. 2016 : Firefox 51 Beta and 52 Developer Edition come with some important changes, Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-51-beta-and-52-developer-edition-come-with-some-important-changes/
 > Firefox 52 will [enable touch event support on Windows desktop](https://www.fxsitecompat.com/en-CA/docs/2016/touch-event-support-has-been-re-enabled-on-windows-desktop/). As explained in the document, you should never rely on touch events to detect mobile, or your site will be unusable for people using a touchscreen laptop.
 
 10 janv. 2016 : Mozilla prévoit de retirer le module de déchiffrement de contenu Adobe Primetime de Firefox 52 in Firefox 52: Adobe Primetime CDM removal, Martin Brinkmann, gHacks http://www.ghacks.net/2017/01/10/firefox-52-adobe-primetime-cdm-removal/
 
-## Firefox 53
-
-(En Nightly depuis le 15/11/2016, en Aurora vers le 27/01/2017)
+----
 
 27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
 
