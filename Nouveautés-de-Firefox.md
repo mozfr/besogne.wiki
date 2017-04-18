@@ -3,7 +3,7 @@ Cette page du groupe de travail [[Communication]] sert à recenser les nouveaut�
 Sommaire : [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
 
 
-| Version | Notes finales | Notes bêta | ~~Notes Aurora~~ | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
+| Version | Notes finales | Notes bêta | Notes ~~Aurora~~ | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
 |---------| ------------- | ---------- | ------------ | ------------------ | ----------------------- | --------------- |--------------- |
 | 53 Desktop | 18 avr. 2017 | [10 mars 2017](https://www.mozilla.org/en-US/firefox/53.0beta/releasenotes/) | [~ 23 janv. 2017](https://www.mozilla.org/en-US/firefox/53.0a2/releasenotes/) | [53 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/53 "Firefox 53 for developers – Mozilla – MDN") | [53](https://www.fxsitecompat.com/en-CA/versions/53/ "Firefox 53 Site Compatibility – Firefox Site Compatibility") | [28 févr. 2017](https://blog.mozilla.org/addons/2017/02/28/compatibility-for-firefox-53/ "Add-on Compatibility for Firefox 53 (28 févr. 2017) Jorge Villalobos, Mozilla Add-ons Blog") | [25 janv. 2017](https://blog.mozilla.org/addons/2017/01/25/webextensions-in-firefox-53/ "WebExtensions in Firefox 53 (25 janv. 2017) Andy McKay, Mozilla Add-ons Blog") |
 | 53 Android | 18 avr. 2017 | [~ 7 mars 2017](https://www.mozilla.org/en-US/firefox/android/53.0beta/releasenotes/) | [~ 23 janv. 2017](https://www.mozilla.org/en-US/firefox/android/53.0a2/releasenotes/) |  |  |  |  |
@@ -18,7 +18,7 @@ Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
 (En Nightly depuis le 15/11/2016, en Aurora vers le 27/01/2017, sortira le mercredi 19/04/2017 à cause du lundi de Pâques)
 
-_Report de Firefox 50, 51_
+_Report de Firefox 50-52_
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
