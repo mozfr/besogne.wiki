@@ -9,7 +9,7 @@ Sommaire : [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Firefox 54](
 | 53 Android | 18 avr. 2017 | [~ 7 mars 2017](https://www.mozilla.org/en-US/firefox/android/53.0beta/releasenotes/) | [~ 23 janv. 2017](https://www.mozilla.org/en-US/firefox/android/53.0a2/releasenotes/) |  |  |  |  |
 | 54 Desktop | 13 juin 2017 | ~ 17 avr. 2017 | N/A | [54 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/54 "Firefox 54 for developers – Mozilla – MDN") | [54](https://www.fxsitecompat.com/en-CA/versions/54/ "Firefox 54 Site Compatibility – Firefox Site Compatibility") | [5 avr. 2017](https://blog.mozilla.org/addons/2017/04/05/compatibility-firefox-54/ "Add-on Compatibility for Firefox 54 (5 avr. 2017) Mozilla Add-ons Blog") | [13 mars 2017](https://blog.mozilla.org/addons/2017/03/13/webextensions-firefox-54/ "WebExtensions in Firefox 54 (13 mars 2017) Andy McKay, Mozilla Add-ons Blog") |
 | 54 Android | 13 juin 2017 | ~ 17 avr. 2017 | N/A |  |  |  |
-| 55 Desktop | 8 août 2017 | ~ 12 juin 2017 | N/A | 55 – MDN | 55 |  |
+| 55 Desktop | 8 août 2017 | ~ 12 juin 2017 | N/A | [55 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/55 "Firefox 55 for developers – Mozilla – MDN") | 55 |  |
 | 55 Android | 8 août 2017 | ~ 12 juin 2017 | N/A |  |  |  |
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
