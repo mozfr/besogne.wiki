@@ -27,11 +27,13 @@ Vous pouvez indiquer sur la [liste](https://mozfr.org/liste) le lien vers vos ph
 
 [Album de Mozinet](https://flic.kr/s/aHskSBgNpb)
 
+[Album du compte communautaire](https://flic.kr/s/aHskXVQm43)
+
 ## Réalisations
 
 ### [Communication](https://github.com/mozfr/besogne/wiki/Communication "Communication · mozfr/besogne Wiki")
 
-_Référent : Pierre "[Mozinet](https://mozillians.org/u/Mozinet "Fiches-horaires de Mozinet dans l'annuaire des Mozilliens")"_
+_Référent : Pierre “[Mozinet](https://mozillians.org/u/Mozinet "Fiches-horaires de Mozinet dans l'annuaire des Mozilliens")”_
 
 [Dossier MyPads](https://mypads.framapad.org/mypads/?/mypads/group/l10nparis-306bj97y6/view) des pads de traduction :
 
@@ -42,11 +44,35 @@ Dérivé de ce dernier : [Online privacy and security](https://mensuel.framapad.
 
 ### MDN
 
+_Référent : Julien “Sphinx”_
+
 * 20 nouvelles pages
 * 152 révisions
 * 9 nouveaux contributeurs :)
 * Moins de 100 pages avec une revue éditoriale demandée
 * [Pad des pages les plus vues en anglais et qui doivent être traduites/mises à jour](https://public.etherpad-mozilla.org/p/top_mdn_l10n_fr)
+
+### Logiciels et marketing
+
+_Référent : Théo_
+
+https://www.mozilla.org/fr/internet-health/open-innovation/  
+https://www.mozilla.org/fr/internet-health/digital-inclusion/
+
+https://www.mozilla.org/fr/foundation/leadership-network/  
+https://www.mozilla.org/fr/foundation/advocacy/  
+https://www.mozilla.org/fr/foundation/issues/
+
+https://www.mozilla.org/fr/firefox/all/  
+https://www.mozilla.org/fr/firefox/nightly/all/  
+https://www.mozilla.org/fr/firefox/beta/all/ et les variantes pour Android…
+
+Mise à jour de la page d’accueil : https://advocacy.mozilla.org/fr  
+Traduction des _snippets_ de mai  
+Traduction de _Firefox Screenshots_  
+Mise à jour d’_Activity Stream_  
+Corrections sur : https://www.mozilla.org/fr/about/manifesto/  
+Quelques chaînes par-ci par-là pour Focus pour Android, AMO…
 
 ## Outils
 
