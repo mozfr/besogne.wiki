@@ -17,7 +17,7 @@ Mot-dièse/hashtag : **#l10nParis**
 * [Présentation de Théo](https://docs.google.com/presentation/d/11oHal-JX8ZNK6cShqZwXBd3VadzPP-z7oCDnv67uatE/edit)
 * [Présentation sur MDN de Sphinx](https://sphinxknight.github.io/Presentation-MDN-locasprint/)
 * [Présentation communication de Mozinet](https://bit.ly/l10ncom)
-* Présentation d'Alizée
+* [Présentation d'Alizée](https://fr.slideshare.net/ThoChevalier/locasprint-5-inclusivit)
 
 Article (édition spéciale) : [Le chemin d'une traduction d'article chez Mozilla francophone](https://blog.mozfr.org/post/2017/04/chemin-traduction-article-Mozilla-francophone "Le chemin d'une traduction d'article chez Mozilla francophone (7 avr. 2017) Mozinet, Communauté Mozilla francophone")
 
