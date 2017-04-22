@@ -27,7 +27,7 @@ Le champ de recherche se trouve en haut à droite. Y coller le nom du fichier et
 
 === Traduction des chaînes nouvelles et modifiées ===
 
-Nous utilisons Pontoon pour mettre à jour les traductions des logiciels, par exemple pour Firefox pour ordinateurs : [https://pontoon.mozilla.org/fr/firefox/](Projet Firefox sur Pontoon).
+Nous utilisons Pontoon pour mettre à jour les traductions des logiciels, par exemple pour Firefox pour ordinateurs : [https://pontoon.mozilla.org/fr/firefox/ Projet Firefox sur Pontoon].
 
 Consulter éventuellement bugzilla si la fonctionnalité semble obscure.
 
