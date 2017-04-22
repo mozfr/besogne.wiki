@@ -1,17 +1,15 @@
 Voici la procédure habituellement utilisée pour mettre à jour la traduction des produits Mozilla.
 
 == Contexte ==
-Traditionnellement, l'équipe MozFr traduit les logiciels à la source et le plus tôt possible. Cela signifie que nous essayons de traduire chaque version dès sa phase ''nightly'' sans attendre son passage en ''aurora'' ou ''beta''. Cela permet de travailler par petites touches selon les disponibilités de chacun et de ne pas stresser à l'approche d'une sortie importante.
-
-Nous n'utilisons pas vraiment d'outils en ligne spécifiques à la traduction (sauf le glossaire [http://transvision.mozfr.org/?locale=fr Transvision] bien entendu), mais plutôt des éditeurs de texte et la ligne de commande.
+Traditionnellement, l'équipe MozFr traduit les logiciels à la source et le plus tôt possible. Cela signifie que nous essayons de traduire chaque version dès sa phase ''nightly''.
 
 == Procédure de mise à jour ==
 === Identification de la tâche à réaliser ===
 Pour savoir ce qu'il y a à traduire, le plus important est de surveiller le [https://l10n.mozilla.org/teams/fr tableau de bord pour le français].
 
-Lorsque de nouvelles chaînes sont ajoutées en anglais, un script de comparaison le signale automatiquement sous la forme d'une mention ''xx missing'' en rouge pour le ''Tree'' correspondant. Il s'agit d'une combinaison d'un logiciel et d'une étape de développement (par exemple : Firefox Aurora, Thunderbird Beta, SeaMonkey Central, etc.)
+Lorsque de nouvelles chaînes sont ajoutées en anglais, un script de comparaison le signale automatiquement sous la forme d'une mention ''xx missing'' en rouge pour le ''Tree'' correspondant. Il s'agit d'une combinaison d'un logiciel et d'une étape de développement (par exemple : Firefox Central, Thunderbird Beta, SeaMonkey Central, etc.)
 
-Les cases qui correspondent à la phase ''nightly'' sont celles qui se terminent par "Central". Ce sont celles sur lesquelles on travaille le plus souvent puisque c'est là que se fait le développement de nouvelles fonctionnalités. Plus rarement, certains changements apparaissent en phase ''aurora'', et les versions beta devraient rester tout le temps dans le vert.
+Les cases qui correspondent à la phase ''nightly'' sont celles qui se terminent par "Central". Ce sont celles sur lesquelles on travaille le plus souvent puisque c'est là que se fait le développement de nouvelles fonctionnalités. Les versions beta devraient rester tout le temps dans le vert.
 
 Si une mention ''missing'' apparait sur la page de l'équipe, cliquer dessus pour arriver sur la page de comparaison (lettre "C" (=comparaison) dans la colonne Stats du Dashboard).
 
@@ -25,58 +23,14 @@ Pour savoir ce qui se passe dans la tête des développeurs et que la modificati
 ; Pour Firefox/Fennec central (nightly) : http://hg.mozilla.org/mozilla-central/summary
 ; Pour Thunderbird/SeaMonkey/Calendar central : http://hg.mozilla.org/comm-central/summary
 
-; Pour Firefox/Fennec aurora : http://hg.mozilla.org/releases/mozilla-aurora/
-; Pour Thunderbird/SeaMonkey/Calendar aurora : http://hg.mozilla.org/releases/comm-aurora/
-
-(Pour une version beta, remplacer aurora par beta.)
-
 Le champ de recherche se trouve en haut à droite. Y coller le nom du fichier et frapper violemment sur Entrée. Identifier le premier résultat de la liste et cliquer sur "diff". (Il peut être nécessaire de remonter plusieurs changements en arrière si on a laissé un peu les choses filer ou que plusieurs modifications ont eu lieu le même jour).
 
-=== Téléchargement ou mise à jour des fichiers de la traduction ===
-Pour obtenir une copie de travail des fichiers de la traduction, il faudra faire un ''clone'' d'un des dépôts listés ci-dessus, de la même manière que si l'on voulait [[proposer un correctif de traduction pour Firefox]], sauf qu'on souhaite ici un accès en écriture et que l'on utilisera donc le protocole de sécurité SSH. 
-
-Par exemple :
- hg clone ssh://hg.mozilla.org/l10n-central/fr/
-
-Pour la manière de créer ses clés et de les utiliser sous différents OS, voir les articles suivants :
-* [[Utilisation de Mercurial avec SSH sous Linux]]
-* [[Utilisation de Mercurial avec SSH sous Windows]] 
-
-Si on a déjà une copie de travail locale, on peut juste faire un ''pull -u''.
-
 === Traduction des chaînes nouvelles et modifiées ===
-C'est à ce moment qu'il faut traduire en répercutant les changements observés dans le diff dans les différents fichiers en français. Avant de commencer, ne pas oublier de faire un ''pull'' sur les fichiers de la traduction au cas où quelqu'un d'autre a effectué des changements.
 
-Dans le cas d'un nouveau fichier, il peut être plus pratique de partir de sa version "raw" (cliquer sur ''file'' à côté du nom du fichier dans le diff, puis sur ''raw'' dans le bandeau en haut). 
+Nous utilisons Pontoon pour mettre à jour les traductions des logiciels, par exemple pour Firefox pour ordinateurs : [https://pontoon.mozilla.org/fr/firefox/](Projet Firefox sur Pontoon).
 
 Consulter éventuellement bugzilla si la fonctionnalité semble obscure.
 
 Si certaines chaînes impliquent des ''accesskey''s, regarder [https://developer.mozilla.org/fr/FAQ_et_r%C3%A8gles_pour_les_accesskeys_en_XUL ici] ou [http://www.babelzilla.org/index.php?option=com_content&task=view&id=330&Itemid= là] pour savoir qu'en faire.
-
-=== Envoi des traductions mises à jour ===
-Pour terminer : 
-* Faire un ''commit'' reprenant les modifications pour le bug, et dans la mesure du possible indiquer son numéro dans le commentaire (ça deviendra un lien cliquable dans le changelog). On peut ajouter des tags qui ne servent à rien si ça nous amuse. Par exemple : "[browser] Bug 123467 - Add a confusing setting in the preferences dialog."
-* Faire un ''push'' ou passer au fichier suivant dans la page de comparaison
-* Faire un ''push'' et passer à la case rouge suivante sur le dashboard
-
-== Suivi des modifications ==
-Puisqu'on est idéalement plusieurs à travailler sur la traduction des logiciels, il peut être intéressant de suivre les modifications effectuées par les autres.
-
-Lorsque le ''pull -u'' avant une mise à jour renvoie des résultats, il peut être utile de vérifier les changements effectués. 
-
-Par ailleurs, si vous n'êtes pas à l'aise avec le reste de la procédure, la relecture est aussi l'une des activités les plus importantes. Toutes les explications en détail dans [[proposer un correctif de traduction pour Firefox]].
-
-Voici où peuvent être suivies les mises à jour :
-; pour l10n-central (nightly) : http://hg.mozilla.org/l10n-central/fr/
-; pour aurora : http://hg.mozilla.org/releases/l10n/mozilla-aurora/fr/
-; pour beta : http://hg.mozilla.org/releases/l10n/mozilla-beta/fr/
-; pour release : http://hg.mozilla.org/releases/l10n/mozilla-release/fr/
-
-== Mode difficile : migrer de central vers aurora ==
-Toutes les [https://wiki.mozilla.org/RapidRelease/Calendar 6 semaines], selon le [https://wiki.mozilla.org/Releases#Upcoming_Releases cycle de développement de Mozilla], les changements apportés sur l10n-central doivent être portés vers aurora. On le remarque très vite parce que tout ce qui concerne aurora devient rouge avec de nombreuses chaînes manquantes. Pas de panique, c'est normal.
-
-L'explication détaillé se trouve sur cette page : https://developer.mozilla.org/en/Uplifting_a_Localization_from_central_to_aurora
-
-Je la trouve un peu compliquée pour pas grand chose donc en voici [[Migration de l10n-central vers aurora|une version simplifiée]].
 
 [[Catégorie:Traduction]]
