@@ -100,6 +100,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
 > Sandboxing will be launched in Firefox 54. Additional security restrictions will prevent certain forms of file access from content processes.
 
+30 mars 2017 : Developer Edition 54: New inspector and debugger features, MDN help in the netmonitor, and more, Patrick Brosset, Mozilla Hacks https://hacks.mozilla.org/2017/03/developer-edition-54-new-inspector-and-debugger-features/
+
 ## Firefox 55
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
