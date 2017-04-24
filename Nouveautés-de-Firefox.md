@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes ~~Aurora~~ | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -8,7 +8,7 @@ Sommaire : [Firefox 52](#firefox-52) | [Firefox 53](#firefox-53) | [Firefox 54](
 | 53 Desktop | 18 avr. 2017 | [10 mars 2017](https://www.mozilla.org/en-US/firefox/53.0beta/releasenotes/) | [~ 23 janv. 2017](https://www.mozilla.org/en-US/firefox/53.0a2/releasenotes/) | [53 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/53 "Firefox 53 for developers – Mozilla – MDN") | [53](https://www.fxsitecompat.com/en-CA/versions/53/ "Firefox 53 Site Compatibility – Firefox Site Compatibility") | [28 févr. 2017](https://blog.mozilla.org/addons/2017/02/28/compatibility-for-firefox-53/ "Add-on Compatibility for Firefox 53 (28 févr. 2017) Jorge Villalobos, Mozilla Add-ons Blog") | [25 janv. 2017](https://blog.mozilla.org/addons/2017/01/25/webextensions-in-firefox-53/ "WebExtensions in Firefox 53 (25 janv. 2017) Andy McKay, Mozilla Add-ons Blog") |
 | 53 Android | 18 avr. 2017 | [~ 7 mars 2017](https://www.mozilla.org/en-US/firefox/android/53.0beta/releasenotes/) | [~ 23 janv. 2017](https://www.mozilla.org/en-US/firefox/android/53.0a2/releasenotes/) |  |  |  |  |
 | 54 Desktop | 13 juin 2017 | ~ 17 avr. 2017 | N/A | [54 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/54 "Firefox 54 for developers – Mozilla – MDN") | [54](https://www.fxsitecompat.com/en-CA/versions/54/ "Firefox 54 Site Compatibility – Firefox Site Compatibility") | [5 avr. 2017](https://blog.mozilla.org/addons/2017/04/05/compatibility-firefox-54/ "Add-on Compatibility for Firefox 54 (5 avr. 2017) Mozilla Add-ons Blog") | [13 mars 2017](https://blog.mozilla.org/addons/2017/03/13/webextensions-firefox-54/ "WebExtensions in Firefox 54 (13 mars 2017) Andy McKay, Mozilla Add-ons Blog") |
-| 54 Android | 13 juin 2017 | ~ 17 avr. 2017 | N/A |  |  |  |
+| 54 Android | 13 juin 2017 | [21 avr. 2017](https://www.mozilla.org/en-US/firefox/android/54.0beta/releasenotes/ "Firefox for Android — Beta Notes (54.0beta) — Mozilla") | N/A |  |  |  |
 | 55 Desktop | 8 août 2017 | ~ 12 juin 2017 | N/A | [55 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/55 "Firefox 55 for developers – Mozilla – MDN") | [55](https://www.fxsitecompat.com/en-CA/versions/55/ "Firefox 55 Site Compatibility – Firefox Site Compatibility") |  |
 | 55 Android | 8 août 2017 | ~ 12 juin 2017 | N/A |  |  |  |
 
