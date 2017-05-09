@@ -49,6 +49,7 @@ Nous pouvons aussi **traduire** des articles de l'anglais vers le français, et 
 * [Facebook frmozilla](https://www.facebook.com/frmozilla/ "Mozilla francophone sur Facebook")
 * [Twitter @mozilla_fr](https://twitter.com/mozilla_fr "Mozilla francophone (@mozilla_fr) sur Twitter")
 * [Twitter @Firefox_fr](https://twitter.com/firefox_FR "Firefox en français (@firefox_FR) sur Twitter")
+* [Mastodon @Mozilla@mamot.fr](https://mamot.fr/@Mozilla "Mozilla francophone (@Mozilla@mamot.fr) sur l'instance Mastodon de La Quadrature du Net") *expérience*
 
 Si vous voulez en ajouter d'autres, venez nous en parler.
 
