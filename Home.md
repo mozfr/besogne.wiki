@@ -21,7 +21,7 @@ Chaque groupe de travail de la communauté Mozilla francophone a sa catégorie s
 Passons tout de suite à une présentation rapide des groupes de travail…
 
 ### Traduction
-Vous saurez tout ou presque en [suivant ce lien](Traduction)
+Vous saurez tout ou presque en [suivant ce lien](Traduction).
 
 Référent : __[Goofy](https://twitter.com/goofy_fr)__
 
@@ -38,19 +38,20 @@ Référent : __Pascalc__
 * [Forums Geckozone](http://forums.mozfr.org)
 * [SUMO](http://support.mozilla.org), assistance de Mozilla pour Firefox, Thunderbird… 
 * …
+
 [Plus d'informations](Assistance)
 
 Référent : __personne pour le moment, n'hésitez pas à vous porter volontaire 😄__.
 
-### Éducation & Promotion technique
-Pour tout ceux qui veulent parler des techno web, expliquer leur usage et promouvoir les standards du Web.
-Plus de détails sur [la page dédiée](Techno)
+### Éducation & promotion technique
+Pour tous ceux qui veulent parler des techno web, expliquer leur usage et promouvoir les standards du Web.
+Plus de détails sur [la page dédiée](Techno).
 
 Référent : __[Jeremie](http://twitter.com/JeremiePat)__
 
 ### Communication
 
-Objectifs du groupe :
+Objectifs du [groupe](Communication) :
 * Accueillir et guider les nouveaux arrivants
 * Trouver des représentants pour les événements
 * Trouver de nouveaux membres
@@ -67,6 +68,7 @@ Référent : __[Mozinet](https://twitter.com/Mozinet)__
 * Initiation à la programmation de site web avec HTML et CSS
 
 Référents : [My Lê](https://twitter.com/l_myle_l), Arroway, [ksad](https://twitter.com/ksadorf), [Yann Sionneau](https://twitter.com/yannsionneau).
+
 Site : [http://webmaker.org](webmaker.org)
 
 ### Autres activités
