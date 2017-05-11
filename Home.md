@@ -1,4 +1,4 @@
-#Bienvenue sur le wiki de Mozilla francophone
+# Bienvenue sur le wiki de Mozilla francophone
 
 ## Quelques pages à voir
 * [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
