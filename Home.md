@@ -55,7 +55,7 @@ Objectifs du groupe :
 * Trouver des représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
-* [Twitter](https://twitter.com/mozilla_fr), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), etc.
+* [Twitter](https://twitter.com/mozilla_fr), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
 Référent : __[Mozinet](https://twitter.com/Mozinet)__
