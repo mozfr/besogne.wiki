@@ -140,6 +140,10 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 16 févr. 2017 : Improving Themes in Firefox, Justin Dolske, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/24/improving-themes-in-firefox/
 > Our goal is to have this in place before Firefox 57 ships in November, which will end support for Complete Themes. We currently expect early testing to begin in Nightly over the next few months.
 
+13 mai 2017 : Firefox 57 aura une fonctionnalité pour « rechercher un module équivalent » pour les extensions qui ne seront plus prises en charge alors : Firefox 57 gets &quot;find a replacement&quot; feature for unsupported extensions, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/13/firefox-57-gets-find-a-replacement-feature-for-unsupported-extensions/
+
+14 mai 2017 : Objectif Firefox 57 : de nouvelles maquettes du thème redessiné Photon émergent : Firefox 57: new Photon design screenshots, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/14/firefox-57-new-photon-design-screenshots/
+
 ## Test Pilot
 
 18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
