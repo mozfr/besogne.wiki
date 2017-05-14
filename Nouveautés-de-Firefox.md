@@ -124,6 +124,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 >* Burmese (my) for desktop.
 >* Bulgarian (bg) and Kabyle (kab) for Android.
 
+4 mai 2017 : Firefox propose l'option « Toujours ouvrir dans ce conteneur », qui permet de réduire le risque d'être victime d'un site de hameçonnage, Stéphane le calme, Developpez https://www.developpez.com/actu/134147/Firefox-propose-l-option-Toujours-ouvrir-dans-ce-conteneur-qui-permet-de-reduire-le-risque-d-etre-victime-d-un-site-de-hameconnage/
+
 
 ## Firefox 56
 
