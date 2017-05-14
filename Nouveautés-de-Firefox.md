@@ -106,6 +106,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
 > Multiple content processes is being launched in Firefox 55. This enables multiple content processes, instead of the single content process currently used.
 
+7 mars 2017 : Mozilla updating Firefox preferences, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/07/mozilla-updating-firefox-preferences/
+
 14 mars 2017 : Firefox 55: Geolocation requires secure origin, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/14/firefox-55-geolocation-requires-secure-origin/
 
 18 avr. 2017 : [Firefox L10n Report – Nightly 55](https://blog.mozilla.org/l10n/2017/04/18/firefox-l10n-report-nightly-55/ "Firefox L10n Report – Nightly 55 (18 avr. 2017) Francesco Lodolo,Mozilla L10N"), Mozilla L10N
@@ -128,6 +130,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 4 mai 2017 : Firefox propose l'option « Toujours ouvrir dans ce conteneur », qui permet de réduire le risque d'être victime d'un site de hameçonnage, Stéphane le calme, Developpez https://www.developpez.com/actu/134147/Firefox-propose-l-option-Toujours-ouvrir-dans-ce-conteneur-qui-permet-de-reduire-le-risque-d-etre-victime-d-un-site-de-hameconnage/
 
+12 mai 2017 : Préférences de Firefox : la gestion globale des permissions reviendra dans une future version du navigateur : Firefox Settings: Permissions Management incoming, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/12/firefox-settings-permissions-management-incoming/
 
 ## Firefox 56
 
