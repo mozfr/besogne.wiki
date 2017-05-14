@@ -106,6 +106,8 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
 > Multiple content processes is being launched in Firefox 55. This enables multiple content processes, instead of the single content process currently used.
 
+14 mars 2017 : Firefox 55: Geolocation requires secure origin, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/14/firefox-55-geolocation-requires-secure-origin/
+
 18 avr. 2017 : [Firefox L10n Report – Nightly 55](https://blog.mozilla.org/l10n/2017/04/18/firefox-l10n-report-nightly-55/ "Firefox L10n Report – Nightly 55 (18 avr. 2017) Francesco Lodolo,Mozilla L10N"), Mozilla L10N
 > **Browser**
 >
