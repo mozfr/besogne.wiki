@@ -37,7 +37,7 @@ _Référent : Pierre “[Mozinet](https://mozillians.org/u/Mozinet "Fiches-horai
 
 [Dossier MyPads](https://mypads.framapad.org/mypads/?/mypads/group/l10nparis-306bj97y6/view) des pads de traduction :
 
-* [Pad Thunderbird 52](https://mypads.framapad.org/p/thunderbird-52-fs6bk975o "Pad Thunderbird 52 - MyPads")
+* [Pad Thunderbird 52](https://mypads.framapad.org/p/thunderbird-52-fs6bk975o "Pad Thunderbird 52 - MyPads") a servi à rédiger [Thunderbird 52, version majeure annuelle](https://blog.mozfr.org/post/2017/05/Thunderbird-52-version-majeure-annuelle "Thunderbird 52, version majeure annuelle (8 mai 2017) Mozinet relu par la communauté Mozilla francophone")
 * [Pad Fives issues that will determine the future of internet health](https://mypads.framapad.org/p/five-issues-that-will-determine-health-6p6cf97j5 "Pad Five issues that will determine...health - MyPads")
 
 Dérivé de ce dernier : [Online privacy and security](https://mensuel.framapad.org/p/Online_privacy_and_security "Online privacy and security – Framapad mensuel")
