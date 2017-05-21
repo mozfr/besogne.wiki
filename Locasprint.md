@@ -12,7 +12,7 @@ Mozilla Paris<br>
 
 Mot-dièse/hashtag : **#l10nParis**
 
-Article de retour : [De nouveaux contributeurs grâce au Locasprint 5 - Communauté Mozilla francophone](https://blog.mozfr.org/post/2017/04/De-nouveaux-contributeurs-grace-au-Locasprint-5 "De nouveaux contributeurs grâce au Locasprint 5 (22 avril 2017) Mozinet relu par la communauté Mozilla francophone")
+Article de retour : [De nouveaux contributeurs grâce au Locasprint 5](https://blog.mozfr.org/post/2017/04/De-nouveaux-contributeurs-grace-au-Locasprint-5 "De nouveaux contributeurs grâce au Locasprint 5 (22 avril 2017) Mozinet relu par la communauté Mozilla francophone")
 
 ## Présentations (_slides_)
 
