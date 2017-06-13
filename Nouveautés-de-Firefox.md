@@ -12,11 +12,11 @@ Sommaire : [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
-## Firefox 53
+## Firefox 54
 
-(En Nightly depuis le 15/11/2016, en Aurora vers le 27/01/2017, sortira le mercredi 19/04/2017 à cause du lundi de Pâques)
+(En Nightly depuis le 23/1/2017, en bêta vers le 21/4/2017)
 
-_Report de Firefox 50-52_
+_Report de Firefox 50-53_
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
@@ -40,8 +40,6 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 20 oct. 2016 : Intent to ship: TLS 1.3 draft, Martin Thomson, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/sfeqeMkyxCI
 
-17 oct. 2016 : De meilleurs marque-pages par défaut pour Firefox Nightly : Better default bookmarks for Nightly, Pascal Chevrel, Firefox Nightly News https://blog.nightly.mozilla.org/2016/10/17/better-default-bookmarks-for-nightly/
-
 1er nov. 2016 : async/await support in Firefox, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/01/async-await-support-in-firefox/
 
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
@@ -63,26 +61,16 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 ----
 
-27 sept. 2016 : Firefox 53: no support for Windows XP or Vista, Martin Brinkmann, gHacks http://www.ghacks.net/2016/09/27/firefox-53-no-support-for-windows-xp-or-vista/
-
 10 nov. 2016 : Faire respecter la sécurité des contenus par défaut dans Firefox (centralisation des contrôles dans Necko)  
 Enforcing Content Security By Default within Firefox, Christoph Kerschbaumer, Mozilla Security Blog https://blog.mozilla.org/security/2016/11/10/enforcing-content-security-by-default-within-firefox/
 > For an in-depth description of our implementation, which will be fully enforced within Firefox (v. 53)…
 
-_voir aussi Fx52_  
-Bugzilla@Mozilla : Bug 1305453 – Prevent non-esr stand alone installers from installing on XP/Vista (Fx53 and up) https://bugzilla.mozilla.org/show_bug.cgi?id=1305453
-> We plan to eol XP/Vista by first moving those users out to ESR 52. Once 52 merges to aurora, we should land changes to the stand alone installer to prevent install by XP and Vista users. Initially there shouldn't be an issue with running but eventually we'll import a system dependency that will break browser startup.
-
 23 nov. 2016 : Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
 in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
-
-25 nov. 2016 : Firefox 53: better doorhanger notifications, Martin Brinkmann, gHacks http://www.ghacks.net/2016/11/25/firefox-53-better-doorhanger-notifications/ Firefox 53 aura un meilleur panonceau de notification qui ne partira pas quand vous cliquez ailleurs
 
 12 janv. 2017 : Firefox 53 sortira avec un lecteur de JSON activé dans tous les canaux de distribution : Release, Beta et Aurora (DevEd) in Firefox 53: JSON Viewer on by default, Martin Brinkmann, gHacks http://www.ghacks.net/2017/01/12/firefox-53-json-viewer-on-by-default/
 
 12 janv. 2017 : Report Site Issue button in Firefox Nightly, Mike Taylor https://miketaylr.com/posts/2017/01/report-site-issue-button-in-firefox-nightly.html Un bouton pour signaler un site dans Firefox Nightly
-
-18 janv. 2017 : Deux nouveaux thèmes basés sur ceux de la DevEd devraient intégrer par défaut Firefox 53 actuellement en Nightly in These Weeks in Firefox: Issue 8, Mike Conley, Firefox Nightly News https://blog.nightly.mozilla.org/2017/01/18/these-weeks-in-firefox-issue-8/
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
 > Firefox will run in multiprocess mode by default for all users, with some exceptions. If your add-on has the multiprocessCompatible flag set to false, Firefox will run in single process mode if the add-on is enabled.
@@ -90,9 +78,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Add-ons will only be able to load binaries using the Native Messaging API.
 > No new legacy add-ons will be accepted on addons.mozilla.org (AMO). Updates to existing legacy add-ons will still be accepted.
 
-## Firefox 54
-
-(En Nightly depuis le 23/01/2017)
+----
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
 > Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
