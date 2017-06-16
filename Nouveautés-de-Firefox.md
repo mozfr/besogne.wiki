@@ -118,9 +118,6 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 12 mai 2017 : Préférences de Firefox : la gestion globale des permissions reviendra dans une future version du navigateur : Firefox Settings: Permissions Management incoming, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/12/firefox-settings-permissions-management-incoming/
 
-Avait été annoncé dans les notes de Firefox 54 :  
-La possibilité de créer et d'enregistrer [des appareils personnalisés](https://developer.mozilla.org/fr/docs/Outils/Vue_adaptative#Sauvegarder_des_appareils_personnalisés "Vue adaptative – Outils de développement : Sauvegarder des appareils personnalisés – MDN") en vue adaptative. Chaque appareil peut avoir ses propres taille, ratio en pixels, identifiant (user agent) et prise en charge du tactile. Vous pouvez aussi avoir un aperçu des propriétés des appareils existants en survolant le nom dans la boîte des appareils où elles seront affichées dans une infobulle. (+GIF animé)
-
 ## Firefox 56
 
 
