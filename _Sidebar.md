@@ -13,7 +13,7 @@
 
 **:calendar: Événements :calendar:**
 * [[Actualités]]
-* [[Mercredis Doc]]
+* [[Mercredi Doc]]
 * [Locasprint](https://mozfr.org/locasprint/)
 * [[Apero petits nouveaux]]
 * [[TupperVim]]
