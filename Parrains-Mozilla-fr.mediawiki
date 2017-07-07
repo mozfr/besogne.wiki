@@ -1,0 +1,23 @@
+Mozilla francophone tient à choyer les nouveaux arrivants : aspirants contributeurs, ou curieux débordants de questions, nous sommes décidés à faire en sorte que vous trouviez chaussure à votre pied ! C'est pourquoi, nous avons créé un système de « parrains » (ou de “mentors”). Chaque nouvel arrivant qui le souhaite se verra attribuer un parrain qui répondra à ses questions et l'accompagnera dans ses contributions.
+
+Si vous êtes un « noob » de la contribution, et que vous aimeriez être parrainé, inscrivez-vous !
+
+Vous pouvez également consulter la liste de nos parrains ci-dessous. Une liste qui va s'étoffer à n'en pas douter ! 
+
+== Les parrains Mozilla fr ==
+
+* Paul (padenot sur [[IRC]]) est un développeur plateforme, travaillant principalement sur le support audio et vidéo de Firefox, mais qui peut aider dans d'autres domaines.
+* Nico (nical sur irc) est un développeur plateforme, travaillant sur le rendu graphique de Firefox.
+* Benoit (bjacob sur irc) est un développeur plateforme, travaillant sur le rendu graphique de Firefox et sur WebGL.
+* Nicolas (nbp sur irc) est un développeur plateforme, travaillant principalement sur la machine virtuelle JavaScript de Firefox.
+* Alexis (alexis sur irc) est un développeur Python, travaillant sur les services web (Sync par exemple) et les outils de montée en charge associés, peut répondre à vos questions techniques (côté serveur) ou vous aiguiller.
+* Yoric (Yoric sur irc) est un développeur plateforme. Il travaille principalement sur les performances de Firefox, en C++ et JS, et peut répondre à pas mal de questions techniques – ou indiquer les personnes qui pourront vous répondre.
+* Adrian (adrian sur irc) est un développeur web dans l'équipe WebTools, travaillant principalement sur Socorro. Il peut répondre aux questions techniques sur les technos web, HTML, JS, Python, etc. – ou indiquer les personnes qui pourront vous répondre.
+* Goofy est le référent des [[traduction]]/localisation. Il peut vous guider si vous souhaitez contribuer et accompagner vos premiers travaux en les révisant avant publication.
+* Pascal (pascalc sur irc) est actif dans le projet Mozilla depuis 2001 et travaille pour Mozilla depuis 2006. Il gère actuellement la promotion du canal Firefox Nightly au sein de l'équipe ''Release Management'' et gérait auparavant l'internationalisation des sites web associés aux logiciels de Mozilla (pages de téléchargement /ex) ainsi que les relations presse pour l'Espagne. Il peut vous guider dans le projet Mozilla en général.
+* Julien / [https://twitter.com/Sphinx_Twitt @Sphinx_Twitt] peut vous guider pour MDN : MDN web docs (https://developer.mozilla.org/).
+* Mozinet ([https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) peut vous aider à participer à la [[communication]] communautaire (articles, traductions, médias sociaux, photos, vidéos…).
+
+== Vous voulez être parrainé ? ==
+
+Inscrivez-vous dans cette section ! Et soyez les bienvenus !
