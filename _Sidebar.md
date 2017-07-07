@@ -4,7 +4,7 @@
 * [Accueil](Home)
 * [[Idées de contribution]]
 * [[IRC]]
-* [[ParrainsMozfr]]
+* [[Parrains Mozilla fr]]
 * [[GitHub pour les nuls]]
 * [[Questions fréquentes]]
 * [[Qui a les droits ?]]
@@ -13,7 +13,7 @@
 
 **:calendar: Événements :calendar:**
 * [[Actualités]]
-* [[Mercredi Doc]]
+* [[Mercredis Doc]]
 * [Locasprint](https://mozfr.org/locasprint/)
 * [[Apero petits nouveaux]]
 * [[TupperVim]]
