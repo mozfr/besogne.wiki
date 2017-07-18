@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Nightly | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -9,7 +9,7 @@ Sommaire : [Firefox 53](#firefox-53) | [Firefox 54](#firefox-54) | [Firefox 55](
 | 54 Android | 13 juin 2017 | [21 avr. 2017](https://www.mozilla.org/en-US/firefox/android/54.0beta/releasenotes/ "Firefox for Android — Beta Notes (54.0beta) — Mozilla") | N/A |  |  |  |
 | 55 Desktop | 8 août 2017 | ~ 12 juin 2017 | [6 mars 2017](https://www.mozilla.org/en-US/firefox/55.0a1/releasenotes/ "Firefox — Notes (55.0a1) — Mozilla") | [55 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/55 "Firefox 55 for developers – Mozilla – MDN") | [55](https://www.fxsitecompat.com/en-CA/versions/55/ "Firefox 55 Site Compatibility – Firefox Site Compatibility") | [16 mai 2017](https://blog.mozilla.org/addons/2017/05/16/compatibility-firefox-55/ "Add-on Compatibility for Firefox 55 (16 mai 2017) Jorge Villalobos, Mozilla Add-ons Blog") | [14 juin 2017](https://blog.mozilla.org/addons/2017/06/14/webextensions-firefox-55/ "WebExtensions in Firefox 55 (14 juin 2017) Andy McKay, Mozilla Add-ons Blog") |
 | 55 Android | 8 août 2017 | ~ 12 juin 2017 | 6 mars 2017 |  |  |  |
-| 56 Desktop | 26 sept. 2017 | ~ 8 août 2017 | [12 juin 2017](https://www.mozilla.org/en-US/firefox/56.0a1/releasenotes/ "Firefox — Notes (55.0a1) — Mozilla") | 56 – MDN |  |  |  |
+| 56 Desktop | 26 sept. 2017 | ~ 8 août 2017 | [12 juin 2017](https://www.mozilla.org/en-US/firefox/56.0a1/releasenotes/ "Firefox — Notes (55.0a1) — Mozilla") | 56 – MDN |  | [18 juil. 2017](https://blog.mozilla.org/addons/2017/07/18/compatibility-firefox-56/ "Add-on Compatibility for Firefox 56 (18 juil. 2017) Jorge Villalobos, Mozilla Add-ons Blog") |  |
 | 56 Android | 26 sept. 2017 | ~ 8 août 2017 | 12 juin 2017 |  |  |  |
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
