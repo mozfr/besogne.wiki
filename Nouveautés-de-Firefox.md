@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Nightly | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -14,11 +14,9 @@ Sommaire : [Firefox 54](#firefox-54) | [Firefox 55](#firefox-55) | [Firefox 56](
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
-## Firefox 54
+## Firefox 55
 
-(En Nightly depuis le 23/1/2017, en bêta vers le 21/4/2017)
-
-_Report de Firefox 50-53_
+_Reports de Firefox 50-54_
 
 6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
 
@@ -46,12 +44,6 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
 Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
-
-23 nov. 2016 : Bugzilla@Mozilla : Bug 1282768 – Convert permission notifications to use two buttons instead of the drop-down menu https://bugzilla.mozilla.org/show_bug.cgi?id=1282768 New permission doorhanger UI has landed!  
-Bugzilla@Mozilla : Bug 1271765 – Visual refresh of media controls https://bugzilla.mozilla.org/show_bug.cgi?id=1271765 The new HTML-based visual video controls have landed!  
-They also note that work on the contextual warning for insecure passwords made great progress and is currently slated for Firefox 52. Flip `security.insecure_field_warning`.contextual.enabled to true and `signon.autofillForms.http` to false to test the feature. Bugzilla@Mozilla : Bug 1240829 – [userstory] Contextual Feedback on Insecure Passwords https://bugzilla.mozilla.org/show_bug.cgi?id=1240829  
-the ability to style -moz-appearance: none checkbox and radio input form fields has landed on central! Aiming to try to uplift to 52. Bugzilla@Mozilla : Bug 418833 – can't define the style of input when the type is set to &quot;checkbox&quot; or &quot;radio&quot; with CSS https://bugzilla.mozilla.org/show_bug.cgi?id=418833
-in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 14 nov. 2016 : Firefox L10n Report – Aurora 52, Francesco Lodolo, Mozilla L10N https://blog.mozilla.org/l10n/2016/11/14/firefox-l10n-report-aurora-52/
 > The entire /searchplugins folder was removed as part of Merge Day. Searchplugins are now stored directly in mozilla-central.
@@ -88,11 +80,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 30 mars 2017 : Developer Edition 54: New inspector and debugger features, MDN help in the netmonitor, and more, Patrick Brosset, Mozilla Hacks https://hacks.mozilla.org/2017/03/developer-edition-54-new-inspector-and-debugger-features/
 
-## Firefox 55
-
-16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
-> Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
-> Multiple content processes is being launched in Firefox 55. This enables multiple content processes, instead of the single content process currently used.
+----
 
 7 mars 2017 : Mozilla updating Firefox preferences, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/07/mozilla-updating-firefox-preferences/
 
