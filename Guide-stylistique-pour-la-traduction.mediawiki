@@ -80,8 +80,14 @@ Notez également qu’il est inutile de rajouter l’expression « en cours » s
 
 Les formules Chargement des images en cours… sont à proscrire.
 
+== Traduction de la formulation This will + action ==
+Cette formulation est plutôt répandue dans les boîtes de dialogue de confirmation. Lorsque le contexte s’y prête, on préfèrera préciser « Cette action » plutôt que « Ceci ».
+
+  This will delete your files permanently.
+  Cette action supprimera définitivement vos fichiers.
+
 == Traduction d’exemples ==
-Les exemples, tels que les noms de personnes, les lieux, les événements, etc. doivent être traduits de manière appropriée et culturellement adaptée aux pays utilisant la langue cible. N’oubliez pas que dans notre cas il y en a plusieurs (France, Canada, Belgique, Maroc, Algérie, Suisse, etc.). En cas de doute sur la compréhensibilité d’un exemple par tous les francophones, renseignez-vous sur la liste de discussion. 
+Les exemples, tels que les noms de personnes, les lieux, les évènements, etc. doivent être traduits de manière appropriée et culturellement adaptée aux pays utilisant la langue cible. N’oubliez pas que dans notre cas il y en a plusieurs (France, Canada, Belgique, Maroc, Algérie, Suisse, etc.). En cas de doute sur la compréhensibilité d’un exemple par tous les francophones, renseignez-vous sur la liste de discussion. 
 
 Les références aux personnes, lieux et événements existants sont à éviter.
 
