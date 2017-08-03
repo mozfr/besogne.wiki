@@ -1,4 +1,4 @@
-Voici des occasions de contributions pour les personnes voulant commencer à contribuer à [https://mozilla.org/fr/ Mozilla] et/ou à [https://mozfr.orf/ Mozilla francophone]. En ces temps de congés estivaux, vous pourriez avoir du temps à consacrer au bénévolat. Vous trouverez ici des idées de contributions. Vous serez guidé·e par la communauté et/ou plus personnellement par un parrain ou une marraine.
+Voici des occasions de contributions pour les personnes voulant commencer à contribuer à [https://mozilla.org/fr/ Mozilla] et/ou à [https://mozfr.org/ Mozilla francophone]. En ces temps de congés estivaux, vous pourriez avoir du temps à consacrer au bénévolat. Vous trouverez ici des idées de contributions. Vous serez guidé·e par la communauté et/ou plus personnellement par un parrain ou une marraine.
 
 == Communication ==
 
@@ -7,7 +7,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' réaliser de courtes vidéos de présentations de fonctionnalités des logiciels de Mozilla sur ordinateur ou sur mobile (Android ou iOS)
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
 
 '''Durée estimée de chaque tâche élémentaire :''' 2 heures
 
@@ -18,7 +18,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' Mozilla a adopté un nouveau logo en lettres (moz://a) et a créé une police d'écriture, Zilla, maintenant disponible pour les communautés locales voulant adapter leur logo à la nouvelle identité visuelle de Mozilla. Il s'agirait de proposer un logo graphique conforme aux directives de Mozilla.
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org + 
+'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) + 
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures
 
@@ -29,7 +29,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' Mozilla a adopté un nouveau logo et une nouvelle identité visuelle. Il s'agirait d'adapter la maquette des sites de Mozilla fr à cette identité en conformité avec les directives de Mozilla.
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org + 
+'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) + 
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques jours
 
@@ -43,7 +43,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' de nombreux article de l'assistance de Mozilla, SUMO, sont traduits en français par la communauté mais conservent les captures originales en anglais. Il s'agit de reproduire le contexte original dans une version française du logiciel en cause et de prendre une capture à enregistrer dans la VF de SUMO.
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org + 
+'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) + 
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques minutes
 
@@ -57,7 +57,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' Le wiki a été migré vers GitHub, mais de nombreuses pages ne sont plus à jour. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaires pour déterminer s'il faut les mettre à jour, les supprimer ou en ajouter de nouvelles.
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org + 
+'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) + 
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures à quelques jours
 
@@ -68,7 +68,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Description :''' Les pages de Wikipédia relatives à Mozilla sont obsolètes et incomplètes. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaire à déterminer s'il faut les mettre à jour, les restructurer ou en ajouter de nouvelles.
 
-'''Parrains/marraines :''' Mozinet mozinet AD mozfr.org + 
+'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]) + 
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures à quelques jours
 
