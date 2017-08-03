@@ -2,6 +2,7 @@
 
 **:blue_book: Introduction :blue_book:**
 * [Accueil](Home)
+* [[Occasions de contributions de vacances]]
 * [[Idées de contribution]]
 * [[IRC]]
 * [[Parrains Mozilla fr]]
