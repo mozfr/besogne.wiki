@@ -24,7 +24,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Compétences requises :''' compétences basiques en design
 
-
+<br>
 === Identité visuelle des sites de Mozilla francophone ===
 
 '''Description :''' Mozilla a adopté un nouveau logo et une nouvelle identité visuelle. Il s'agirait d'adapter la maquette des sites de Mozilla fr à cette identité en conformité avec les directives de Mozilla.
