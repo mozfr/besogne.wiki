@@ -2,6 +2,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 == Communication ==
 
+<br>
 === Screencasts (présentation vidéo de capture d'écran) ===
 
 '''Description :''' réaliser de courtes vidéos de présentations de fonctionnalités des logiciels de Mozilla sur ordinateur ou sur mobile (Android ou iOS)
@@ -12,7 +13,8 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Compétences requises :''' enthousiasme et disposer d'un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
 
-=== réaliser un  nouveau logo pour la communauté francophone ===
+<br>
+=== Réaliser un  nouveau logo pour la communauté francophone ===
 
 '''Description :''' Mozilla a adopté un nouveau logo en lettres (moz://a) et a créé une police d'écriture, Zilla, maintenant disponible pour les communautés locales voulant adapter leur logo à la nouvelle identité visuelle de Mozilla. Il s'agirait de proposer un logo graphique conforme aux directives de Mozilla.
 
@@ -33,8 +35,10 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Compétences requises :''' compétences en design web
 
+<br>
 == Assistance officielle ==
 
+<br>
 === Captures d'écran en français ===
 
 '''Description :''' de nombreux article de l'assistance de Mozilla, SUMO, sont traduits en français par la communauté mais conservent les captures originales en anglais. Il s'agit de reproduire le contexte original dans une version française du logiciel en cause et de prendre une capture à enregistrer dans la VF de SUMO.
@@ -45,8 +49,10 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Compétences requises :''' enthousiasme et disposer d'un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
 
+<br>
 == Documentation ==
 
+<br>
 === Actualiser les pages du wiki communautaire ===
 
 '''Description :''' Le wiki a été migré vers GitHub, mais de nombreuses pages ne sont plus à jour. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaires pour déterminer s'il faut les mettre à jour, les supprimer ou en ajouter de nouvelles.
@@ -57,6 +63,7 @@ Voici des occasions de contributions pour les personnes voulant commencer à con
 
 '''Compétences requises :''' enthousiasme
 
+<br>
 === Pages Mozilla de Wikipédia ===
 
 '''Description :''' Les pages de Wikipédia relatives à Mozilla sont obsolètes et incomplètes. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaire à déterminer s'il faut les mettre à jour, les restructurer ou en ajouter de nouvelles.
