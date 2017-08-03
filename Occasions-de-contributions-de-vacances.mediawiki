@@ -1,5 +1,7 @@
 Voici des occasions de contributions pour les personnes voulant commencer à contribuer à [https://mozilla.org/fr/ Mozilla] et/ou à [https://mozfr.org/ Mozilla francophone]. En ces temps de congés estivaux, vous pourriez avoir du temps à consacrer au bénévolat. Vous trouverez ici des idées de contributions. Vous serez guidé·e par la communauté et/ou plus personnellement par un parrain ou une marraine.
 
+Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de diffusion communautaire].
+
 == Communication ==
 
 <br>
