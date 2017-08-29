@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Nightly | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -12,13 +12,9 @@ Sommaire : [Firefox 55](#firefox-55) | [Firefox 56](#firefox-56) | [Firefox 57](
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
-## Firefox 55
+## Firefox 56
 
-_Reports de Firefox 50-54_
-
-6 sept. 2016 : How to use Firefox's new simplify page printing feature, Ian Paul, PCWorld http://www.pcworld.com/article/3115732/software/how-to-use-firefoxs-new-simplify-page-printing-feature.html
-
-16 août 2016 : WebVR 1.0 available in Firefox Nightly, Kearwood "Kip" Gilbert, Mozilla VR Blog https://blog.mozvr.com/webvr-1-0-available-in-firefox-nightly/
+_Reports de Firefox 50-55_
 
 19 août 2016 : Firefox 51: new Search Restore feature, Martin Brinkmann, gHacks http://www.ghacks.net/2016/08/19/firefox-51-search-restore-feature/
 
@@ -36,15 +32,7 @@ Le projet Tor et Mozilla rendent la vie difficile aux malwares qui veulent déma
 
 7 oct. 2016 : Firefox sandbox on Linux tightened, Gian-Carlo Pascutto, Garf's blog http://www.morbo.org/2016/10/firefox-sandbox-on-linux-tightened.html
 
-20 oct. 2016 : Intent to ship: TLS 1.3 draft, Martin Thomson, mozilla.dev.platform via Google Groupes https://groups.google.com/forum/#!topic/mozilla.dev.platform/sfeqeMkyxCI
-
 1er nov. 2016 : async/await support in Firefox, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/01/async-await-support-in-firefox/
-
-7 nov. 2016 : Simuler les connexions lentes avec l'outil de limitation de la bande passante, dans Firefox Nightly  
-Simulate slow connections with the network throttling tool, Soledad Penadés, Firefox Nightly News https://blog.nightly.mozilla.org/2016/11/07/simulate-slow-connections-with-the-network-throttling-tool/
-
-14 nov. 2016 : Firefox L10n Report – Aurora 52, Francesco Lodolo, Mozilla L10N https://blog.mozilla.org/l10n/2016/11/14/firefox-l10n-report-aurora-52/
-> The entire /searchplugins folder was removed as part of Merge Day. Searchplugins are now stored directly in mozilla-central.
 
 4 déc. 2016 : Firefox 51 Beta and 52 Developer Edition come with some important changes, Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/blog/2016/firefox-51-beta-and-52-developer-edition-come-with-some-important-changes/
 > Firefox 52 will [enable touch event support on Windows desktop](https://www.fxsitecompat.com/en-CA/docs/2016/touch-event-support-has-been-re-enabled-on-windows-desktop/). As explained in the document, you should never rely on touch events to detect mobile, or your site will be unusable for people using a touchscreen laptop.
@@ -62,8 +50,6 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 12 janv. 2017 : Firefox 53 sortira avec un lecteur de JSON activé dans tous les canaux de distribution : Release, Beta et Aurora (DevEd) in Firefox 53: JSON Viewer on by default, Martin Brinkmann, gHacks http://www.ghacks.net/2017/01/12/firefox-53-json-viewer-on-by-default/
 
-12 janv. 2017 : Report Site Issue button in Firefox Nightly, Mike Taylor https://miketaylr.com/posts/2017/01/report-site-issue-button-in-firefox-nightly.html Un bouton pour signaler un site dans Firefox Nightly
-
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
 > Firefox will run in multiprocess mode by default for all users, with some exceptions. If your add-on has the multiprocessCompatible flag set to false, Firefox will run in single process mode if the add-on is enabled.
 > Add-ons that are reported and confirmed as incompatible with Multiprocess Firefox (and don’t have the flag set to false) will be marked as incompatible and disabled in Firefox.
@@ -76,13 +62,9 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Legacy add-ons that work with Multiprocess Firefox in 53 may still run into compatibility issues due to followup work:
 > Sandboxing will be launched in Firefox 54. Additional security restrictions will prevent certain forms of file access from content processes.
 
-30 mars 2017 : Developer Edition 54: New inspector and debugger features, MDN help in the netmonitor, and more, Patrick Brosset, Mozilla Hacks https://hacks.mozilla.org/2017/03/developer-edition-54-new-inspector-and-debugger-features/
-
 ----
 
 7 mars 2017 : Mozilla updating Firefox preferences, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/07/mozilla-updating-firefox-preferences/
-
-14 mars 2017 : Firefox 55: Geolocation requires secure origin, Martin Brinkmann, gHacks https://www.ghacks.net/2017/03/14/firefox-55-geolocation-requires-secure-origin/
 
 18 avr. 2017 : [Firefox L10n Report – Nightly 55](https://blog.mozilla.org/l10n/2017/04/18/firefox-l10n-report-nightly-55/ "Firefox L10n Report – Nightly 55 (18 avr. 2017) Francesco Lodolo,Mozilla L10N"), Mozilla L10N
 > **Browser**
@@ -90,24 +72,10 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 > Preferences are going to be [heavily reorganized](https://bugzilla.mozilla.org/show_bug.cgi?id=1335907). 13 existing files (513 strings) have been copied from /preferences to /preferences-old as part of merge day migration scripts.
 >
 > In some other cases, you will have to translate new strings twice, since the new preferences are currently only enabled in Nightly (hidden behind a preference), and might not move to Beta with Firefox 55.
->
-> **Mobile**
->
-> Searchplugins are now managed similarly to desktop. The entire mobile/searchplugins folder is not used anymore and has been removed as part of merge day.
->
-> **New Languages**
->
-> A few new languages are moving to Beta (and later release) with Firefox 54:
->
->* Burmese (my) for desktop.
->* Bulgarian (bg) and Kabyle (kab) for Android.
 
 4 mai 2017 : Firefox propose l'option « Toujours ouvrir dans ce conteneur », qui permet de réduire le risque d'être victime d'un site de hameçonnage, Stéphane le calme, Developpez https://www.developpez.com/actu/134147/Firefox-propose-l-option-Toujours-ouvrir-dans-ce-conteneur-qui-permet-de-reduire-le-risque-d-etre-victime-d-un-site-de-hameconnage/
 
 12 mai 2017 : Préférences de Firefox : la gestion globale des permissions reviendra dans une future version du navigateur : Firefox Settings: Permissions Management incoming, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/12/firefox-settings-permissions-management-incoming/
-
-## Firefox 56
-
 
 ## Firefox 57
 
@@ -123,12 +91,7 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 14 mai 2017 : Objectif Firefox 57 : de nouvelles maquettes du thème redessiné Photon émergent : Firefox 57: new Photon design screenshots, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/14/firefox-57-new-photon-design-screenshots/
 
+29 août 2017 : Firefox 57 (Firefox Nightly) : nouvelle liste des outils d'accessibilité tiers qui ont accès aux activités de navigation
+Firefox 57 lists third-party accessibility tools that may spy on users, Martin Brinkmann, gHacks https://www.ghacks.net/2017/08/29/firefox-57-lists-third-party-accessibility-tools-that-may-spy-on-users/
+
 ## Test Pilot
-
-18 août 2016 : Firefox proposera (peut-être) de simplifier le partage des captures d'écran (via TestPilot),  Guillaume Belfiore, Clubic http://www.clubic.com/navigateur-internet/mozilla-firefox/actualite-813942-firefox-proposera-simplifier-partage-captures-ecran.html
-
-1er oct. 2016 : Devenez pilote d’essai des nouveautés de Firefox - Communauté Mozilla francophone https://blog.mozfr.org/post/2016/10/Devenez-pilote-essai-des-nouveautes-Firefox
-
-18 févr. 2017 : Des expériences Test Pilot s’arrêtent, d’autres arrivent - Communauté Mozilla francophone https://blog.mozfr.org/post/2017/02/experiences-Test-Pilot-arretent-autres-arrivent
-
-22 févr. 2017 : SnoozeTabs and Pulse: New Experiments Coming to Firefox Test Pilot,  Nick Nguyen, The Mozilla Blog https://blog.mozilla.org/blog/2017/02/22/snoozetabs-and-pulse-new-experiments-coming-to-firefox-test-pilot/
