@@ -93,5 +93,6 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 29 août 2017 : Firefox 57 (Firefox Nightly) : nouvelle liste des outils d'accessibilité tiers qui ont accès aux activités de navigation
 Firefox 57 lists third-party accessibility tools that may spy on users, Martin Brinkmann, gHacks https://www.ghacks.net/2017/08/29/firefox-57-lists-third-party-accessibility-tools-that-may-spy-on-users/
+Firefox veut éviter le détournement des options d'accessibilité à des fins d’espionnage, David Legrand, 30 août 2017 https://www.nextinpact.com/news/105049-firefox-veut-eviter-detournement-options-daccessibilite-a-fins-despionnage.htm
 
 ## Test Pilot
