@@ -95,6 +95,9 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 Firefox 57 lists third-party accessibility tools that may spy on users, Martin Brinkmann, gHacks https://www.ghacks.net/2017/08/29/firefox-57-lists-third-party-accessibility-tools-that-may-spy-on-users/
 Firefox veut éviter le détournement des options d'accessibilité à des fins d’espionnage, David Legrand, 30 août 2017 https://www.nextinpact.com/news/105049-firefox-veut-eviter-detournement-options-daccessibilite-a-fins-despionnage.htm
 
-30 août 2017 : Nightly ce jour : prenez des captures d'écran depuis le menu d'actions de la page et accéder à vos captures via le bouton bibliothèque ; https://twitter.com/madhava/status/902880948940922880 Madhava Enros @madhava
+30 août 2017 :
+* Nightly ce jour : prenez des captures d'écran depuis le menu d'actions de la page et accéder à vos captures via le bouton bibliothèque ; https://twitter.com/madhava/status/902880948940922880 Madhava Enros @madhava
+* Nightly ce jour : une confirmation légère immédiate lors de la copie de l'URL et de l'envoi à un appareil dans le menu d'actions de la page https://twitter.com/madhava/status/902890798001344512 Madhava Enros @madhava
+* Firefox 57 (Firefox Nightly) sera moins bavard avec les lecteurs d'écran dans certaines situations #accessibilité #a11y ; Firefox 57 will be less chatty to screen readers in some situations, Marco Zehe, Marco's Accessibility Blog https://www.marcozehe.de/2017/08/30/firefox-57-will-less-chatty-screen-readers-situations/
 
 ## Test Pilot
