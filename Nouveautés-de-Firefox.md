@@ -77,6 +77,9 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 
 12 mai 2017 : Préférences de Firefox : la gestion globale des permissions reviendra dans une future version du navigateur : Firefox Settings: Permissions Management incoming, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/12/firefox-settings-permissions-management-incoming/
 
+11 juil. 2017 : Le support de <link rel=preload> a été ajouté: https://bugzilla.mozilla.org/show_bug.cgi?id=1222633 via https://forums.mozfr.org/viewtopic.php?p=845495#p845495
+> https://w3c.github.io/preload/ https://w3c.github.io/preload/#use-cases
+
 ## Firefox 57
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
