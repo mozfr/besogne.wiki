@@ -108,4 +108,6 @@ Firefox veut éviter le détournement des options d'accessibilité à des fins d
 * Nightly ce jour : une confirmation légère immédiate lors de la copie de l'URL et de l'envoi à un appareil dans le menu d'actions de la page https://twitter.com/madhava/status/902890798001344512 Madhava Enros @madhava
 * Firefox 57 (Firefox Nightly) sera moins bavard avec les lecteurs d'écran dans certaines situations #accessibilité #a11y ; Firefox 57 will be less chatty to screen readers in some situations, Marco Zehe, Marco's Accessibility Blog https://www.marcozehe.de/2017/08/30/firefox-57-will-less-chatty-screen-readers-situations/
 
+5 sept. 2017 : Brian Birtles @brianskold : My first Photon patch landed in @FirefoxNightly. Tab throbber CSS animations are now synchronized via Web Animations API. [GIF] https://twitter.com/brianskold/status/904892948663242752
+
 ## Test Pilot
