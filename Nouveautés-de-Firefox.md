@@ -80,6 +80,9 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 11 juil. 2017 : Le support de <link rel=preload> a été ajouté: https://bugzilla.mozilla.org/show_bug.cgi?id=1222633 via https://forums.mozfr.org/viewtopic.php?p=845495#p845495
 > https://w3c.github.io/preload/ https://w3c.github.io/preload/#use-cases
 
+1er sept. 2017 : Firefox intègre un nouveau mode “headless” sans interface dans Firefox_FR 55 pour Linux et Firefox 56 pour Windows et macOS  
+Firefox gets a new headless mode, Martin Brinkmann, gHacks https://www.ghacks.net/2017/09/01/first-look-at-firefoxs-headless-mode/
+
 ## Firefox 57
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
