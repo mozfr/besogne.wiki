@@ -97,6 +97,8 @@ Firefox gets a new headless mode, Martin Brinkmann, gHacks https://www.ghacks.ne
 
 14 mai 2017 : Objectif Firefox 57 : de nouvelles maquettes du thème redessiné Photon émergent : Firefox 57: new Photon design screenshots, Martin Brinkmann, gHacks https://www.ghacks.net/2017/05/14/firefox-57-new-photon-design-screenshots/
 
+17 août 2017 : Social API has been completely removed – Firefox Site Compatibility https://www.fxsitecompat.com/en-CA/docs/2017/social-api-has-been-completely-removed/
+
 29 août 2017 : Firefox 57 (Firefox Nightly) : nouvelle liste des outils d'accessibilité tiers qui ont accès aux activités de navigation
 Firefox 57 lists third-party accessibility tools that may spy on users, Martin Brinkmann, gHacks https://www.ghacks.net/2017/08/29/firefox-57-lists-third-party-accessibility-tools-that-may-spy-on-users/
 Firefox veut éviter le détournement des options d'accessibilité à des fins d’espionnage, David Legrand, 30 août 2017 https://www.nextinpact.com/news/105049-firefox-veut-eviter-detournement-options-daccessibilite-a-fins-despionnage.htm
