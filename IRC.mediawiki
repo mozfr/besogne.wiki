@@ -1,7 +1,7 @@
 Si vous savez déjà ce qu'est IRC et comment l'utiliser, vous voulez probablement juste savoir quels sont les canaux IRC francophones de Mozilla. Les voilà :
 * [irc://irc.mozilla.org/mozfr #mozfr] pour les réunions de Mozilla fr et de manière générale le travail effectué par les membres de Mozilla fr
 * [irc://irc.mozilla.org/frenchmoz #frenchmoz] pour discuter avec les gens de la communauté : consultez [https://etherpad.mozilla.org/frenchmozdemploi le mode d'emploi] plus d'informations sur ce canal
-* [irc://irc.mozilla.org/devfr #devfr] pour les questions techniques à propos des technologies Mozilla et du développement Web (historiquement, aussi [irc://irc.mozilla.org/xulfr #xulfr])
+* [irc://irc.mozilla.org/devfr #devfr] pour les questions techniques à propos des technologies Mozilla et du développement web (historiquement, aussi [irc://irc.mozilla.org/xulfr #xulfr])
 * [irc://irc.mozilla.org/l10n-fr #l10n-fr] pour les questions sur la traduction des logiciels et sites Mozilla
 * [irc://irc.mozilla.org/politiques #politiques] pour les discussions communautaires sur les politiques Internet
 * [irc://irc.mozilla.org/mozfr-admin #mozfr-admin] pour les questions sur l'administration des serveurs de Mozilla fr
