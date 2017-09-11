@@ -83,6 +83,11 @@ in https://blog.nightly.mozilla.org/2016/11/23/these-weeks-in-firefox-issue-6/
 1er sept. 2017 : Firefox intègre un nouveau mode “headless” sans interface dans Firefox 55 pour Linux et Firefox 56 pour Windows et macOS  
 Firefox gets a new headless mode, Martin Brinkmann, gHacks https://www.ghacks.net/2017/09/01/first-look-at-firefoxs-headless-mode/
 
+11 sept. 2017 : Firefox joue la carte de la transparence, heso59, Comment ça marche http://www.commentcamarche.net/news/5870325-firefox-joue-la-carte-de-la-transparence  
+> La technique est classique : proposer un lien lors de l'installation d'un navigateur Internet pour envoyer l'utilisateur consulter les clauses de politique de confidentialité. Tous les concurrents du marché le font, ou le faisaient, car dorénavant, Firefox veut changer de méthode. Selon la fondation Mozilla, moins de 1 % des utilisateurs cliquent sur le lien et lisent des conditions générales d'utilisation. Il était temps de prendre de nouvelles initiatives pour apporter plus de transparence sur ce sujet.
+>
+> Dès la mise à jour 56 du 26 septembre, la page de la politique de confidentialité va s'ouvrir automatiquement lors de l'installation de Firefox. Autre innovation évoquée sur le [blog de Mozilla](https://blog.mozilla.org/netpolicy/2017/09/06/making-privacy-transparent/ "Making Privacy More Transparent - Open Policy &amp; Advocacy") (lien en anglais): la structure de la page a été revisitée, pour tenir compte de l'importance des informations de chaque paragraphe. Concrètement, cela signifie que Firefox affichera en haut d'écran les éléments les plus essentiels de sa politique de collecte de données personnelles. Des paragraphes déroulants permettront également de détailler des points spécifiques.
+
 ## Firefox 57
 
 16 févr. 2017 : The Road to Firefox 57 – Compatibility Milestones, Jorge Villalobos, Mozilla Add-ons Blog https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/
