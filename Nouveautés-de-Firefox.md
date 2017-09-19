@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Test Pilot](#test-pilot)
+Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) ) | [Firefox 58](#firefox-58)| [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Nightly | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
@@ -114,5 +114,12 @@ Firefox veut éviter le détournement des options d'accessibilité à des fins d
 * Firefox 57 (Firefox Nightly) sera moins bavard avec les lecteurs d'écran dans certaines situations #accessibilité #a11y ; Firefox 57 will be less chatty to screen readers in some situations, Marco Zehe, Marco's Accessibility Blog https://www.marcozehe.de/2017/08/30/firefox-57-will-less-chatty-screen-readers-situations/
 
 5 sept. 2017 : Brian Birtles @brianskold : My first Photon patch landed in @FirefoxNightly. Tab throbber CSS animations are now synchronized via Web Animations API. [GIF] https://twitter.com/brianskold/status/904892948663242752
+
+## Firefox 58
+
+19 sept. 2017 : Double authentification : le support des clés de sécurité (U2F) enfin natif dans Firefox, David Legrand, Next INpact https://www.nextinpact.com/news/105197-double-authentification-support-cles-securite-u2f-enfin-natif-dans-firefox.htm
+> Il y a trois ans pourtant, [une implémentation avait été demandée[(https://bugzilla.mozilla.org/show_bug.cgi?id=1065729#c0). S'en est suivie une longue discussion qui a tourné en rond… jusqu'au [début de l'année[(https://bugzilla.mozilla.org/show_bug.cgi?id=1065729#c278). On apprenait ainsi que le support de l'U2F [était prévu pour le troisième trimestre[(https://wiki.mozilla.org/Security/CryptoEngineering#Web_Authentication), avec une intégration finalisée attendue pour Firefox 58 qui doit arriver [dans quatre mois](https://wiki.mozilla.org/RapidRelease/Calendar).
+>
+> Mais cela pourrait arriver plus vite que prévu. Car [ce week-end](https://bugzilla.mozilla.org/show_bug.cgi?id=1065729#c287), de premiers utilisateurs commençaient à évoquer un dispositif fonctionnel au sein de la version Nightly de Firefox (branche 57) comme l'a repéré [@Sphinx_Twitt](https://twitter.com/Sphinx_Twitt/status/909842597891526656 "Julien / Sphinx sur Twitter : &quot;@Yubico @FirefoxNightly Il faut lire https://t.co/CXe6AfHvTq (poke @davlgd)&quot;"). Nous avons pour notre part pu confirmer que tout fonctionnait bien avec une clé U2F de base et un modèle Yubikey 4, aussi bien sous Linux (Debian Stretch) que Windows 10 (Creators Update).
 
 ## Test Pilot
