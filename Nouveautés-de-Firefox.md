@@ -1,6 +1,6 @@
 Cette page du groupe de travail [[Communication]] sert à recenser les nouveautés ajoutées à Firefox, référencer les pages web qui en parlent et travailler en commun à la rédaction des articles de nouvelle version du navigateur de Mozilla ([toutes les 6 semaines ou à peu près](https://mozillazine-fr.org/produits/#calendrier_firefox "Calendrier des trains de sorties et versions de Firefox – MozillaZine-fr")).
 
-Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) ) | [Firefox 58](#firefox-58)| [Test Pilot](#test-pilot)
+Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) | [Firefox 58](#firefox-58) | [Test Pilot](#test-pilot)
 
 
 | Version | Notes finales | Notes bêta | Notes Nightly | Notes développeurs | Compatibilité des sites | Compatibilité des modules | WebExtensions |
