@@ -9,6 +9,8 @@ Sommaire : [Firefox 56](#firefox-56) | [Firefox 57](#firefox-57) ) | [Firefox 58
 | 56 Android | 26 sept. 2017 | [8 août 2017](https://www.mozilla.org/en-US/firefox/android/56.0beta/releasenotes/ "Firefox for Android — Beta Notes (56.0beta) — Mozilla") | 12 juin 2017 |  |  |  |
 | 57 Desktop | 14 nov. 2017 | [26 sept. 2017](https://www.mozilla.org/en-US/firefox/57.0beta/releasenotes/ "Firefox — Beta Notes (57.0beta) — Mozilla") | [2 août 2017](https://www.mozilla.org/en-US/firefox/57.0a1/releasenotes/ "Firefox — Nightly Notes (57.0a1) — Mozilla") | [57 – MDN](https://developer.mozilla.org/fr/Firefox/Releases/57 "Firefox Quantum 57 for developers - Mozilla – MDN") | [57](https://www.fxsitecompat.com/en-CA/versions/57/ "Firefox 57 Site Compatibility – Firefox Site Compatibility") |  | [28 sept. 2017](https://blog.mozilla.org/addons/2017/09/28/webextensions-in-firefox-57/ "WebExtensions in Firefox 57 (28 sept. 2017) Andy McKay, Mozilla Add-ons Blog") |
 | 57 Android | 14 nov. 2017 | [26 sept. 2017](https://www.mozilla.org/en-US/firefox/android/57.0beta/releasenotes/ "Firefox for Android — Beta Notes (57.0beta) — Mozilla") | ~ 8 août 2017 |  |  |  |
+| 58 Desktop | 16 janv. 2018 | ~ 14 nov. 2017 | [26 sept. 2017](https://www.mozilla.org/en-US/firefox/58.0a1/releasenotes/ "Firefox — Nightly Notes (57.0a1) — Mozilla") | 58 – MDN | 58 |  |  |
+| 58 Android | 16 janv. 2018 | ~ 14 nov. 2017 | 26 sept. 2017 |  |  |  |
 
 Légende : ~~nouveauté traitée dans le brouillon du futur article~~
 
