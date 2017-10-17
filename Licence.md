@@ -1,4 +1,8 @@
-Les présentes conditions s’appliquent à tout le contenu présent sur des pages web dont l’URL (adresse internet) commence par « https://github.com/mozfr/besogne/wiki ».
+Les présentes conditions s’appliquent à tout le contenu présent sur des pages web dont l’URL (adresse internet) commence par :
+* https://blog.mozfr.org/
+* https://tech.mozfr.org/
+* https://notreinternet.mozfr.org/
+* https://github.com/mozfr/besogne/wiki
 
 Chaque auteur d’une contribution à une de ces pages accepte qu’elle soit soumise aux conditions décrites dans cette page de Licence. Il lui appartient d’indiquer d’autres conditions de reprise et de mentionner tout droit contraire ou spécifique à sa connaissance.
 
@@ -28,6 +32,6 @@ Cela ne veut pas dire que vous ne pourriez en aucun cas les réutiliser, mais vo
 
 Certains contenus proviennent du précédent wiki dont les conditions de reprises étaient : « Le contenu est disponible sous licence [Creative Commons Zero (domaine public)](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel") sauf mention contraire. »
 
-La copie de ces informations ne change pas les droits concédés sous cette licence plus permissive. Il vous appartient de vérifier l’étendue des droits concédés alors.
+La copie de ces informations ne change pas les droits concédés sous cette licence plus permissive. Il vous appartient de vérifier l’étendue des droits concédés alors pour vous en prévaloir.
 
-Toute modification, sans mention contraire, place ce nouveau contenu sous la licence par défaut du présent wiki.
+Toute modification, sans mention contraire, place le nouveau contenu sous la licence par défaut du présent wiki.
