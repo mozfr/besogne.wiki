@@ -35,6 +35,7 @@
 
 **:construction_worker: Assistance :construction_worker:**
 * [[Assistance]]
+* [[FAQ Assistance de Firefox]]
 * [[Contact Répondre aux mails]]
 
 **:loudspeaker: Communication :loudspeaker:**
