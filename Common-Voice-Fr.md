@@ -2,6 +2,11 @@
 
 ## Construction du corpus de texte
 
+### Contraintes
+* Common Voice redistribue en CC-0, il faut des corpus de texte « compatibles »
+* Texte représentatif (dialogue de film, débats)
+* Différents registres de langue nécessaire
+
 ### Sources de données en CC-0
 * http://data.assemblee-nationale.fr/
     * Licence ~= CC-0, avec attribution
