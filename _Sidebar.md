@@ -28,10 +28,10 @@
 * [[Guide stylistique pour la traduction]]
 * [[Premiers pas avec Pontoon]]
 * [[Traduction de Sumo]]
-* [[Firefox & Vous]]
+* [Firefox &amp; Vous](https://github.com/mozfr/besogne/wiki/Firefox-&amp;-Vous "Firefox &amp; Vous · mozfr/besogne Wiki")
 * [[Étapes d'une traduction d'article]]
 * [[Mise à jour de la traduction des produits Mozilla]]
-* [[Localisation avec bugzilla]]
+* [[Localisation avec Bugzilla]]
 
 **:construction_worker: Assistance :construction_worker:**
 * [[Assistance]]
@@ -47,10 +47,11 @@
 **:octocat: Techno / Code :octocat:**
 * [[Techno]]
 * [[Contribuer à MDN]]
+* [[Common Voice fr]]
 * [[Devops]]
 * [[TupperVim]]
 * [[GitHub]]
-* [[Jeux Web]]
+* [[Jeux web]]
 * [[MozEventBox]]
 * [[MozEventBox Materiel]]
 * [[Firebug]]
