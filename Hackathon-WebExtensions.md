@@ -2,7 +2,7 @@
 
 ## Liens
 
-- Raccourci vers cette page : [bit.ly/](https://bit.ly/) <!-- à compléter -->
+- Raccourci vers cette page : [bit.ly/hackathonWE](https://bit.ly/hackathonWE)
 - Sur Meetup _Firefox France User Group_ (Paris, France) :
     * [WebExtensions : thème et chiffrement le 6](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069582/ "WebExtensions : thème et chiffrement | Firefox France User Group (Paris, France) | Meetup")
     * [Hackathon WebExtensions le 7](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069648/ "Hackathon WebExtensions – Firefox France User Group (Paris, France) – Meetup")
@@ -64,7 +64,7 @@ Compte technique :
 <!-- à compléter -->
 Twitter : [@mozilla](https://twitter.com/mozilla "Mozilla (@mozilla) sur Twitter"), [@firefox](https://twitter.com/firefox "Firefox (@firefox) sur Twitter")…<br>
 Facebook : [Mozilla](https://www.facebook.com/mozilla/ "Mozilla sur Facebook"), [Firefox](https://www.facebook.com/Firefox/ "Firefox sur Facebook")<br>
-Instagram : [Mozilla (@mozillagram)](https://www.instagram.com/Mozillagram/ "Mozilla (@mozillagram) – Photos et vidéos Instagram")
+Instagram : [Mozilla (@mozilla)](https://www.instagram.com/Mozilla/ "Mozilla (@mozilla) – Photos et vidéos Instagram")
 
 ## Photos
 
