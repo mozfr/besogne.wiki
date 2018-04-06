@@ -1,0 +1,71 @@
+# Hackathon WebExtensions « thèmes et vie privée »
+
+## Liens
+
+- Raccourci vers cette page : [bit.ly/](https://bit.ly/) <!-- à compléter -->
+- Sur Meetup _Firefox France User Group_ (Paris, France) :
+    * [WebExtensions : thème et chiffrement le 6](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069582/ "WebExtensions : thème et chiffrement | Firefox France User Group (Paris, France) | Meetup")
+    * [Hackathon WebExtensions le 7](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069648/ "Hackathon WebExtensions – Firefox France User Group (Paris, France) – Meetup")
+- [Annonce sur le blog communautaire](https://blog.mozfr.org/post/2018/03/hackathon-themes-vie-privee-a-mozilla-paris "Hackathon thèmes et vie privée à Mozilla Paris (26 mars 2018) Communauté Mozilla francophone")
+
+## Où et quand ?
+
+Les 6 et 7 avril 2018<br>
+Mozilla Paris<br>
+[Se rendre à Mozilla Paris](http://bit.ly/mozillaparis)
+
+Mot-dièse/hashtag : **#WEParis**
+
+## Intervenants
+
+* [Christophe Villeneuve “Hellosct1” (organisateur)](https://twitter.com/hellosct1 "Christophe Villeneuve (@hellosct1) sur Twitter") : [Mozillien](https://mozillians.org/u/hellosct1), contributeur aux WebExtensions
+* [Tim Nguyen :ntim](https://twitter.com/therealntim "Tim Nguyen :ntim (@therealntim) sur Twitter"), hacker Mozilla sur les thèmes dynamiques de Firefox
+* [Andreï Sambra](https://twitter.com/andreisambra "Andrei (@andreisambra) sur Twitter") de [Qwant](https://www.qwant.com/ "Qwant - Le moteur de recherche qui respecte votre vie privée")
+* [Levent Demir](https://twitter.com/demir01levent "Levent Demir (@Demir01Levent) sur Twitter") de Qwant
+
+##  Canaux de discussion et d'information
+
+[IRC et la communauté Mozilla francophone](https://github.com/mozfr/besogne/wiki/IRC "IRC – mozfr wiki")
+
+### Génériques
+
+* [La liste de diffusion communautaire](https://www.mozfr.org/liste) pour tout savoir sur les diverses activités en cours ou à venir de Mozilla francophone.
+* [Le canal IRC Mozilla francophone général #frenchmoz](https://kiwiirc.com/client/irc.mozilla.org:6667/frenchmoz/?nick=hackathonWE?)
+* [Le canal IRC Mozilla francophone de travail #mozfr](https://kiwiirc.com/client/irc.mozilla.org:6667/mozfr/?nick=hackathonWE?)
+
+### WebExtensions
+<!-- changer -->
+* [Le canal IRC Mozilla francophone sur  #](https://kiwiirc.com/client/irc.mozilla.org:6667/l10n-fr/?nick=hackathonWE?)
+
+### MDN web docs
+
+* [WebExtensions sur MDN](https://developer.mozilla.org/fr/Add-ons/WebExtensions "WebExtensions – Mozilla – MDN web docs")
+* [La liste de diffusion MDN (anglophone)](https://lists.mozilla.org/listinfo/dev-mdc)
+* [Le canal IRC mdn #dev-mdc](https://kiwiirc.com/client/irc.mozilla.org:6667/mdn/?nick=hackathonWE?)
+
+##  Comptes Mozilla de réseaux sociaux
+### Comptes Mozilla francophone
+
+Comptes communautaires génériques :
+
+* Twitter : [@mozilla_fr](https://twitter.com/mozilla_fr "Mozilla francophone (@mozilla_fr) sur Twitter")
+* Mastodon : [@Mozilla@mamot.fr](https://mamot.fr/@Mozilla "Mozilla francophone – La Quadrature du Net – Mastodon – Media Fédéré")
+* Facebook : [frmozilla](https://www.facebook.com/frmozilla/ "Mozilla francophone sur Facebook")
+* [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ "Mozilla francophone sur YouTube")
+* Flickr : [compte](https://www.flickr.com/photos/mozilla_fr/ "Mozilla francophone sur Flickr") et [groupe mozfr](https://www.flickr.com/groups/mozfr/ "mozfr sur Flickr") pour verser vos photos du week-end
+
+_Bonus : Twitter [@MozillaZineFr](https://twitter.com/MozillaZineFr "MozillaZine-fr.org (@MozillaZineFr) sur Twitter") pour toute l'actualité en français du projet Mozilla_
+
+Compte technique :
+
+* Twitter [MDN en français (@MDNfr)](https://twitter.com/MDNfr "MDN en français (@MDNfr) sur Twitter")
+
+### Comptes Mozilla anglophone
+<!-- à compléter -->
+Twitter : [@mozilla](https://twitter.com/mozilla "Mozilla (@mozilla) sur Twitter"), [@firefox](https://twitter.com/firefox "Firefox (@firefox) sur Twitter")…<br>
+Facebook : [Mozilla](https://www.facebook.com/mozilla/ "Mozilla sur Facebook"), [Firefox](https://www.facebook.com/Firefox/ "Firefox sur Facebook")<br>
+Instagram : [Mozilla (@mozillagram)](https://www.instagram.com/Mozillagram/ "Mozilla (@mozillagram) – Photos et vidéos Instagram")
+
+## Photos
+
+Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui confier pour les verser sur le [compte Flickr](https://www.flickr.com/photos/mozilla_fr/ "Mozilla francophone sur Flickr") communautaire à vos conditions. Si vous avez un compte Flickr vous pouvez ajouter vos photos sur le [groupe mozfr](https://www.flickr.com/groups/mozfr/ "mozfr sur Flickr").
