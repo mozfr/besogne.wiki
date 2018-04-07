@@ -4,7 +4,7 @@
 
 - Raccourci vers cette page : [bit.ly/hackathonWE](https://bit.ly/hackathonWE)
 - Sur Meetup _Firefox France User Group_ (Paris, France) :
-    * [WebExtensions : thème et chiffrement le 6](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069582/ "WebExtensions : thème et chiffrement | Firefox France User Group (Paris, France) | Meetup")
+    * [WebExtensions : thème et chiffrement le 6](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069582/ "WebExtensions : thème et chiffrement – Firefox France User Group (Paris, France) – Meetup")
     * [Hackathon WebExtensions le 7](https://www.meetup.com/fr-FR/Firefox-France-User-Group/events/248069648/ "Hackathon WebExtensions – Firefox France User Group (Paris, France) – Meetup")
 - [Annonce sur le blog communautaire](https://blog.mozfr.org/post/2018/03/hackathon-themes-vie-privee-a-mozilla-paris "Hackathon thèmes et vie privée à Mozilla Paris (26 mars 2018) Communauté Mozilla francophone")
 
@@ -73,10 +73,10 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 ## Informations aux participants
 
 ### Ressources
-* [1ère extension : Manifest.json](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_first_WebExtension "Votre Première extensions")
-* [2ème extension : Action du navigateur](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_second_WebExtension "Votre deuxième extensions")
-* [3ème extension : Anatomie d'une extension](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Anatomy_of_a_WebExtension "Anatomie des extensions")
-* [WebExtensions Exemples](https://github.com/mdn/webextensions-examples "Exemples")
+* [1re extension : Manifest.json](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_first_WebExtension "Votre Première extensions")
+* [2e extension : Action du navigateur](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_second_WebExtension "Votre deuxième extensions")
+* [3e extension : Anatomie d'une extension](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Anatomy_of_a_WebExtension "Anatomie des extensions")
+* [WebExtensions exemples](https://github.com/mdn/webextensions-examples "Exemples")
 * [Idées pour des WebExtensions](https://github.com/firefox-addons/ideas/issues "Idée d'extensions")
 
 ### Challenge : 
@@ -89,7 +89,7 @@ Les projets :
 * ?
 
 ## Publications
-* [Site des extensions](https://addons.mozilla.org "Site des extensions")
+* [Site des extensions](https://addons.mozilla.org/ "Site des extensions")
 * Ajouter le tag #mozactivate18
 * Annoncer votre réalisation : 
 -> Phrase exemple : I made an add-on using @MozWebExt for @mozamo! Check it out here: #MozActivate
