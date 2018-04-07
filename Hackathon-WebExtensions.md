@@ -69,3 +69,21 @@ Instagram : [Mozilla (@mozilla)](https://www.instagram.com/Mozilla/ "Mozilla (@m
 ## Photos
 
 Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui confier pour les verser sur le [compte Flickr](https://www.flickr.com/photos/mozilla_fr/ "Mozilla francophone sur Flickr") communautaire à vos conditions. Si vous avez un compte Flickr vous pouvez ajouter vos photos sur le [groupe mozfr](https://www.flickr.com/groups/mozfr/ "mozfr sur Flickr").
+
+## Informations aux participants
+
+### Ressources
+* [1ère extension : Manifest.json](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_first_WebExtension "Votre Première extensions")
+* [2ème extension : Action du navigateur](https://developer.mozilla.org/fr/Add-ons/WebExtensions/Your_second_WebExtension "Votre deuxième extensions")
+* [3ème extension : Anatomie d'une extension] (https://developer.mozilla.org/fr/Add-ons/WebExtensions/Anatomy_of_a_WebExtension "Anatomie des extensions")
+* [Exemples] (https://github.com/mdn/webextensions-examples "Exemples")
+* [Idées] (https://github.com/firefox-addons/ideas/issues "Idée d'extensions")
+
+### Challenge : 
+[Firefox Quantum Extensions Challenge] (https://extensionschallenge.com/ "Firefox Quantum Extensions Challenge") du 15 mars au 15 avril
+* [Article de démonstration] (https://hacks.mozilla.org/2018/04/what-makes-a-great-extension/ "Article de démonstration")
+
+## Réalisations
+Les projets : 
+
+
