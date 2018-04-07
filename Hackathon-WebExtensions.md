@@ -85,10 +85,10 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 * [Article de démonstration](https://hacks.mozilla.org/2018/04/what-makes-a-great-extension/ "Article de démonstration")
 
 ## Réalisationse 
-Les projets : 
-* Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
- * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu)
- * & yihohu & nolanrigo ashuvidz-chrome-extension
+Les projets :
+1. Détection du live pour une seule chaîne Twitch grâce à une icône (extention chrome). Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
+1.1. github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo)
+* [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
 * if we visit a page the icon is changing its color depending on the content github: SebastienParis
 * détection de site porno et suppression dans l'historique de leurs URL's http://github.com/darcosion
 -> extension publiée
