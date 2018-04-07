@@ -85,7 +85,7 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisations
 Les projets : 
-* ?
+* Si la chaine Twitch est en direct, affiche un point rouge sur l'icone et renvois sur la chaine twitch au click. Sinon par defauts, renvois sur la chaine youtube au click. github : vyrtualsynthese  & yihohu > ashuvidz-chrome-extension
 * ?
 
 ## Publications
