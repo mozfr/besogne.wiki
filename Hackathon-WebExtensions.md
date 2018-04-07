@@ -86,12 +86,14 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisationse 
 Les projets :
-1. Détection du live pour une seule chaîne Twitch grâce à une icône (extention chrome). Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
-1.1. github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo)
-* [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
-* if we visit a page the icon is changing its color depending on the content github: SebastienParis
-* détection de site porno et suppression dans l'historique de leurs URL's http://github.com/darcosion
--> extension publiée
+- Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
+* github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo)
+* Extention chrome existante : [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
+- Changement de la couleur de l'icône en fonction du contenu de la page
+* github : [SebastienParis](https://github.com/SebastienParis)
+- Détection de site porno et suppression dans l'historique de leurs URL's
+* github : [darcosion](http://github.com/darcosion) 
+* extension publiée
 * extension saison météo avec une image qui change en fonction des dates (ex hiver du 21/12 AU 20/03) Eric GOAZOU & wawhamou
 * Envify: Colorer les onglets en fonction de l'environnement de l'application (basé sur un matching d'url) exemple: prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
 * WereUsed (nom de l'extention): permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. (lorsque l'on fait une recherche de bookmark, impossible de savoir ou l est classé !) github:benoitrolland
