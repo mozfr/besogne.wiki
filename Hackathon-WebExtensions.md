@@ -83,10 +83,15 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 [Firefox Quantum Extensions Challenge](https://extensionschallenge.com/ "Firefox Quantum Extensions Challenge") du 15 mars au 15 avril
 * [Article de démonstration](https://hacks.mozilla.org/2018/04/what-makes-a-great-extension/ "Article de démonstration")
 
-## Réalisations
+## Réalisationse 
 Les projets : 
-* Si la chaine Twitch est en direct, affiche un point rouge sur l'icone et renvois sur la chaine twitch au click. Sinon par defauts, renvois sur la chaine youtube au click. github : vyrtualsynthese  & yihohu > ashuvidz-chrome-extension
-* ?
+* Si la chaine Twitch est en direct, affiche un point rouge sur l'icone et renvois sur la chaine twitch au click. Sinon par defauts, renvois sur la chaine youtube au click. github : vyrtualsynthese  & yihohu & wawhamou > ashuvidz-chrome-extension
+* if we visit a page the icon is changing its color depending on the content github: SebastienParis
+* détection de site porno et suppression dans l'historique de leurs URL's http://github.com/darcosion
+* extension saison météo avec une image qui change en fonction des dates (ex hiver du 21/12 AU 20/03) Eric GOAZOU
+* Envify: Colorer les onglets en fonction de l'environnement de l'application (basé sur un matching d'url) exemple: prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
+* WereUsed (nom de l'extention): permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. (lorsque l'on fait une recherche de bookmark, impossible de savoir ou l est classé !) github:benoitrolland
+* SearchBookmarksFolders: Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux mêmes. github:benoitrolland 
 
 ## Publications
 * [Site des extensions](https://addons.mozilla.org/ "Site des extensions")
