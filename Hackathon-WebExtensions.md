@@ -94,11 +94,17 @@ Les projets :
 - Détection de site porno et suppression dans l'historique de leurs URL's
     * github : [darcosion](http://github.com/darcosion) 
     * extension publiée
-* extension saison météo avec une image qui change en fonction des dates (ex hiver du 21/12 AU 20/03) Eric GOAZOU & wawhamou
-* Envify: Colorer les onglets en fonction de l'environnement de l'application (basé sur un matching d'url) exemple: prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
-* WereUsed (nom de l'extention): permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. (lorsque l'on fait une recherche de bookmark, impossible de savoir ou l est classé !) github:benoitrolland
-* SearchBookmarksFolders: Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux mêmes. github:benoitrolland
-
+- Affichage d'une image pour chaque saison grâce à la date (par exemple, détection de l'hiver si on est entre le 21/12 et le 20/03).
+    * github : [wawhamou](http://github.com/wawhamou) , Eric GOAZOU
+- Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
+    * github : [etiennewan](http://github.com/etiennewan) , [ylecuyer](http://github.com/ylecuyer)
+    * nom de l'extention  : Envify
+- Permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. L'intérêt est lorsque l'on fait une recherche de bookmark, on sait où celui-ci est classé.
+    * [benoitrolland](http://github.com/benoitrolland)
+    * nom de l'extention : WereUsed
+- Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux-mêmes.
+    * [benoitrolland](http://github.com/benoitrolland)
+    * nom de l'extention : SearchBookmarksFolders
 ## Publications
 * [Site des extensions](https://addons.mozilla.org/ "Site des extensions")
 * Ajouter le tag #mozactivate18
