@@ -95,8 +95,13 @@ Les projets :
 - Détection de site porno et suppression dans l'historique de leurs URL's
     * github : [darcosion](http://github.com/darcosion) 
     * github publié : https://github.com/darcosion/pornprotection
-    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/pornprotection/
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/pornprotection
    * nom de l'extention  : pornprotection
+- Détection des liens morts des onglets ouverts
+    * github : [darcosion](http://github.com/darcosion) 
+    * github publié : https://github.com/darcosion/checker
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/bookmarkchecker
+   * nom de l'extention  : BookmarkChecker
 - Affichage d'une image pour chaque saison grâce à la date (par exemple, détection de l'hiver si on est entre le 21/12 et le 20/03).
     * github : [wawhamou](http://github.com/wawhamou) , [ericg22](http://github.com/ericg22)
     * github publié : https://github.com/ericg22/themeteo
