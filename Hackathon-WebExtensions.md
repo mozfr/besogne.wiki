@@ -96,7 +96,7 @@ Les projets :
     * github : [darcosion](http://github.com/darcosion) 
     * github publié : https://github.com/darcosion/pornprotection
     * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/pornprotection
-   * nom de l'extention  : pornprotection
+    * nom de l'extention  : pornprotection
 - Détection des liens morts des onglets ouverts
     * github : [darcosion](http://github.com/darcosion) 
     * github publié : https://github.com/darcosion/checker
@@ -110,6 +110,7 @@ Les projets :
 - Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif.
     * github : [etiennewan](http://github.com/etiennewan) , [ylecuyer](http://github.com/ylecuyer)
     * github publié : https://github.com/ylecuyer/envify
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/envify
     * nom de l'extention  : Envify
 - Permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. L'intérêt est lorsque l'on fait une recherche de bookmark, on sait où celui-ci est classé.
     * github : [benoitrolland](http://github.com/benoitrolland)
