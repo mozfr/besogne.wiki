@@ -89,7 +89,7 @@ Les projets :
 - Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
     * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo)
     * github publié : https://github.com/vyrtualsynthese/ashuvidz-firefox-addon/
-    * Extention chrome existante : [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
+    * extention chrome existante : [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
 - Changement de la couleur de l'icône en fonction du contenu de la page
     * github : [SebastienParis](https://github.com/SebastienParis)
 - Détection de site porno et suppression dans l'historique de leurs URL's
