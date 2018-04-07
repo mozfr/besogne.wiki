@@ -93,7 +93,8 @@ Les projets :
     * github : [SebastienParis](https://github.com/SebastienParis)
 - Détection de site porno et suppression dans l'historique de leurs URL's
     * github : [darcosion](http://github.com/darcosion) 
-    * extension publiée
+    * github publié : https://github.com/darcosion/pornprotection
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/pornprotection/
 - Affichage d'une image pour chaque saison grâce à la date (par exemple, détection de l'hiver si on est entre le 21/12 et le 20/03).
     * github : [wawhamou](http://github.com/wawhamou) , Eric GOAZOU
 - Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
