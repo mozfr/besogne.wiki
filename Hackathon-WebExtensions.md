@@ -87,7 +87,7 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 ## Réalisations
 Les projets :
 - Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
-    * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo)
+    * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo) , [diuNguyen](https://github.com/diunguyen)
     * github publié : https://github.com/vyrtualsynthese/ashuvidz-firefox-addon/
     * extention chrome existante : [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
 - Changement de la couleur de l'icône en fonction du contenu de la page
@@ -105,6 +105,8 @@ Les projets :
 - Affichage d'une image pour chaque saison grâce à la date (par exemple, détection de l'hiver si on est entre le 21/12 et le 20/03).
     * github : [wawhamou](http://github.com/wawhamou) , [ericg22](http://github.com/ericg22)
     * github publié : https://github.com/ericg22/themeteo
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/themeteo
+    * nom de l'extention  : Themeteo
 - Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif.
     * github : [etiennewan](http://github.com/etiennewan) , [ylecuyer](http://github.com/ylecuyer)
     * github publié : https://github.com/ylecuyer/envify
