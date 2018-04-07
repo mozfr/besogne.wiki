@@ -86,7 +86,9 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisationse 
 Les projets : 
-* Si la chaine Twitch est en direct, affiche un point rouge sur l'icone et renvois sur la chaine twitch au click. Sinon par defauts, renvois sur la chaine youtube au click. github : vyrtualsynthese  & yihohu ashuvidz-chrome-extension
+* Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
+ * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu)
+ * & yihohu & nolanrigo ashuvidz-chrome-extension
 * if we visit a page the icon is changing its color depending on the content github: SebastienParis
 * détection de site porno et suppression dans l'historique de leurs URL's http://github.com/darcosion
 -> extension publiée
