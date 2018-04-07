@@ -85,5 +85,13 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisations
 Les projets : 
+* ?
+* ?
+
+## Publications
+* [Site des extensions](https://addons.mozilla.org "Site des extensions")
+* Ajouter le tag #mozactivate18
+* Annoncer votre réalisation : 
+-> Phrase exemple : I made an add-on using @MozWebExt for @mozamo! Check it out here: #MozActivate
 
 
