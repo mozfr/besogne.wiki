@@ -22,7 +22,7 @@ Mot-dièse/hashtag : **#WEParis**
 * [Christophe Villeneuve “Hellosct1” (organisateur)](https://twitter.com/hellosct1 "Christophe Villeneuve (@hellosct1) sur Twitter") : [Mozillien](https://mozillians.org/u/hellosct1), contributeur aux WebExtensions
 * [Tim Nguyen :ntim](https://twitter.com/therealntim "Tim Nguyen :ntim (@therealntim) sur Twitter"), hacker Mozilla sur les thèmes dynamiques de Firefox
 * [Andreï Sambra](https://twitter.com/andreisambra "Andrei (@andreisambra) sur Twitter") de [Qwant](https://www.qwant.com/ "Qwant - Le moteur de recherche qui respecte votre vie privée")
-* [Levent Demir](https://twitter.com/demir01levent "Levent Demir (@Demir01Levent) sur Twitter") de Qwant
+* [Levent Demir](https://twitter.com/demir01levent "Levent Demir (@Demir01Levent) sur Twitter") de [Qwant](https://www.qwant.com/ "Qwant - Le moteur de recherche qui respecte votre vie privée")
 
 ##  Canaux de discussion et d'information
 
