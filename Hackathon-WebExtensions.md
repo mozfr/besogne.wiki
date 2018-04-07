@@ -86,6 +86,10 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisations
 Les projets :
+- promouvoir la culture shiba / sakura pour éclairer le monde...
+    * github : [wawhamou](http://github.com/wawhamou)
+    * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/shibanation
+    * nom de l'extention  : shibanation
 - Détection du live pour une seule chaîne Twitch grâce à une icône. Si c'est le cas, celle-ci est rouge et le clic renvoie vers la chaîne twitch au click. Sinon par défaut, renvoie vers la chaîne Youtube.
     * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo) , [diuNguyen](https://github.com/diunguyen)
     * github publié : https://github.com/vyrtualsynthese/ashuvidz-firefox-addon/
