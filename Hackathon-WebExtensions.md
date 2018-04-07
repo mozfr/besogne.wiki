@@ -91,7 +91,7 @@ Les projets :
 * extension saison météo avec une image qui change en fonction des dates (ex hiver du 21/12 AU 20/03) Eric GOAZOU
 * Envify: Colorer les onglets en fonction de l'environnement de l'application (basé sur un matching d'url) exemple: prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
 * WereUsed (nom de l'extention): permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. (lorsque l'on fait une recherche de bookmark, impossible de savoir ou l est classé !) github:benoitrolland
-* SearchBookmarksFolders: Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux mêmes. github:benoitrolland 
+* SearchBookmarksFolders: Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux mêmes. github:benoitrolland
 
 ## Publications
 * [Site des extensions](https://addons.mozilla.org/ "Site des extensions")
