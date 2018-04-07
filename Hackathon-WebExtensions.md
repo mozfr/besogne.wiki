@@ -96,16 +96,19 @@ Les projets :
     * github : [darcosion](http://github.com/darcosion) 
     * github publié : https://github.com/darcosion/pornprotection
     * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/pornprotection/
+   * nom de l'extention  : pornprotection
 - Affichage d'une image pour chaque saison grâce à la date (par exemple, détection de l'hiver si on est entre le 21/12 et le 20/03).
     * github : [wawhamou](http://github.com/wawhamou) , Eric GOAZOU
-- Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif  (etiennewan / ylecuyer)
+- Coloriser l'onglet suivant l'environnement de l'application (basé sur un matching d'url). Par exemple, prod.app.com affiche en rouge, dev.app.com affiche en bleu. L'utilisateur définit ses environnements et leur couleur au travers d'une popup selon ses goûts et pour être productif.
     * github : [etiennewan](http://github.com/etiennewan) , [ylecuyer](http://github.com/ylecuyer)
+    * github publié : https://github.com/ylecuyer/envify
     * nom de l'extention  : Envify
 - Permetre de retrouver dans quel répertoire des bookmarks se trouve le bookmark courant. L'intérêt est lorsque l'on fait une recherche de bookmark, on sait où celui-ci est classé.
-    * [benoitrolland](http://github.com/benoitrolland)
-    * nom de l'extention : WereUsed
+    * github : [benoitrolland](http://github.com/benoitrolland)
+    * github publié : https://github.com/benoitrolland/wereusedbookmarks
+    * nom de l'extention : WereUsedBookmarks
 - Permettre une recherche sur les répertoires contenant les bookmarks et pas seulement les bookmarks eux-mêmes.
-    * [benoitrolland](http://github.com/benoitrolland)
+    * github : [benoitrolland](http://github.com/benoitrolland)
     * nom de l'extention : SearchBookmarksFolders
 ## Publications
 * [Site des extensions](https://addons.mozilla.org/ "Site des extensions")
