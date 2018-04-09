@@ -71,6 +71,8 @@ Instagram : [Mozilla (@mozilla)](https://www.instagram.com/Mozilla/ "Mozilla (@m
 
 Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui confier pour les verser sur le [compte Flickr](https://www.flickr.com/photos/mozilla_fr/ "Mozilla francophone sur Flickr") communautaire à vos conditions. Si vous avez un compte Flickr vous pouvez ajouter vos photos sur le [groupe mozfr](https://www.flickr.com/groups/mozfr/ "mozfr sur Flickr").
 
+[Album de Mozinet](https://flic.kr/s/aHsmfKNPGc) sur la soirée du 6
+
 ## Informations aux participants
 
 ### Ressources
@@ -86,7 +88,7 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 ## Réalisations
 Les projets (en gras les extensions publiées) :
-- **promouvoir la culture shiba / sakura pour éclairer le monde...**
+- **promouvoir la culture shiba / sakura pour éclairer le monde…**
     * github : [wawhamou](http://github.com/wawhamou)
     * extension publiée : https://addons.mozilla.org/en-US/firefox/addon/shibanation
     * nom de l’extension  : shibanation
@@ -128,5 +130,3 @@ Les projets (en gras les extensions publiées) :
 * Ajouter le tag #mozactivate18
 * Annoncer votre réalisation : 
 -> Phrase exemple : I made an add-on using @MozWebExt for @mozamo! Check it out here: #MozActivate
-
-
