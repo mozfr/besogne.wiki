@@ -39,8 +39,6 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Mots-clés : Mozilla, Mission, Web ouvert
 * [http://fr.slideshare.net/tinto_jean/prsentation-mozilla-barcamp-ouaga-2014 Présentation] sous licence WTFPL
 
-=== C'est quoi Mozilla ? ===
-
 ===== Mozilla, ses outils, et les différents modes de contribution. ===== 
 
 * Évènement : soirée « Firefox Flicks », avril 2012 — La Cantine, Paris
@@ -48,7 +46,7 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Mots-clés : Mozilla, contribuer 
 * [https://docs.google.com/presentation/d/1sGUJ2DYdUzGN2rIQ9c-0M2bCvQdmP1RuJS9Gh3CvHbQ/edit  supports de conférence]
 
-=== Contribuer quand on n'est pas technique ===
+==== Contribuer quand on n'est pas technique ====
 
 Conférence à destination des personnes souhaitant contribuer à Mozilla mais n'ayant pas de compétences techniques.
 
@@ -57,7 +55,7 @@ Conférence à destination des personnes souhaitant contribuer à Mozilla mais n
 * Mots-clés : Mozilla, Sénégal, Michu 
 * [https://docs.google.com/presentation/d/1kX94_54wKtkdtQdf0eORGLh7kPJTYL-BxA1xCbsp-IU/edit supports de conférence]
 
-=== Traduire pour Mozilla ===
+==== Traduire pour Mozilla ====
 Mini-conférence (25mn) pour présenter succinctement les domaines et outils de travail de la localisation en français
 
 * Évènement : Meetup Mozfr Paris juin 2013
