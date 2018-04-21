@@ -43,5 +43,25 @@ http://mzl.la/1RKOR0T
 * Comment supprimer son historique
 http://mzl.la/1twD5e9
 
+* Modifier sa page d'accueil
+http://mzl.la/1Sdozli
+
+* Personnaliser un nouvel onglet
+http://mzl.la/1Uuh6Bv
+
+* Restaurer la session précédente
+http://mzl.la/1BAQAMJ
+
+* mes vidéos ne s'affichent plus
+http://mzl.la/14CDtx2
+
+* Mon navigateur ne parle plus Français
+http://mzl.la/1FMnJt0
+
+* Comment vider le cache
+http://mzl.la/1L3UVz9
+
+* j'ai le message suivant : « Votre connexion n'est pas sécurisée » ?
+http://mzl.la/1M2JxD0
 
 
