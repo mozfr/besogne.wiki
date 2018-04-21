@@ -20,7 +20,7 @@ Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de
 
 '''Description :''' Mozilla a adopté un nouveau logo en lettres (moz://a) et a créé une police d'écriture, Zilla, maintenant disponible pour les communautés locales voulant adapter leur logo à la nouvelle identité visuelle de Mozilla. Il s'agirait de proposer un logo graphique conforme aux directives de Mozilla.
 
-'''Parrains/marraines :''' Mozinet Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures
 
