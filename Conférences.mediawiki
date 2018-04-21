@@ -64,6 +64,67 @@ Mini-conférence (25mn) pour présenter succinctement les domaines et outils de 
 ** mode d'emploi : décompresser, puis ouvrir avec le navigateur un des deux fichiers .html. Si vous souhaitez adapter, ouvrez avec un éditeur de texte, c'est seulement une page HTML avec CSS, merci à Paul Rouget pour le modèle réutilisable !
 * La vidéo est disponible ici : http://mozfr-video.paul.cx/localisation.html
 
+
+===== Firefox comme navigateur alternatif =====
+* Évènement : [https://www.geekfaeries.fr/ Geek Faeries on the web], 21 janvier 2018 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-comme-navigateur-alternatif  Firefox comme navigateur alternatif] sous licence CC-NC-SA 
+
+
+=== WebExtensions ===
+Présentation de Firefox OS, mais sans canard ni chaton.
+
+===== Les écrans animés dans les navigateurs =====
+* Évènement : [http://cookie.paris/ Cookie demoparty], 9 décembre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/les-crans-anims-dans-les-navigateurs Les écrans animés dans les navigateurs] sous licence CC-NC-SA 
+
+===== Le portage des WebExtensions =====
+* Évènement : [http://xxx Hackathon], 17 novembre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/le-portage-des-webextensions Le portage des WebExtensions] sous licence CC-NC-SA 
+
+===== WebExtensions, c'est maintenant  =====
+* Évènement : [http://xxx Alchimie], 11 novembre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/webextensions-its-now-cest-maintenant WebExtensions - it's now / c'est maintenant] sous licence CC-NC-SA 
+
+===== Introduction webextensions  =====
+* Évènement : [http://xxx Meetup], 16 octobre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/introduction-webextensions-v2 Introduction webextensions] sous licence CC-NC-SA 
+
+===== WebExtensions : Où en est-on ? =====
+* Évènement : [http://xxx UbunCon Paris], 10 septembre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/les-webextensions-where-we-are WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA 
+
+
+===== Contribuer à Mozilla avec ou sans connaissance technique =====
+* Évènement : [http://xxx Geek faeries, Selles S/ Cher], 3 juin 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/contribuer-mozilla-avec-ou-sans-connaissance-technique WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA 
+
+===== Les webExtensions =====
+* Évènement : [http://xxx RMLL, Saint Etienne], 4 juillet 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/les-web-extensions Les web extensions] sous licence CC-NC-SA 
+
+===== Realiser des tests avec Firefox nightly et drupal =====
+* Évènement : [http://xxx Meetup, Paris], Juin 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/realiser-des-tests-avec-firefox-nightly-et-drupal Realiser des tests avec Firefox nightly et drupal] sous licence CC-NC-SA 
+
+===== Firefox et les WebExtensions =====
+* Évènement : [http://xxx Ubuntu, Paris], 21 mai 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-et-les-webextensions Firefox et les WebExtensions] sous licence CC-NC-SA 
+
+===== Firefox Quantum 57 =====
+* Évènement : [http://xxx Meetup, Paris], 4 octobre 2017 — Paris
+* Conférencier : [[User:Hellosct1]]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-quatum57 Firefox Quantum 57] sous licence CC-NC-SA 
+
 === Firefox OS ===
 Présentation de Firefox OS, mais sans canard ni chaton.
 
