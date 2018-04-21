@@ -15,38 +15,38 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 
 === Mozilla ===
 
-==== Contribuer à Mozilla avec ou sans connaissance technique ====
+==== Contribuer à Mozilla avec ou sans connaissance technique - 3 juin 2017 ====
 * Évènement : [http://xxx Geek faeries, Selles S/ Cher], 3 juin 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/contribuer-mozilla-avec-ou-sans-connaissance-technique WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA 
 
-==== Présentation de Mozilla et sa Mission ? ==== 
+==== Présentation de Mozilla et sa Mission ? - 19 décembre 2012 ==== 
 * Évènement : Meetup Mozilla, 19 décembre 2012 — Tours
 * Conférencier : [[User:Lissyx]]
 * Mots-clés : Mozilla, Mission, Web ouvert
 * [[Média:Intro-Tours.pdf]] sous licence WTFPL
 
 
-====  Éducation et code ==== 
+====  Éducation et code - 27 juin 2014 ==== 
 * Évènement : Pas Sage En Seine 27 juin 2014 — Paris
 * Conférencier : [[User:Dattaz]]
 * Mots-clés : Mozilla, initiation
 * [[http://dattaz.fr/conf/educode]] sous licence WTFPL
 
-==== Présentation de Mozilla et sa Mission au Barcamp Ouagadougou 2014 ==== 
+==== Présentation de Mozilla et sa Mission au Barcamp - Aout 2014 ==== 
 * Évènement : Barcamp Ouagadougou 2014, 02 Aout 2014 — Ouagadougou
 * Conférencier : [[User:Titinto]]
 * Mots-clés : Mozilla, Mission, Web ouvert
 * [http://fr.slideshare.net/tinto_jean/prsentation-mozilla-barcamp-ouaga-2014 Présentation] sous licence WTFPL
 
-==== Mozilla, ses outils, et les différents modes de contribution. ==== 
+==== Mozilla, ses outils, et les différents modes de contribution. - avril 2012 ==== 
 
 * Évènement : soirée « Firefox Flicks », avril 2012 — La Cantine, Paris
 * Conférencière : [[User:Clarista]]
 * Mots-clés : Mozilla, contribuer 
 * [https://docs.google.com/presentation/d/1sGUJ2DYdUzGN2rIQ9c-0M2bCvQdmP1RuJS9Gh3CvHbQ/edit  supports de conférence]
 
-==== Contribuer quand on n'est pas technique ====
+==== Contribuer quand on n'est pas technique - avril 2012 ====
 
 Conférence à destination des personnes souhaitant contribuer à Mozilla mais n'ayant pas de compétences techniques.
 
@@ -55,7 +55,7 @@ Conférence à destination des personnes souhaitant contribuer à Mozilla mais n
 * Mots-clés : Mozilla, Sénégal, Michu 
 * [https://docs.google.com/presentation/d/1kX94_54wKtkdtQdf0eORGLh7kPJTYL-BxA1xCbsp-IU/edit supports de conférence]
 
-==== Traduire pour Mozilla (Juin 2013) ==== 
+==== Traduire pour Mozilla - Juin 2013 ==== 
 Mini-conférence (25mn) pour présenter succinctement les domaines et outils de travail de la localisation en français
 
 * Évènement : Meetup Mozfr Paris juin 2013
@@ -67,17 +67,17 @@ Mini-conférence (25mn) pour présenter succinctement les domaines et outils de 
 
 === Firefox ===
 
-===== Firefox comme navigateur alternatif (21 janvier 2018) ===== 
+===== Firefox comme navigateur alternatif - 21 janvier 2018 ===== 
 * Évènement : [https://www.geekfaeries.fr/ Geek Faeries on the web], 21 janvier 2018 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-comme-navigateur-alternatif  Firefox comme navigateur alternatif] sous licence CC-NC-SA 
 
-===== Firefox Quantum 57 (4 octobre 2017) ===== 
+===== Firefox Quantum 57 - 4 octobre 2017 ===== 
 * Évènement : [http://xxx Meetup, Paris], 4 octobre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-quatum57 Firefox Quantum 57] sous licence CC-NC-SA 
 
-===== Realiser des tests avec Firefox nightly et drupal (Juin 2017) ===== 
+===== Realiser des tests avec Firefox nightly et drupal - Juin 2017 ===== 
 * Évènement : [http://xxx Meetup, Paris], Juin 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/realiser-des-tests-avec-firefox-nightly-et-drupal Realiser des tests avec Firefox nightly et drupal] sous licence CC-NC-SA 
@@ -85,38 +85,38 @@ Mini-conférence (25mn) pour présenter succinctement les domaines et outils de 
 === WebExtensions ===
 Présentation de Firefox OS, mais sans canard ni chaton.
 
-==== Les écrans animés dans les navigateurs (9 décembre 2017) ==== 
+==== Les écrans animés dans les navigateurs - 9 décembre 2017 ==== 
 * Évènement : [http://cookie.paris/ Cookie demoparty], 9 décembre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/les-crans-anims-dans-les-navigateurs Les écrans animés dans les navigateurs] sous licence CC-NC-SA 
 
-==== Le portage des WebExtensions (17 novembre 2017) ==== 
+==== Le portage des WebExtensions - 17 novembre 2017 ==== 
 * Évènement : [http://xxx Hackathon], 17 novembre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/le-portage-des-webextensions Le portage des WebExtensions] sous licence CC-NC-SA 
 
-==== WebExtensions, c'est maintenant (11 novembre 2017) ==== 
+==== WebExtensions, c'est maintenant - 11 novembre 2017 ==== 
 * Évènement : [http://xxx Alchimie], 11 novembre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/webextensions-its-now-cest-maintenant WebExtensions - it's now / c'est maintenant] sous licence CC-NC-SA 
 
-==== Introduction webextensions (16 octobre 2017) ==== 
+==== Introduction webextensions - 16 octobre 2017 ==== 
 * Évènement : [http://xxx Meetup], 16 octobre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/introduction-webextensions-v2 Introduction webextensions] sous licence CC-NC-SA 
 
-==== WebExtensions : Où en est-on ? (10 septembre 2017) ==== 
+==== WebExtensions : Où en est-on ? - 10 septembre 2017 ==== 
 * Évènement : [http://xxx UbunCon Paris], 10 septembre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/les-webextensions-where-we-are WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA 
 
-==== Les webExtensions (4 juillet 2017) ==== 
+==== Les webExtensions - 4 juillet 2017 ==== 
 * Évènement : [http://xxx RMLL, Saint Etienne], 4 juillet 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/les-web-extensions Les web extensions] sous licence CC-NC-SA 
 
 
-==== Firefox et les WebExtensions (21 mai 2017) ==== 
+==== Firefox et les WebExtensions - 21 mai 2017 ==== 
 * Évènement : [http://xxx Ubuntu, Paris], 21 mai 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-et-les-webextensions Firefox et les WebExtensions] sous licence CC-NC-SA 
@@ -173,8 +173,7 @@ Présentation de Firefox OS, mais sans canard ni chaton.
 * Mots-clés : Mozilla, Mobile, FirefoxOS, marketplace
 * Supports de présentation : [http://fr.slideshare.net/hellosct1/une-plateformeouverte Une plateforme ouverte, Firefox OS] sous licence CC-NC-SA
 
-
-===== Firefox OS de la théorie à la pratique - 22 novembre 2014 ===== 
+==== Firefox OS de la théorie à la pratique - 22 novembre 2014 ==== 
 * Évènement : [http://act.osdc.fr/osdc2014fr/talk/5904 OSDC], 22 novembre 2014 — OSDC, Paris
 * Conférencier : [[User:Hellosct1]]
 * Mots-clés : FirefoxOS, Mobile
@@ -243,41 +242,19 @@ Présentation de Firefox OS, mais sans canard ni chaton.
 * [http://www.slideshare.net/fabi1cazenave/firefox-os-15241734 supports de présentation] (en anglais…) sous licence WTFPL
 
 
-=== WebMaker ===
-
-==== WebFWD et WebMaker -juin 2012 ====
-
-Présentation de WebFWD et de l'initiative Mozilla Webmaker (en plus de Hackasaurus, Popcorn.js, etc.).
-
-* Évènement : [http://www.passageenseine.org/archives/pses-2012 Pas Sage En Seine], juin 2012 — La Cantine, Paris
-* Conférenciers : Thomas & Clochix
-* Mots-clés : Mozilla, WebFWD, Hackasaurus, Webmaker
-* Supports de présentation : [http://lacantine.ubicast.eu/videos/webforwrd/ WebFWD], [http://lacantine.ubicast.eu/videos/17-06-2012-130834/ WebMaker]
 
 === Vie privée ===
-
-=== Navigation sur le web, Mozilla, Firefox, Firefox OS et vie privée - 7 juillet 2015 ===
-
-Comment fonctionne la publicité ciblée ? Comment observer ce phénomène ? Comment s’en protéger au maximum ? Cette présentation répondra à ces questions en expliquant le concept des cookies, en présentant l’extension Collusion pour observer nos observateurs et en montrant les réglages et extensions existants pour se protéger.
-
-===== Firefox OS et Vie Privée ===== 7 juillet 2015
-* Évènement : [https://2015.rmll.info/ Rencontres Mondiales du Logiciel Libre (RMLL)], 7 juillet 2015 — Beauvais
-* Conférencier : [[User:Hellosct1]] et [[User:GeekShadow]]
-* Mots-clés : FirefoxOS, Privacy
-* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-et-vie-privee Firefox OS et Vie Privée] sous licence CC-NC-SA 
-
-
 
 ==== Vie privee et les outils mozilla - 3 avril 2016 ==== 
 * Évènement : [http://xxx JDLL, Lyon], 3 avril 2016 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/vie-privee-et-les-outils-mozilla Vie privee et les outils mozilla] sous licence CC-NC-SA 
 
-==== Web et vie privée - 19 novembre 2012 ====
-* Évènement : [http://2012.jdll.org/ JDLL], 19 novembre 2012 — Lyon
-* Conférencier : [[User:Flaburgan]]
-* Mots-clés : Collusion, Privacy
-* [https://github.com/Flaburgan/presentations-mozilla/tree/master/web-et-vie-privee Web et vie privée] sous licence CC-BY-SA 3.0
+===== Firefox OS et Vie Privée - 7 juillet 2015 ===== 
+* Évènement : [https://2015.rmll.info/ Rencontres Mondiales du Logiciel Libre (RMLL)], 7 juillet 2015 — Beauvais
+* Conférencier : [[User:Hellosct1]] et [[User:GeekShadow]]
+* Mots-clés : FirefoxOS, Privacy
+* Supports de présentation : [http://fr.slideshare.net/hellosct1/firefox-os-et-vie-privee Firefox OS et Vie Privée] sous licence CC-NC-SA 
 
 ==== Vie privée web - 30 Octobre 2013 ==== 
 * Évènement : [[Sni_Burkina_2013|Semaine nationale de l'internet 2013]], 30 Octobre 2013 — Ouagadougou
@@ -285,7 +262,14 @@ Comment fonctionne la publicité ciblée ? Comment observer ce phénomène ? Com
 * Mots-clés : Lightbeam, Privacy, Adblock Plus, Ghostery
 * [https://github.com/titinto/vie-privee-web Vie privée web] sous licence CC-BY-SA 3.0
 
-=== Accessibilité ===
+==== Web et vie privée - 19 novembre 2012 ====
+* Évènement : [http://2012.jdll.org/ JDLL], 19 novembre 2012 — Lyon
+* Conférencier : [[User:Flaburgan]]
+* Mots-clés : Collusion, Privacy
+* [https://github.com/Flaburgan/presentations-mozilla/tree/master/web-et-vie-privee Web et vie privée] sous licence CC-BY-SA 3.0
+
+
+=== Accessibilité - juin 2013 ===
 Mini-conférence (20mn) pour faire découvrir l'accessibilité numérique et inviter chacun à contribuer selon ses compétences.
 
 * Événement : Meetup Mozfr Paris juin 2013
@@ -298,3 +282,15 @@ Mini-conférence (20mn) pour faire découvrir l'accessibilité numérique et inv
 * https://air.mozilla.org/rustmeetupparis-mozilla-servo-by-simon-sapin/
 * https://air.mozilla.org/rustmeetupparis-mozilla-what-new-in-rust-by-felix-s-klock-ii-special-mutapocalypse/
 * Mots-clés : Rust
+
+
+=== WebMaker ===
+
+==== WebFWD et WebMaker -juin 2012 ====
+
+Présentation de WebFWD et de l'initiative Mozilla Webmaker (en plus de Hackasaurus, Popcorn.js, etc.).
+
+* Évènement : [http://www.passageenseine.org/archives/pses-2012 Pas Sage En Seine], juin 2012 — La Cantine, Paris
+* Conférenciers : Thomas & Clochix
+* Mots-clés : Mozilla, WebFWD, Hackasaurus, Webmaker
+* Supports de présentation : [http://lacantine.ubicast.eu/videos/webforwrd/ WebFWD], [http://lacantine.ubicast.eu/videos/17-06-2012-130834/ WebMaker]
