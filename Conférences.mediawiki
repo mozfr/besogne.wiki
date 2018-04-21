@@ -67,17 +67,17 @@ Mini-conférence (25mn) pour présenter succinctement les domaines et outils de 
 
 === Firefox ===
 
-===== Firefox comme navigateur alternatif - 21 janvier 2018 ===== 
+==== Firefox comme navigateur alternatif - 21 janvier 2018 ==== 
 * Évènement : [https://www.geekfaeries.fr/ Geek Faeries on the web], 21 janvier 2018 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-comme-navigateur-alternatif  Firefox comme navigateur alternatif] sous licence CC-NC-SA 
 
-===== Firefox Quantum 57 - 4 octobre 2017 ===== 
+==== Firefox Quantum 57 - 4 octobre 2017 ==== 
 * Évènement : [http://xxx Meetup, Paris], 4 octobre 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/firefox-quatum57 Firefox Quantum 57] sous licence CC-NC-SA 
 
-===== Realiser des tests avec Firefox nightly et drupal - Juin 2017 ===== 
+==== Realiser des tests avec Firefox nightly et drupal - Juin 2017 ==== 
 * Évènement : [http://xxx Meetup, Paris], Juin 2017 — Paris
 * Conférencier : [[User:Hellosct1]]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/realiser-des-tests-avec-firefox-nightly-et-drupal Realiser des tests avec Firefox nightly et drupal] sous licence CC-NC-SA 
