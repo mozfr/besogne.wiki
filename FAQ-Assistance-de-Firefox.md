@@ -1,20 +1,20 @@
 # FAQ Assistance de Firefox
 
-* Problème de téléchargement depuis Google Drive dans sa version online, Systématiquement une page blanche sous Firefox.
-Le problème viens que si vous avez plusieurs compte Google d'ouvert seul les download sur le premier compte fonctionne. Par contre il ne fonctionnent pas sur les autres.
--> Suggession : Vous pouvez utiliser les containers https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
+* Problème de téléchargement depuis _Google Drive_ dans sa version en ligne, systématiquement une page blanche sous Firefox.
+Le problème advient si vous avez plusieurs comptes Google d'ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, il ne fonctionnent pas sur les autres.
+-> Suggestion : vous pouvez utiliser les onglets contextuels (_containers_) https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
 
 * Firefox est lent
--> Suggession :  http://mzl.la/1SGjNOX
+-> Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres http://mzl.la/1SGjNOX
 
 * Les pages ne s'affichent pas entièrement
--> Suggession : http://mzl.la/1xKrH3y
+-> Suggestion : http://mzl.la/1xKrH3y
 
-* probleme avec les animations (ex webGL)
--> Suggession : http://mzl.la/1xKsEca
+* Problème avec les animations (ex webGL)
+-> Suggestion : http://mzl.la/1xKsEca
 
-* Connaitre la version de Firefox
--> Suggession : http://mzl.la/152VFwM
+* Connaître la version de Firefox
+-> Suggestion : http://mzl.la/152VFwM
 
 * Changer le moteur de recherche par défaut
 http://mzl.la/1i5s1Dj
@@ -22,19 +22,19 @@ http://mzl.la/1i5s1Dj
 * Ajouter un nouveau moteur de recherche
 http://mzl.la/1KVUNDK
 
-* Comment mettre à jour ces onglets
+* Comment mettre à jour ses onglets
 http://mzl.la/1WmcvAh
 
-* Comment synchroniser ces onglets
+* Comment synchroniser ses onglets
 http://mzl.la/1hFlWgB
 
 * Où sont passés mes onglets ou favoris
 http://mzl.la/1BAQGUu
 
-* Ma barre personnelle a disparuu
+* Ma barre personnelle a disparu
 http://mzl.la/172YwXE
 
-* Comment ajouter un maque page (bookmark)
+* Comment ajouter un maque-page (_bookmark_)
 https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
 
 * Comment imprimer une page web
@@ -52,16 +52,14 @@ http://mzl.la/1Uuh6Bv
 * Restaurer la session précédente
 http://mzl.la/1BAQAMJ
 
-* mes vidéos ne s'affichent plus
+* Mes vidéos ne s'affichent plus
 http://mzl.la/14CDtx2
 
-* Mon navigateur ne parle plus Français
+* Mon navigateur ne parle plus français
 http://mzl.la/1FMnJt0
 
 * Comment vider le cache
 http://mzl.la/1L3UVz9
 
-* j'ai le message suivant : « Votre connexion n'est pas sécurisée » ?
+* J'ai le message suivant : « Votre connexion n'est pas sécurisée » ?
 http://mzl.la/1M2JxD0
-
-
