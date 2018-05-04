@@ -1,7 +1,7 @@
 # Groupe de travail pour Common Voice en français
 
 ## Outils
-* « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscire au groupe](https://t.me/joinchat/A7h94Qxd82_oSJHABMnXRQ)
+* « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94Qxd82_oSJHABMnXRQ)
 * Ce wiki pour les instructions, documentations…
 
 ## Construction du corpus de texte
