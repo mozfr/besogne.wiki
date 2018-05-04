@@ -16,4 +16,5 @@
 * http://data.assemblee-nationale.fr/
     * Licence ≃ CC 0, avec attribution
     * Débats en XML
-    * Parser (pour extraire le texte) en cours
+    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
+    * ~1.4M de chaînes de caractères, 35M+ mots, 110+k mots uniques
