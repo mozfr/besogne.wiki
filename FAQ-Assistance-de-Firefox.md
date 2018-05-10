@@ -70,3 +70,10 @@ http://mzl.la/1M2JxD0
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
 Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
+
+### Comment désactiver les publicités dans Firefox 60 ?
+Allez dans l'onglet des nouveaux onglets Préférences et décochez la case show Sponsored Stories
+-> capture ecran : https://twitter.com/MkllSUMO/status/994220320545492993
+
+
+
