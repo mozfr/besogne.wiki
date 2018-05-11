@@ -18,3 +18,6 @@
     * Débats en XML
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
     * ~1.4M de chaînes de caractères, 35M+ mots, 110+k mots uniques
+
+### Corpus sur Crowdin
+* https://crowdin.com/project/common-voice-corpus/fr
