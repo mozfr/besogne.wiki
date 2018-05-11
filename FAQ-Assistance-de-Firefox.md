@@ -39,6 +39,9 @@ http://mzl.la/172YwXE
 ### Comment ajouter un maque-page (_bookmark_)
 https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
 
+### Récupérer mes bookmarks (marque page)
+https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
+
 ### Comment imprimer une page web
 http://mzl.la/1RKOR0T
 
@@ -74,6 +77,12 @@ Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-u
 ### Comment désactiver les publicités dans Firefox 60 ?
 Allez dans l'onglet des nouveaux onglets Préférences et décochez la case show Sponsored Stories
 -> capture ecran : https://twitter.com/MkllSUMO/status/994220320545492993
+
+### Problème de profils dans Firefox
+https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
+
+### Récupérer les données d'un ancien profil
+https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
 
 
 
