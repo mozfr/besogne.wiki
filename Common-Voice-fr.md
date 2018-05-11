@@ -10,7 +10,7 @@
 * Common Voice redistribue en [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel"), il faut des corpus de texte « compatibles »
 * Texte représentatif (dialogues de film, débats)
 * Différents registres de langue nécessaires
-* Normalisation des nombres
+* Normalisation des nombres (chiffres romains aussi)
 
 ### Sources de données en CC 0
 * http://data.assemblee-nationale.fr/
