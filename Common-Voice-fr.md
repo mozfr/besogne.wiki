@@ -19,6 +19,8 @@
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
     * ~1.4M de chaînes de caractères, 35M+ mots, 110+k mots uniques
     * ~40k mots importés sur Crowdin (20180511)
+* https://www.gutenberg.org/
+
 
 ### Corpus sur Crowdin
 * https://crowdin.com/project/common-voice-corpus/fr
