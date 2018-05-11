@@ -10,7 +10,8 @@
 * Common Voice redistribue en [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel"), il faut des corpus de texte « compatibles »
 * Texte représentatif (dialogues de film, débats)
 * Différents registres de langue nécessaires
-* Normalisation des nombres (chiffres romains aussi)
+* Normalisation des nombres (chiffres romains aussi) 
+* **Voir `commonvoice-syceron` pour du code qui normalise proprement le texte**
 
 ### Sources de données en CC 0
 * http://data.assemblee-nationale.fr/
@@ -20,7 +21,9 @@
     * ~1.4M de chaînes de caractères, 35M+ mots, 110+k mots uniques
     * ~40k mots importés sur Crowdin (20180511)
 * https://www.gutenberg.org/
-
+    * Licence domaine public
+    * HTML, ePUB, Kindle et texte brut (UTF-8)
+    * **PAS ENCORE DE PARSER**
 
 ### Corpus sur Crowdin
 * https://crowdin.com/project/common-voice-corpus/fr
