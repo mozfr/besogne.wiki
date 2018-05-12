@@ -73,6 +73,8 @@ Vous pouvez indiquer à Christophe le lien vers vos photos en ligne ou les lui c
 
 [Album de Mozinet](https://flic.kr/s/aHsmfKNPGc) sur la soirée du 6
 
+[Album de hellosct1](https://www.flickr.com/photos/26276571@N03/sets/72157666380711177) Le 6 et 7
+
 ## Informations aux participants
 
 ### Ressources
