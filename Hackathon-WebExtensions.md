@@ -98,6 +98,8 @@ Les projets (en gras les extensions publiées) :
     * github : [vyrtualsynthese](https://github.com/vyrtualsynthese) , [yihohu](https://github.com/yihohu) , [nolanrigo](https://github.com/nolanrigo) , [diuNguyen](https://github.com/diunguyen)
     * github publié : https://github.com/vyrtualsynthese/ashuvidz-firefox-addon/
     * extension chrome existante : [ashuvidz-chrome-extension](https://chrome.google.com/webstore/detail/ashuvidz-chrome-extension/cafgjhgngelpdmciphahiifjfecapaba?hl=fr)
+    * extension publiée https://addons.mozilla.org/fr/firefox/addon/ashuvidz-addon/
+    * nom de l’extension  : ashuvidz addon
 - Changement de la couleur de l'icône en fonction du contenu de la page
     * github : [SebastienParis](https://github.com/SebastienParis)
 - **Détection de site porno et suppression dans l'historique de leurs URL's**
