@@ -87,4 +87,5 @@ https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
 ### YouTube ne fonctionne pas avec le format H264
 Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
-
+### Activer le 4K ou HD pour YouTube
+https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
