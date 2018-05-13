@@ -89,3 +89,6 @@ Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
 ### Activer le 4K ou HD pour YouTube
 https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
+
+### Raccourcis clavier
+https://support.mozilla.org/fr/kb/raccourcis-clavier
