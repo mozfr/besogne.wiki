@@ -23,7 +23,8 @@
 * https://www.gutenberg.org/
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
-    * **PAS ENCORE DE PARSER**
+    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
+    * Premiers essais, 1000 livres extraits au hasard sur la langue française
 * http://www.cuisine-libre.fr/
     * Licence domaine public
     * HTML, texte brut (UTF-8)
