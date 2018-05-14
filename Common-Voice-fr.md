@@ -32,7 +32,10 @@
     * Licence domaine public
     * HTML, texte brut (UTF-8)
     * **A PARSER**
-
+* http://www.inlibroveritas.net/
+    * [Licence Art Libre - LAL 1.3](http://artlibre.org/licence/lal)
+    * PDF
+    * **A PARSER**
 
 ### Liens à garder pour plus tard
 * http://golem13.fr/5000-films-tombes-dans-le-domaine-public-a-telecharger-gratuitement/
