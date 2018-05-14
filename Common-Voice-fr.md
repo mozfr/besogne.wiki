@@ -18,13 +18,14 @@
     * Licence ≃ CC 0, avec attribution
     * Débats en XML
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
-    * ~1.4M de chaînes de caractères, 35M+ mots, 110+k mots uniques
+    * ~1.4M phrases, 35M mots, 110k mots uniques
     * ~40k mots importés sur Crowdin (20180511)
 * https://www.gutenberg.org/
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
     * Premiers essais, 1000 livres extraits au hasard sur la langue française
+    * ~2.2M phrases, 42M mot, 430k mots uniques
 * http://www.cuisine-libre.fr/
     * Licence domaine public
     * HTML, texte brut (UTF-8)
