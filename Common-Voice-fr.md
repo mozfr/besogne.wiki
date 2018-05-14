@@ -24,6 +24,14 @@
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
     * **PAS ENCORE DE PARSER**
+* http://www.cuisine-libre.fr/
+    * Licence domaine public
+    * HTML, texte brut (UTF-8)
+    * **A PARSER**
+* http://libretheatre.fr/ 
+    * Licence domaine public
+    * HTML, texte brut (UTF-8)
+    * **A PARSER**
 
 ### Corpus sur Crowdin
 * https://crowdin.com/project/common-voice-corpus/fr
