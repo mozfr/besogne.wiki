@@ -1,5 +1,8 @@
 # FAQ Assistance de Firefox
 
+### Comment supprimer un cookie donné sans vider l'historique ?
+
+Le plus simple est de passer par la barre d'adresse. Affichez le centre de sécurité en cliquant sur l'icône au début de la barre, puis sur le chevron droit > puis sur Plus d'informations. Dans le volet Sécurité, cliquez sur Voir les cookies.
 
 ### Téléchargements Google Drive
 Problème de téléchargement depuis _Google Drive_ dans sa version en ligne, systématiquement une page blanche sous Firefox.
