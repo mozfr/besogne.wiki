@@ -4,15 +4,17 @@
 ### Téléchargements Google Drive
 Problème de téléchargement depuis _Google Drive_ dans sa version en ligne, systématiquement une page blanche sous Firefox.
 Le problème advient si vous avez plusieurs comptes Google d'ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, il ne fonctionnent pas sur les autres.
--> Suggestion : vous pouvez utiliser les onglets contextuels (_containers_) https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
 
-### Firefox est lent
+-> Suggestion : vous pouvez utiliser les onglets contextuels (_containers_) https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/  
+https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
+
+### Firefox est lent ou consomme trop de mémoire
 -> Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres http://mzl.la/1SGjNOX
 
 ### Les pages ne s'affichent pas entièrement
 -> Suggestion : http://mzl.la/1xKrH3y
 
-### Problème avec les animations (ex webGL)
+### Problème avec les animations (ex-webGL)
 -> Suggestion : http://mzl.la/1xKsEca
 
 ### Connaître la version de Firefox
@@ -39,7 +41,7 @@ http://mzl.la/172YwXE
 ### Comment ajouter un maque-page (_bookmark_)
 https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
 
-### Récupérer mes bookmarks (marque page)
+### Récupérer mes marque-pages (_bookmarks_)
 https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
 ### Comment imprimer une page web
@@ -66,7 +68,7 @@ http://mzl.la/1FMnJt0
 ### Comment vider le cache
 http://mzl.la/1L3UVz9
 
-### J'ai le message suivant : « Votre connexion n'est pas sécurisée » ?
+### J'ai le message suivant : « Votre connexion n'est pas sécurisée »
 http://mzl.la/1M2JxD0
 
 ### Firefox, panda roux ou renard ?
@@ -75,8 +77,9 @@ En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
 
 ### Comment désactiver les publicités dans Firefox 60 ?
-Allez dans l'onglet des nouveaux onglets Préférences et décochez la case show Sponsored Stories
--> capture ecran : https://twitter.com/MkllSUMO/status/994220320545492993
+Allez dans l'onglet des nouveaux onglets Préférences et décochez la case _Show Sponsored Stories_
+-> capture d'écran : https://twitter.com/MkllSUMO/status/994220320545492993  
+https://pbs.twimg.com/media/DcwuG8uX0AEA410.jpg:large
 
 ### Problème de profils dans Firefox
 https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
