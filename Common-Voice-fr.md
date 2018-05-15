@@ -13,6 +13,9 @@ C'est un processus en deux grosses étapes
      * Différents genres,
      * Différents âges,
      * Différentes accents
+3. Une fois collecté suffisamment de variété **et** de quantité (centaines d'heures d'audio), construction des ensembles pour l'apprentissage du modèle français.
+
+**Étape en cours : 1**
 
 On essaie de construire un premier ensemble de départ, ~10k phrases de sources variées, pour lancer une langue.
 Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (pastebin etc, dépôts git, ...) pour les grosses quantité. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.
