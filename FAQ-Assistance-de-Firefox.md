@@ -11,11 +11,17 @@ Le problème advient si vous avez plusieurs comptes Google d'ouverts, alors seul
 -> Suggestion : vous pouvez utiliser les onglets contextuels (_containers_) https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/  
 https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
 
-### Firefox est lent ou consomme trop de mémoire
+### Firefox est lent
 -> Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres http://mzl.la/1SGjNOX
 
 ### Les pages ne s'affichent pas entièrement
 -> Suggestion : http://mzl.la/1xKrH3y
+
+### Firefox consomme trop de mémoire
+-> https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
+
+### Firefox consomme trop de processeur
+-> https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
 
 ### Problème avec les animations (ex-webGL)
 -> Suggestion : http://mzl.la/1xKsEca
