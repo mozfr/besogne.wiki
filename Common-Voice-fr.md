@@ -4,11 +4,25 @@
 * « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94Qxd82_oSJHABMnXRQ)
 * Ce wiki pour les instructions, documentations…
 
+## Processus pour Common Voice FR -- DeepSpeech FR
+
+C'est un processus en deux grosses étapes
+
+1. Construction d'un corpus de texte à faire lire, cf les contraintes ci-dessous
+2. Contribution vocale:
+     * Différents genres,
+     * Différents âges,
+     * Différentes accents
+
+On essaie de construire un premier ensemble de départ, ~10k phrases de sources variées, pour lancer une langue.
+Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (pastebin etc, dépôts git, ...) pour les grosses quantité. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.
+Pour faire partie de cette équipe de validateurs, prenez langue sur https://discourse.mozilla.org/c/voice
+
 ## Construction du corpus de texte
 
 ### Contraintes
 * Common Voice redistribue en [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel"), il faut des corpus de texte « compatibles »
-* Texte représentatif (dialogues de film, débats)
+* Texte représentatif (dialogues de film, débats, théâtre)
 * Différents registres de langue nécessaires
 * Normalisation des nombres (chiffres romains aussi) 
 * **Voir `commonvoice-syceron` pour du code qui normalise proprement le texte**
