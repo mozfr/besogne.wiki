@@ -9,6 +9,11 @@
 C'est un processus en deux grosses étapes
 
 1. Construction d'un corpus de texte à faire lire, cf les contraintes ci-dessous
+     * Identification des corpus
+     * Construction d'un importer
+     * Envoi à Common Voice (lien vers un pastebin) (pour le moment sur https://voice-sprint.mozilla.community/upload/)
+     * Intégration, revue et validation des chaînes sur Crowdin
+     * Import depuis Crowdin vers Github (automatisé).
 2. Contribution vocale:
      * Différents genres,
      * Différents âges,
