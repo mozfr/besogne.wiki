@@ -1,29 +1,24 @@
 # Groupe de travail pour Common Voice en français
 
-## Outils
+## Canaux
 * « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94Qxd82_oSJHABMnXRQ)
 * Ce wiki pour les instructions, documentations…
 
-## Processus pour Common Voice FR -- DeepSpeech FR
+## Processus pour Common Voice fr – DeepSpeech fr
 
-C'est un processus en deux grosses étapes
+C'est un processus en deux grosses étapes :
 
-1. Construction d'un corpus de texte à faire lire, cf les contraintes ci-dessous
-     * Identification des corpus
-     * Construction d'un importer
-     * Envoi à Common Voice (lien vers un pastebin) (pour le moment sur https://voice-sprint.mozilla.community/upload/)
-     * Intégration, revue et validation des chaînes sur Crowdin
-     * Import depuis Crowdin vers Github (automatisé).
-2. Contribution vocale:
-     * Différents genres,
-     * Différents âges,
+1. Construction d'un corpus de texte à faire lire, cf. les contraintes ci-dessous.
+2. Contribution vocale :
+     * Différents genres
+     * Différents âges
      * Différentes accents
-3. Une fois collecté suffisamment de variété **et** de quantité (centaines d'heures d'audio), construction des ensembles pour l'apprentissage du modèle français.
+3. Une fois collecté suffisamment de variétés **et** de quantité (centaines d'heures d'audio), construction des ensembles pour l'apprentissage du modèle français.
 
 **Étape en cours : 1**
 
 On essaie de construire un premier ensemble de départ, ~10k phrases de sources variées, pour lancer une langue.
-Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (pastebin etc, dépôts git, ...) pour les grosses quantité. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.
+Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (Pastebin, etc., dépôts git…) pour les grosses quantité. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.    
 Pour faire partie de cette équipe de validateurs, prenez langue sur https://discourse.mozilla.org/c/voice
 
 ## Construction du corpus de texte
@@ -35,9 +30,9 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * Normalisation des nombres (chiffres romains aussi) 
 * **Voir `commonvoice-syceron` pour du code qui normalise proprement le texte**
 
-### Sources de données en CC 0
+### Sources de données en CC0
 * http://data.assemblee-nationale.fr/
-    * Licence ≃ CC 0, avec attribution
+    * Licence ≃ CC0, avec attribution
     * Débats en XML
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
     * ~1.4M phrases, 35M mots, 110k mots uniques
