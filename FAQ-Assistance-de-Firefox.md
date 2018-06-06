@@ -27,7 +27,7 @@ https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
 -> Suggestion : http://mzl.la/1xKsEca
 
 ### Connaître la version de Firefox
--> Suggestion : http://mzl.la/152VFwM
+-> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version http://mzl.la/152VFwM
 
 ### Changer le moteur de recherche par défaut
 http://mzl.la/1i5s1Dj
