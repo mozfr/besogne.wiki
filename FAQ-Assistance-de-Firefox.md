@@ -104,3 +104,6 @@ https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-vi
 
 ### Raccourcis clavier
 https://support.mozilla.org/fr/kb/raccourcis-clavier
+
+### probleme sous android
+https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
