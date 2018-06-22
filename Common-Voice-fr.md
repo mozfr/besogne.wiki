@@ -62,5 +62,8 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * https://www.istockphoto.com/fr
 * 3www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
 
-### Corpus sur Crowdin
-* https://crowdin.com/project/common-voice-corpus/fr
+~~### Corpus sur Crowdin~~
+~~* https://crowdin.com/project/common-voice-corpus/fr~~
+
+### Rajouter des phrases
+* PR sur https://github.com/mozilla/voice-web/tree/master/server/data/fr avec un fichier texte contenant vos phrases
