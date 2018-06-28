@@ -80,6 +80,9 @@ http://mzl.la/1L3UVz9
 ### J'ai le message suivant : « Votre connexion n'est pas sécurisée »
 http://mzl.la/1M2JxD0
 
+### J'ai le message suivant : « Échec de la connexion sécurisée »
+http://mzl.la/1BAQm8b
+
 ### Firefox, panda roux ou renard ?
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
