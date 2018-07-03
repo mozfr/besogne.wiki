@@ -10,7 +10,7 @@
 * Un [pad qui liste la plupart des pads](https://etherpad.mozilla.org/mozfr-lepaddespads)
 
 ## Groupes de travail
-Chaque groupe de travail de la communauté Mozilla francophone a sa catégorie sur le wiki&nbsp;:
+Chaque groupe de travail de la communauté Mozilla francophone a sa page sur le wiki :
 * __[Traduction](Traduction)__
 * __[Communication](Communication)__
 * __[Devops](Devops)__
@@ -26,7 +26,7 @@ Vous saurez tout ou presque en [suivant ce lien](Traduction).
 Référent : __[Goofy](https://twitter.com/goofy_fr)__
 
 ### Développement
-* Addons et applications Mozilla
+* Extensions et applications Mozilla
 * Développement web
 * Outils maison, ex. [Transvision](http://transvision.mozfr.org/)
 * Adminsys (ex. de mozfr.org)
@@ -37,7 +37,7 @@ Référent : __Pascalc__
 ### Assistance / Support
 * [Forums Geckozone](http://forums.mozfr.org)
 * [SUMO](http://support.mozilla.org), assistance de Mozilla pour Firefox, Thunderbird… 
-* …
+* Réseaux sociaux (voir Communication)
 
 [Plus d'informations](Assistance)
 
