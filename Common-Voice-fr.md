@@ -59,11 +59,7 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 
 ### Liens à garder pour plus tard
 * http://golem13.fr/5000-films-tombes-dans-le-domaine-public-a-telecharger-gratuitement/
-* https://www.istockphoto.com/fr
-* 3www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
-
-~~### Corpus sur Crowdin~~
-~~* https://crowdin.com/project/common-voice-corpus/fr~~
+* https://www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
 
 ### Rajouter des phrases
 * PR sur https://github.com/mozilla/voice-web/tree/master/server/data/fr avec un fichier texte contenant vos phrases
