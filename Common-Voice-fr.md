@@ -34,20 +34,19 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * http://data.assemblee-nationale.fr/
     * Licence ≃ CC0, avec attribution
     * Débats en XML
-    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
+    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-fr
     * ~1.4M phrases, 35M mots, 110k mots uniques
     * ~40k mots importés sur Crowdin (20180511)
 * https://www.gutenberg.org/
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
-    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-syceron
+    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-fr
     * Premiers essais, 1000 livres extraits au hasard sur la langue française
     * ~2.2M phrases, 42M mot, 430k mots uniques
-    * **BESOIN DE MODIFIER LE MODULE GUTENBERG PYTHON: https://github.com/c-w/gutenberg/issues/102**
 * http://www.cuisine-libre.fr/
     * Licence domaine public
     * HTML, texte brut (UTF-8)
-    * **A PARSER**
+    * Parser en cours : https://github.com/lissyx/commonvoice-fr
 * http://libretheatre.fr/ 
     * Licence domaine public
     * HTML, texte brut (UTF-8)
