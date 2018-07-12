@@ -46,11 +46,11 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * http://www.cuisine-libre.fr/
     * Licence domaine public
     * HTML, texte brut (UTF-8)
-    * Parser en cours : https://github.com/lissyx/commonvoice-fr
+    * **A PARSER**
 * http://libretheatre.fr/ 
     * Licence domaine public
     * HTML, texte brut (UTF-8)
-    * **A PARSER**
+    * Parser en cours : https://github.com/lissyx/commonvoice-fr
 * http://www.inlibroveritas.net/
     * [Licence Art Libre - LAL 1.3](http://artlibre.org/licence/lal)
     * PDF
