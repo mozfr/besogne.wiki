@@ -57,6 +57,7 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
     * **A PARSER**
 
 ### Liens à garder pour plus tard
+* Corpus vocaux scientifiques en français sur [Ortholang](https://www.ortolang.fr/market/corpora?filters=%7B%22corporaType.id%22:%5B%22speech_corpora%22%5D%7D&viewMode=tile&orderProp=rank&orderDir=desc)
 * http://golem13.fr/5000-films-tombes-dans-le-domaine-public-a-telecharger-gratuitement/
 * https://www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
 
