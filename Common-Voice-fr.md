@@ -18,7 +18,7 @@ C'est un processus en deux grosses étapes :
 **Étape en cours : 1**
 
 On essaie de construire un premier ensemble de départ, ~10k phrases de sources variées, pour lancer une langue.
-Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (Pastebin, etc., dépôts git…) pour les grosses quantité. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.    
+Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (Pastebin, etc. dépôts git…) pour les grosses quantités. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.    
 Pour faire partie de cette équipe de validateurs, prenez langue sur https://discourse.mozilla.org/c/voice
 
 ## Construction du corpus de texte
@@ -41,18 +41,18 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
     * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-fr
-    * Premiers essais, 1000 livres extraits au hasard sur la langue française
-    * ~2.2M phrases, 42M mot, 430k mots uniques
+    * Premiers essais, 1 000 livres extraits au hasard sur la langue française
+    * ~2.2M phrases, 42M mots, 430k mots uniques
 * http://www.cuisine-libre.fr/
     * Licence domaine public
     * HTML, texte brut (UTF-8)
-    * **A PARSER**
+    * **À PARSER**
 * http://libretheatre.fr/ 
     * Licence domaine public
     * HTML, texte brut (UTF-8)
     * Parser en cours : https://github.com/lissyx/commonvoice-fr
 * http://www.inlibroveritas.net/
-    * [Licence Art Libre - LAL 1.3](http://artlibre.org/licence/lal)
+    * [Licence Art Libre – LAL 1.3](http://artlibre.org/licence/lal)
     * PDF
     * **À PARSER**
 
