@@ -110,3 +110,10 @@ https://support.mozilla.org/fr/kb/raccourcis-clavier
 
 ### probleme sous android
 https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
+
+### configurer la localisation
+https://support.mozilla.org/fr/kb/firefox-partage-t-il-ma-position-avec-sites-web
+
+### Les notifications dans Firefox
+https://support.mozilla.org/fr/kb/notifications-web-push-firefox
+
