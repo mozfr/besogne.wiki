@@ -63,3 +63,11 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 
 ### Rajouter des phrases
 * PR sur https://github.com/mozilla/voice-web/tree/master/server/data/fr avec un fichier texte contenant vos phrases
+
+## Annonces et articles intéressants
+
+[Haussons la voix tous ensemble pour le Web – Common Voice](https://blog.mozfr.org/post/2017/07/Haussons-la-voix-tous-ensemble-pour-le-Web-Common-Voice "Haussons la voix tous ensemble pour le Web – Common Voice - Communauté Mozilla francophone") – traduction de l'article de Daniel Kessler du 19 juillet 2017 par la communauté Mozilla francophone
+
+[Mozilla ouvre la voix](https://blog.mozfr.org/post/2017/07/Mozilla-ouvre-la-voix-reconnaissance-vocale "Mozilla ouvre la voix - Communauté Mozilla francophone") – article de Kelly Davis du 28 juillet 2017 sur les plans de Mozilla d'ouvrir la reconnaissance vocale traduit par la communauté Mozilla francophone
+
+[Common Voice devient multilingue et s’enrichit de nouvelles langues](https://blog.mozilla.org/press-fr/2018/06/07/common-voice-devient-multilingue-et-senrichit-de-nouvelles-langues/ "Common Voice devient multilingue et s’enrichit de nouvelles langues – Section Presse Mozilla") – traduction de la Section Presse de l'annonce de Mozilla du 7 juin 2018
