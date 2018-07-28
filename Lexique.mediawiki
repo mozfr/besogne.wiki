@@ -63,7 +63,7 @@ voir Localisation (10 est le nombre de lettres entre le L du début et le n de l
 Traduction et adaptation à la culture du public visé.
 
 ==== MDN ====
-''[https://developer.mozilla.org/fr/ Mozilla Developper Network]'' : documentation du Web et des produits Mozilla, grandement basée sur Kuma.
+''[https://developer.mozilla.org/fr/ Mozilla Developer Network]'' : documentation du Web et des produits Mozilla, grandement basée sur Kuma. Ce site pour tous les développeurs quelque soit leur navigateur est désormais géré avec Google pour Chrome et Microsoft pour Edge. Ces derniers font des renvois massifs vers MDN dans leur documentation. Le nom officiel est ''MDN web docs''.
 
 ==== MoCo ====
 '''Mo'''zilla '''Co'''rporation : l'entreprise Mozilla une société possédée par la MoFo, utilisée pour payer la plupart des employés travaillant sur les produits Mozilla et s'occuper de la partie commerciale de Mozilla.
