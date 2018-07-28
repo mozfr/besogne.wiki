@@ -38,7 +38,7 @@ Il est recommandé d'utiliser, selon le contexte, soit la deuxième personne du 
  Make sure you specify a valid name for the device and that you have network access rights
  Assurez-vous d’indiquer un nom valide pour le périphérique. Vous devez par ailleurs disposer de droits d’accès au réseau.
 
-…soit la forme impersonnelle :
+… soit la forme impersonnelle :
 
  You just have to click on the corresponding icon.
  Il vous suffit de cliquer sur l’icône correspondante.
@@ -121,7 +121,9 @@ Pourtant il est souvent possible de tourner la phrase autrement, ce qui est pré
 
  You are now connected.
  La connexion est établie.
-pouvez recourir
+
+pouvez recourir :
+
  Are you sure you want to delete this message?
  Voulez-vous vraiment supprimer ce message ?
 
