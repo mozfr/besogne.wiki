@@ -9,7 +9,7 @@ voir Accessibilité (11 est le nombre de lettres entre le A du début et le y de
 L'accessibilité consiste à s'assurer de l'adaptation des ressources logicielles et documentaires à l'usage de tous, y compris les personnes ayant un handicap (par exemple : aveugle, mal-voyant, daltonien, sourd, etc.).
 
 ==== AMO ====
-[https://mozilla.addons.org mozilla.addons.org]&#160;: le site des extensions et thèmes pour Firefox, Thunderbird et d'autres produits de Mozilla.
+[https://mozilla.addons.org mozilla.addons.org]&#160;: le site des modules complémentaires pour Firefox : extensions, thèmes, dictionnaires, moteurs de recherche…
 
 ==== Bénévole ====
 Contributeurs non payés.
