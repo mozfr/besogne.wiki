@@ -122,12 +122,12 @@ Pourtant il est souvent possible de tourner la phrase autrement, ce qui est pré
  You are now connected.
  La connexion est établie.
 
-pouvez recourir :
+ou encore :
 
  Are you sure you want to delete this message?
  Voulez-vous vraiment supprimer ce message ?
 
-Pour la documentation, s'il n'est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
+En dehors des logiciels, s'il n'est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
 
  Users are ready to browse.
  Les utilisateurs et utilisatrices sont prêt·e·s à naviguer.
