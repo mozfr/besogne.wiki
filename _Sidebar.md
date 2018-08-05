@@ -13,6 +13,7 @@
 * [[Lexique]]
 
 **:calendar: Événements :calendar:**
+* [[Conférences]]
 * [[Actualités]]
 * [[Mercredi Doc]]
 * [Locasprint](https://mozfr.org/locasprint/)
@@ -20,7 +21,6 @@
 * [[TupperVim]]
 * [[Premier Samedi du Libre]]
 * [[Réunion mensuelle]]
-* [[Conférences]]
 * [[Webmaker]]
 
 **:memo: Traduction / Localisation :memo:**
