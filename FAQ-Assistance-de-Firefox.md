@@ -18,80 +18,127 @@ lien court : http://mzl.la/1SGjNOX
 
 ### Les pages ne s'affichent pas entièrement
 Le problème vient souvent de l'accélérateur graphique qu'il faut désactiver
+
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-extensions-theme
+
 
 ### Firefox consomme trop de mémoire
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
+
 
 ### Firefox consomme trop de processeur
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
 
 ### Problème avec les animations (ex-webGL)
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-pilotes-graphiques
+
 lien court : http://mzl.la/1xKsEca
+
 
 ### Connaître la version de Firefox
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version 
+
 lien court : http://mzl.la/152VFwM
+
 
 ### Changer le moteur de recherche par défaut
 -> Suggestion : https://support.mozilla.org/fr/kb/modifier-parametres-recherche-par-defaut-firefox 
+
 lien court : http://mzl.la/1i5s1Dj
+
 
 ### Ajouter un nouveau moteur de recherche
 -> Suggestion : https://support.mozilla.org/fr/kb/ajouter-ou-supprimer-un-moteur-de-recherche-dans-firefox
+
 lien court : http://mzl.la/1KVUNDK
 
+
 ### Comment mettre à jour ses onglets
--> Suggestion : http://mzl.la/1WmcvAh
+-> Suggestion : 
+
+lien court : http://mzl.la/1WmcvAh
+
+
 
 ### Comment synchroniser ses onglets
--> Suggestion : http://mzl.la/1hFlWgB
+-> Suggestion : 
+
+lien court : http://mzl.la/1hFlWgB
+
 
 ### Ma barre personnelle a disparu
--> Suggestion : http://mzl.la/172YwXE
+-> Suggestion : 
+
+lien court : http://mzl.la/172YwXE
+
+
 
 ### Comment ajouter un maque-page (_bookmark_)
 -> Suggestion : https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
+ 
+lien court : 
+
 
 ### Récupérer mes marque-pages (_bookmarks_)
 -> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
+
 lien court : http://mzl.la/1BAQGUu
+
 
 ### Où sont passés mes onglets ou favoris
 -> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
+
 lien court : http://mzl.la/1BAQGUu
+
 
 ### Comment imprimer une page web
 -> Suggestion : 
+
 lien court : http://mzl.la/1RKOR0T
+
 
 ### Comment supprimer son historique
 -> Suggestion : 
+
 lien court :http://mzl.la/1twD5e9
+
 
 ### Modifier sa page d'accueil
 -> Suggestion : 
+
 lien court : http://mzl.la/1Sdozli
 
 ### Personnaliser un nouvel onglet
 -> Suggestion : 
+
 lien court : http://mzl.la/1Uuh6Bv
 
+
 ### Restaurer la session précédente
+-> Suggestion : 
 lien court : http://mzl.la/1BAQAMJ
 
 ### Mon navigateur ne parle plus français
+-> Suggestion : 
+
 lien court : http://mzl.la/1FMnJt0
 
+
 ### Comment vider le cache
+-> Suggestion : 
+
 lien court : http://mzl.la/1L3UVz9
 
+
 ### J'ai le message suivant : « Votre connexion n'est pas sécurisée »
+-> Suggestion : 
 lien court : http://mzl.la/1M2JxD0
 
 ### J'ai le message suivant : « Échec de la connexion sécurisée »
+-> Suggestion : 
+
 lien court : http://mzl.la/1BAQm8b
+
 
 ### Firefox, panda roux ou renard ?
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
@@ -101,45 +148,67 @@ Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-u
 ### Comment désactiver les publicités dans Firefox 60 ?
 Allez dans l'onglet des nouveaux onglets Préférences et décochez la case _Show Sponsored Stories_
 -> capture d'écran : https://twitter.com/MkllSUMO/status/994220320545492993  
+
 https://pbs.twimg.com/media/DcwuG8uX0AEA410.jpg:large
+
 
 ### Problème de profils dans Firefox
 -> Suggestion : https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
+
 lien court :
+
 
 ### Récupérer les données d'un ancien profil
 -> Suggestion : https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
+
 lien court :
+
 
 ### Mes vidéos ne s'affichent plus
 -> Suggestion : https://support.mozilla.org/fr/kb/corriger-problemes-audio-video-courants
+
 lien court : http://mzl.la/14CDtx2
 
+
 ### problème de son ou vidéo sous Wwindows
+
 -> Suggestion : https://support.mozilla.org/fr/kb/regler-problemes-lecture-video-et-audio-firefox-windows
+
 lien court :
+
 
 ### YouTube ne fonctionne pas avec le format H264
 -> Suggestion : Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
+
 lien court :
+
 
 ### Activer le 4K ou HD pour YouTube
 -> Suggestion : https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
+
 lien court :
+
 
 ### Raccourcis clavier
 -> Suggestion : https://support.mozilla.org/fr/kb/raccourcis-clavier
-lien court :
+
+lien court : http://mzl.la/16NAhwz
+
 
 ### probleme sous android
 -> Suggestion : https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
+
 lien court :
+
 
 ### configurer la localisation
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-partage-t-il-ma-position-avec-sites-web
+
 lien court :
+
 
 ### Les notifications dans Firefox
 -> Suggestion : https://support.mozilla.org/fr/kb/notifications-web-push-firefox
-lien court :
+
+lien court : http://mzl.la/20jwSoU
 
