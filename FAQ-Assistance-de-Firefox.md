@@ -189,3 +189,10 @@ lien court :
 -> Suggestion : https://support.mozilla.org/fr/kb/notifications-web-push-firefox
 
 lien court : http://mzl.la/20jwSoU
+
+### Remplaçant de l'extension Faviconize Tab 
+Fonctionnalité disponible dans Firefox appelé : Tab Pinning
+
+-> Suggestion : https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
+
+lien court : http://mzl.la/1BARsAT
