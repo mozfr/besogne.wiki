@@ -1,7 +1,7 @@
 # Groupe de travail pour Common Voice en français
 
 ## Canaux
-* « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94Qxd82_oSJHABMnXRQ)
+* « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw)
 * Ce wiki pour les instructions, documentations…
 
 ## Processus pour Common Voice fr – DeepSpeech fr
