@@ -131,6 +131,11 @@ lien court : http://mzl.la/1M2JxD0
 
 lien court : http://mzl.la/1BAQm8b
 
+### J'ai le message suivant : « Cette connexion n'est pas certifiée » // This Connection is Untrusted
+-> Suggestion : https://support.mozilla.org/fr/kb/message-erreur-connexion-pas-certifiee
+
+lien court : http://mzl.la/17gSUcw
+
 ### Firefox, panda roux ou renard ?
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
