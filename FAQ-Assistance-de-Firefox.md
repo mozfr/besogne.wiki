@@ -35,7 +35,10 @@ Le problème vient souvent de l'accélérateur graphique qu'il faut désactiver.
 
 lien court : http://mzl.la/1xKsEca
 
-### Connaître la version de Firefox
+### Connaître sa version de Firefox
+https://support.mozilla.org/fr/kb/trouver-version-firefox
+
+### Mettre à jour Firefox vers la dernière version
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version 
 
 lien court : http://mzl.la/152VFwM
