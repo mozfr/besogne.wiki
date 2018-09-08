@@ -210,3 +210,9 @@ Fonctionnalité disponible dans Firefox appelé : Tab Pinning
 -> Suggestion : https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
 
 lien court : http://mzl.la/1BARsAT
+
+
+ ### probleme de permissions avec le micro
+-> Suggestion : https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
+
+lien court : http://mzl.la/1BARU1S
