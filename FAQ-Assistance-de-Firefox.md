@@ -15,6 +15,7 @@ https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
 
 ### Firefox est lent
 -> Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres 
+
 lien court : http://mzl.la/1SGjNOX
 
 ### Les pages ne s'affichent pas entièrement
