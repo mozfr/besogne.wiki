@@ -83,6 +83,11 @@ lien court :
 
 lien court : http://mzl.la/1BAQGUu
 
+### Importer des marque-pages à partir d'un fichier
+> Suggestion : https://support.mozilla.org/fr/kb/importer-marque-pages-fichier-html
+
+lien court : http://mzl.la/1BAQuVo
+
 ### Où sont passés mes onglets ou favoris
 -> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
