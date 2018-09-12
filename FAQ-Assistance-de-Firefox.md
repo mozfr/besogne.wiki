@@ -94,6 +94,11 @@ lien court : http://mzl.la/1BAQuVo
 
 lien court : http://mzl.la/1BAQGUu
 
+### le champ description à disparu des bookmarks
+
+Le champ a été supprimé car il d'agit d'un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
+
+
 ### Comment imprimer une page web
 -> Suggestion : 
 
