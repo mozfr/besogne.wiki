@@ -28,7 +28,7 @@ Le problème vient souvent de l'accélérateur graphique qu'il faut désactiver.
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
 
 
-### Firefox consomme trop de processeur
+### Firefox consomme trop de processeur (CPU)
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
 
 ### Problème avec les animations (ex-webGL)
