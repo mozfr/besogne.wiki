@@ -217,7 +217,15 @@ Fonctionnalité disponible dans Firefox appelé : Tab Pinning
 lien court : http://mzl.la/1BARsAT
 
 
- ### probleme de permissions avec le micro
+### probleme de permissions avec le micro
 -> Suggestion : https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
 
 lien court : http://mzl.la/1BARU1S
+
+### comment stopper http://detectportal.firefox.com
+Ce détecteur est extrêmement important car il évite qu'en changeant de point wi-fi, on ne se retrouve sur un point de portail captif
+
+Sinon 
+about:config. 
+Passez la valeur network.captive-portal-service.enabled à false 
+
