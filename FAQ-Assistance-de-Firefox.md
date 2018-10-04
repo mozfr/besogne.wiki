@@ -216,6 +216,10 @@ Fonctionnalité disponible dans Firefox appelé : Tab Pinning
 
 lien court : http://mzl.la/1BARsAT
 
+### Voir les fichiers PDF dans Firefox sans les télécharger
+-> Suggestion : https://support.mozilla.org/fr/kb/voir-fichiers-pdf-firefox-sans-telecharger?redirectlocale=fr&redirectslug=Ouvrir+les+fichiers+PDF+dans+Firefox
+
+lien court : https://mzl.la/2c6HzZP
 
 ### probleme de permissions avec le micro
 -> Suggestion : https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
