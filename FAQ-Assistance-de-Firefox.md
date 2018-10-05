@@ -226,6 +226,11 @@ lien court : https://mzl.la/2c6HzZP
 
 lien court : http://mzl.la/1BARU1S
 
+### mode sans echec
+-> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
+
+lien court : 
+
 ### comment stopper http://detectportal.firefox.com
 Ce détecteur est extrêmement important car il évite qu'en changeant de point wi-fi, on ne se retrouve sur un point de portail captif
 
