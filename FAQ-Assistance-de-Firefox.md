@@ -231,6 +231,12 @@ lien court : http://mzl.la/1BARU1S
 
 lien court : 
 
+### Firefox Monitor
+
+-> Suggestion : https://support.mozilla.org/fr/kb/firefox-monitor-faq
+
+lien court : 
+
 ### comment stopper http://detectportal.firefox.com
 Ce détecteur est extrêmement important car il évite qu'en changeant de point wi-fi, on ne se retrouve sur un point de portail captif
 
