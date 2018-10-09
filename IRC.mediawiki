@@ -70,7 +70,7 @@ Le port 6667 si vous utilisez une connexion non sécurisée, ou 6697 si vous uti
 ** Afficher la liste des commandes disponibles : /help
 ** Informations sur une commande : /help commande
 
+Quelques commandes [https://fr.wikipedia.org/wiki/Aide:IRC/commandes sur Wikipédia].
+
 N'hésitez pas à demander de l'aide sur un canal ; on ne vous mangera pas si c'est demandé gentiment :)
 
-[[Catégorie:Devops]]
-[[Catégorie:Communication]]
