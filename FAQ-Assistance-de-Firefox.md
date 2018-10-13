@@ -238,9 +238,12 @@ lien court :
 lien court : 
 
 ### comment stopper http://detectportal.firefox.com
-Ce détecteur est extrêmement important car il évite qu'en changeant de point wi-fi, on ne se retrouve sur un point de portail captif
+Ce détecteur est extrêmement important car il évite qu'en changeant de point Wi-Fi, on ne se retrouve sur un point de portail captif.
 
 Sinon 
 about:config. 
-Passez la valeur network.captive-portal-service.enabled à false 
+Passez la valeur `network.captive-portal-service.enabled` à `false`
 
+### Fausse mise à jour de Firefox
+
+https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
