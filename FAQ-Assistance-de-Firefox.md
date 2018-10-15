@@ -237,6 +237,10 @@ lien court :
 
 lien court : 
 
+### où est passé le flux RSS ?
+La fonctionnalité a été enlevé de Firefox. Il est possible d'installer une extension  https://addons.mozilla.org/fr/firefox/addon/awesome-rss/
+
+
 ### comment stopper http://detectportal.firefox.com
 Ce détecteur est extrêmement important car il évite qu'en changeant de point Wi-Fi, on ne se retrouve sur un point de portail captif.
 
