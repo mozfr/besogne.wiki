@@ -137,8 +137,8 @@ lien court : http://mzl.la/1L3UVz9
 -> Suggestion : 
 lien court : http://mzl.la/1M2JxD0
 
-### J'ai le message suivant : « Échec de la connexion sécurisée »
--> Suggestion : 
+### J'ai le message suivant : « Échec de la connexion sécurisée » // Secure Connection Failed
+-> Suggestion : https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
 
 lien court : http://mzl.la/1BAQm8b
 
