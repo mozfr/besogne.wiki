@@ -133,8 +133,9 @@ lien court : http://mzl.la/1FMnJt0
 
 lien court : http://mzl.la/1L3UVz9
 
-### J'ai le message suivant : « Votre connexion n'est pas sécurisée »
--> Suggestion : 
+### J'ai le message suivant : « Votre connexion n'est pas sécurisée » // Your connection is not secure
+-> Suggestion : https://support.mozilla.org/fr/kb/que-signifie-votre-connexion-nest-pas-securisee
+
 lien court : http://mzl.la/1M2JxD0
 
 ### J'ai le message suivant : « Échec de la connexion sécurisée » // Secure Connection Failed
