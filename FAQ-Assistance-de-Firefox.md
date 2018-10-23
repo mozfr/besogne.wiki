@@ -103,37 +103,37 @@ Le champ a été supprimé car il d'agit d'un code ancien et difficile à mainte
 
 
 ### Comment imprimer une page web
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-imprimer-sites
 
 lien court : http://mzl.la/1RKOR0T
 
 ### Comment supprimer son historique
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/bouton-effacer-donnees-supprimer-rapidement-historique-navigation
 
 lien court :http://mzl.la/1twD5e9
 
 ### Modifier sa page d'accueil
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/parametres-demarrage-page-accueil-telechargements
 
 lien court : http://mzl.la/1Sdozli
 
 ### Personnaliser un nouvel onglet
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/page-nouvel-onglet-afficher-masquer-personnaliser-sites-preferes
 
 lien court : http://mzl.la/1Uuh6Bv
 
 ### Restaurer la session précédente
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/restaurer-session-precedente
 
 lien court : http://mzl.la/1BAQAMJ
 
 ### Mon navigateur ne parle plus français
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/utiliser-interface-firefox-autres-langues
 
 lien court : http://mzl.la/1FMnJt0
 
 ### Comment vider le cache
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-vider-le-cache-de-firefox
 
 lien court : http://mzl.la/1L3UVz9
 
@@ -157,7 +157,7 @@ En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
 Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
 
-lien court : 
+
 
 
 ### Comment désactiver les publicités dans Firefox 60 ?
@@ -171,12 +171,12 @@ lien court :
 ### Problème de profils dans Firefox
 -> Suggestion : https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
 
-lien court :
+lien court : http://mzl.la/1BAQGnB
 
 ### Récupérer les données d'un ancien profil
 -> Suggestion : https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
 
-lien court :
+lien court : https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
 ### Mes vidéos ne s'affichent plus
 -> Suggestion : https://support.mozilla.org/fr/kb/corriger-problemes-audio-video-courants
@@ -187,17 +187,15 @@ lien court : http://mzl.la/14CDtx2
 
 -> Suggestion : https://support.mozilla.org/fr/kb/regler-problemes-lecture-video-et-audio-firefox-windows
 
-lien court :
+lien court :  http://mzl.la/1zLUDHu
 
 ### YouTube ne fonctionne pas avec le format H264
 -> Suggestion : Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
-lien court :
 
 ### Activer le 4K ou HD pour YouTube
 -> Suggestion : https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
 
-lien court :
 
 ### Raccourcis clavier
 -> Suggestion : https://support.mozilla.org/fr/kb/raccourcis-clavier
@@ -207,7 +205,6 @@ lien court : http://mzl.la/16NAhwz
 ### problème sous Android
 -> Suggestion : https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
 
-lien court :
 
 ### configurer la localisation
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-partage-t-il-ma-position-avec-sites-web
@@ -239,7 +236,7 @@ lien court : http://mzl.la/1BARU1S
 ### mode sans echec
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
-lien court : 
+lien court : http://mzl.la/1xKrE7R
 
 ### Firefox Monitor
 
