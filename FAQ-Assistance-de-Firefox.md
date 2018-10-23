@@ -23,13 +23,17 @@ Le problème vient souvent de l'accélérateur graphique qu'il faut désactiver.
 
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-extensions-theme
 
+lien court : http://mzl.la/1xKrH3y
 
 ### Firefox consomme trop de mémoire
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
 
+lien court : http://mzl.la/14BdXZg
 
 ### Firefox consomme trop de processeur (CPU)
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
+
+lien court : http://mzl.la/1BAQIeY
 
 ### Problème avec les animations (ex-webGL)
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-pilotes-graphiques
@@ -37,7 +41,9 @@ Le problème vient souvent de l'accélérateur graphique qu'il faut désactiver.
 lien court : http://mzl.la/1xKsEca
 
 ### Connaître sa version de Firefox
-https://support.mozilla.org/fr/kb/trouver-version-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/trouver-version-firefox
+
+lien court : http://mzl.la/182bDYq
 
 ### Mettre à jour Firefox vers la dernière version
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version 
@@ -49,35 +55,32 @@ lien court : http://mzl.la/152VFwM
 
 lien court : http://mzl.la/1i5s1Dj
 
-
 ### Ajouter un nouveau moteur de recherche
 -> Suggestion : https://support.mozilla.org/fr/kb/ajouter-ou-supprimer-un-moteur-de-recherche-dans-firefox
 
 lien court : http://mzl.la/1KVUNDK
 
 ### Comment mettre à jour ses onglets
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-mettre-jour-nouveau-firefox-sync
 
 lien court : http://mzl.la/1WmcvAh
 
 ### Comment synchroniser ses onglets
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
 
 lien court : http://mzl.la/1hFlWgB
 
 
 ### Ma barre personnelle a disparu
--> Suggestion : 
+-> Suggestion : https://support.mozilla.org/fr/kb/barre-personnelle-afficher-sites-favoris
 
 lien court : http://mzl.la/172YwXE
-
 
 
 ### Comment ajouter un maque-page (_bookmark_)
 -> Suggestion : https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
  
 lien court : 
-
 
 ### Récupérer mes marque-pages (_bookmarks_)
 -> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
@@ -121,6 +124,7 @@ lien court : http://mzl.la/1Uuh6Bv
 
 ### Restaurer la session précédente
 -> Suggestion : 
+
 lien court : http://mzl.la/1BAQAMJ
 
 ### Mon navigateur ne parle plus français
@@ -153,11 +157,16 @@ En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
 Plus d'explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
 
+lien court : 
+
+
 ### Comment désactiver les publicités dans Firefox 60 ?
 Allez dans l'onglet des nouveaux onglets Préférences et décochez la case _Show Sponsored Stories_
 -> capture d'écran : https://twitter.com/MkllSUMO/status/994220320545492993  
 
 https://pbs.twimg.com/media/DcwuG8uX0AEA410.jpg:large
+
+lien court : 
 
 ### Problème de profils dans Firefox
 -> Suggestion : https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
