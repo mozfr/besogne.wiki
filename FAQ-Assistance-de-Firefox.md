@@ -233,6 +233,9 @@ lien court : https://mzl.la/2c6HzZP
 
 lien court : http://mzl.la/1BARU1S
 
+### Se protéger de la vie privée ?
+-> Suggestion : https://support.mozilla.org/fr/products/firefox/protect-your-privacy
+
 ### mode sans echec
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
