@@ -236,6 +236,11 @@ lien court : http://mzl.la/1BARU1S
 ### Se protéger de la vie privée ?
 -> Suggestion : https://support.mozilla.org/fr/products/firefox/protect-your-privacy
 
+### Blocage du contenu 
+-> Suggestion : https://support.mozilla.org/fr/kb/blocage-de-contenu-protection-contre-le-pistage
+
+lien court : 
+
 ### mode sans echec
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
