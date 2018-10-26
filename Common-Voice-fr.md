@@ -28,19 +28,19 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * Texte représentatif (dialogues de film, débats, théâtre)
 * Différents registres de langue nécessaires
 * Normalisation des nombres (chiffres romains aussi) 
-* **Voir `commonvoice-syceron` pour du code qui normalise proprement le texte**
+* **Voir `commonvoice-fr` pour du code qui normalise proprement le texte**
 
 ### Sources de données en CC0
 * http://data.assemblee-nationale.fr/
     * Licence ≃ CC0, avec attribution
     * Débats en XML
-    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-fr
+    * Parser qui commence à fonctionner : https://github.com/Common-Voice/commonvoice-fr
     * ~1.4M phrases, 35M mots, 110k mots uniques
     * ~40k mots importés sur Crowdin (20180511)
 * https://www.gutenberg.org/
     * Licence domaine public
     * HTML, ePUB, Kindle et texte brut (UTF-8)
-    * Parser qui commence à fonctionner : https://github.com/lissyx/commonvoice-fr
+    * Parser qui commence à fonctionner : https://github.com/Common-Voice/commonvoice-fr
     * Premiers essais, 1 000 livres extraits au hasard sur la langue française
     * ~2.2M phrases, 42M mots, 430k mots uniques
 * http://www.cuisine-libre.fr/
@@ -50,7 +50,7 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * http://libretheatre.fr/ 
     * Licence domaine public
     * HTML, texte brut (UTF-8)
-    * Parser en cours : https://github.com/lissyx/commonvoice-fr
+    * Parser en cours : https://github.com/Common-Voice/commonvoice-fr
 * http://www.inlibroveritas.net/
     * [Licence Art Libre – LAL 1.3](http://artlibre.org/licence/lal)
     * PDF
