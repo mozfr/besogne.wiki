@@ -30,6 +30,10 @@ lien court : http://mzl.la/1xKrH3y
 
 lien court : http://mzl.la/14BdXZg
 
+### performance (en complément RAM)
+Additionally, try lowering the number of content processes Firefox uses via the Performance Settings like so: https://support.mozilla.org/fr/kb/parametres-performance-firefox
+
+
 ### Firefox consomme trop de processeur (CPU)
 -> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
 
