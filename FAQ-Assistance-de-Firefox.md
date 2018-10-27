@@ -178,6 +178,10 @@ lien court : http://mzl.la/1BAQGnB
 
 lien court : https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
+### les vidéos se relancent toute seule
+il semble qu'il y a un bug mais en attendant il y a une extension 
+https://addons.mozilla.org/en-US/firefox/addon/disable-autoplay/
+
 ### Mes vidéos ne s'affichent plus
 -> Suggestion : https://support.mozilla.org/fr/kb/corriger-problemes-audio-video-courants
 
