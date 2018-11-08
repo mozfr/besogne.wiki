@@ -49,6 +49,11 @@ lien court : http://mzl.la/1xKsEca
 
 lien court : http://mzl.la/182bDYq
 
+### bloquer les mises à jour
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-empecher-firefox-etablir-automatiquement-connexions
+
+lien court : http://mzl.la/1DFDuS2
+
 ### Mettre à jour Firefox vers la dernière version
 -> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version 
 
