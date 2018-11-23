@@ -1,6 +1,6 @@
 Cette page a vocation à recenser les dernières conférences données en français par des membres de la communauté francophone.
 
-Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus récente en haut) en respectant le format : évènement, conférencier, mots-clés, liens. Si vos *slides* sont sous licence libre, précisez-la SVP.
+Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus récente en haut) en respectant le format : évènement, conférencier, mots-clés, liens. Si vos ''slides'' sont sous licence libre, précisez-la SVP.
 
 === Modèles de diaporama ===
 * [https://github.com/mozfr/Presentation_MozFR Modèle en HTML5 créé par Sphinx]
