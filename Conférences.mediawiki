@@ -156,7 +156,7 @@ Mini-conférence (20 min) pour faire découvrir l'accessibilité numérique et i
 * https://air.mozilla.org/rustmeetupparis-mozilla-what-new-in-rust-by-felix-s-klock-ii-special-mutapocalypse/
 * Mots-clés : Rust
 
-==== Thing Project (IoT) ====
+=== Thing Project (IoT) ===
 * https://www.slideshare.net/rzrfreefr/webthingiotjstizenrtcdl201820181117rzr/
 * Evénement: CapitoleDuLibre (#CDL2018)
 * Mots-clés : IoT, WoT, Embedded, JavaScript
