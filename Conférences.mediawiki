@@ -8,7 +8,7 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * [https://assets.mozillalabs.com/Communications/Presentations/ Modèle en HTML et PPT fournis par Mozilla]
 * [https://github.com/lissyx/mozbeamer Modèle Beamer créé par Lissyx]
 
-=== C'est quoi la communauté francophone et comment y contribuer ? ===
+=== C'est quoi la communauté francophone et comment y contribuer ? ===
 * Évènement : Apéro "petits nouveaux" du 12 mars 2014
 * Conférencière : Clarista
 * Mots-clés : MozFR, Contribuer
@@ -157,6 +157,7 @@ Mini-conférence (20 min) pour faire découvrir l'accessibilité numérique et i
 * Mots-clés : Rust
 
 === Thing Project (IoT) ===
-* https://www.slideshare.net/rzrfreefr/webthingiotjstizenrtcdl201820181117rzr/
-* Evénement: CapitoleDuLibre (#CDL2018)
+
+* Support de présentation : [https://www.slideshare.net/rzrfreefr/webthingiotjstizenrtcdl201820181117rzr/ Webthings Using IoT.js for TizenRT on ARTIK boards]
+* Événement: Capitole du Libre (#CDL2018)
 * Mots-clés : IoT, WoT, Embedded, JavaScript
