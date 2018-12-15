@@ -266,6 +266,8 @@ lien court : http://mzl.la/1xKrE7R
 lien court : 
 
 ### où est passé le flux RSS ?
+-> Suggestion : https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
+
 La fonctionnalité a été enlevé de Firefox. Il est possible d'installer une extension  https://addons.mozilla.org/fr/firefox/addon/awesome-rss/
 
 ### probleme de téléchargement de fichier dans Firefox
