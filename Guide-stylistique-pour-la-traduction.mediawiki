@@ -4,13 +4,13 @@ Pour commencer, nous avons repris les recommandations de [http://traduc.org/gnom
 
 == Règles typographiques ==
 
-De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence]. Notez que l’espace justifiante est simplement l’espace normale.
+De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence], à l’exception près que les espaces fines insécables sont remplacées par des espaces insécables pour des raisons d’interopérabilité. Notez que l’espace justifiante est simplement l’espace sécable normale.
 
 * Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «». La règle impose d’utiliser une espace insécable après les guillemets ouvrants et avant les guillemets fermants.
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
-* Pour l’ensemble des logiciels et la majorité des sites web, les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
+* Les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
 
 * On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est uniquement utilisée dans les raisons sociales (par exemple, ''SARL Dupont & fils'').
 
