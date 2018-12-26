@@ -4,15 +4,74 @@ Pour commencer, nous avons repris les recommandations de [http://traduc.org/gnom
 
 == Règles typographiques ==
 
-De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé dans ce [http://typographisme.net/post/Les-espaces-typographiques-et-le-web document de référence], à l’exception près que les espaces fines insécables sont remplacées par des espaces insécables pour des raisons d’interopérabilité. Notez que l’espace justifiante est simplement l’espace sécable normale.
+De façon générale, nous appliquons les règles typographiques décrites dans le ''Lexique des règles typographiques en usage à l’Imprimerie nationale''. Le passage relatif aux espaces est résumé par le tableau suivant :
 
-* Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «». La règle impose d’utiliser une espace insécable après les guillemets ouvrants et avant les guillemets fermants.
+{|
+!Espace avant
+!Ponctuation
+!Espace après
+|-
+|Aucune
+|Point<br>« . »
+|Espace normale
+|-
+|Aucune
+|Virgule<br>« , »
+|Espace normale
+|-
+|Espace insécable
+|Deux-points<br>« : »
+|Espace normale
+|-
+|Espace insécable
+|Point-virgule<br>« ; »
+|Espace normale
+|-
+|Espace insécable
+|Point d’exclamation<br>« ! »
+|Espace normale
+|-
+|Espace insécable
+|Point d’interrogation<br>« ? »
+|Espace normale
+|-
+|Espace normale
+|Guillemet ouvrant<br>«
+|Espace insécable
+|-
+|Espace insécable
+|Guillemet fermant<br>»
+|Espace normale
+|-
+|Espace normale
+|Parenthèse ouvrante<br>« ( »
+|Aucune
+|-
+|Aucune
+|Parenthèse fermante<br>« ) »
+|Espace normale
+|-
+|Espace normale
+|Crochet ouvrant<br>« &#91; »
+|Aucune
+|-
+|Aucune
+|Crochet fermant<br>« ] »
+|Espace normale
+|-
+|Aucune
+|Trait d’union<br>« - »
+|Aucune
+|-
+|}
+
+* Nous n’utilisons pas les guillemets anglophones “” ni les guillemets droits "", mais toujours les guillemets francophones «».
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
 * Les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
 
-* On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est uniquement utilisée dans les raisons sociales (par exemple, ''SARL Dupont & fils'').
+* On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est réservée pour les raisons sociales (par exemple, ''SARL Dupont & fils'').
 
 === Majuscules ===
 
@@ -33,7 +92,7 @@ La formule de politesse ''Please'' est souvent employée en anglais pour indique
 Si la formule de politesse vous semble appropriée dans le contexte, traduisez-la par la forme Veuillez + infinitif. 
 
 == 2ᵉ personne du pluriel et forme impersonnelle ==
-Il est recommandé d'utiliser, selon le contexte, soit la deuxième personne du pluriel,
+Il est recommandé d’utiliser, selon le contexte, soit la deuxième personne du pluriel,
 
  Make sure you specify a valid name for the device and that you have network access rights
  Assurez-vous d’indiquer un nom valide pour le périphérique. Vous devez par ailleurs disposer de droits d’accès au réseau.
@@ -109,8 +168,8 @@ La formule anglaise « infinitif + all » doit être traduite « Tout + infiniti
 
 Note : ne suivez pas le mauvais exemple des logiciels fournis avec Windows qui utilisent « Sélectionner tout ».
 
-== S’adresser à l’utilisateur ou l'utilisatrice ==
-Lorsque vous vous adressez à l’utilisateur ou l'utilisatrice, n’oubliez pas qu’il ou elle n’est pas forcément de genre masculin. Comme il n’existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l’accord des adjectifs.
+== S’adresser à l’utilisateur ou l’utilisatrice ==
+Lorsque vous vous adressez à l’utilisateur ou l’utilisatrice, n’oubliez pas qu’il ou elle n’est pas forcément de genre masculin. Comme il n’existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l’accord des adjectifs.
 
 Dans les applications, la solution la plus simple (et la moins jolie) est d’adapter la terminaison entre parenthèses :
 
@@ -127,7 +186,7 @@ ou encore :
  Are you sure you want to delete this message?
  Voulez-vous vraiment supprimer ce message ?
 
-En dehors des logiciels, s'il n'est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
+En dehors des logiciels, s’il n’est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
 
  Users are ready to browse.
  Les utilisateurs et utilisatrices sont prêt·e·s à naviguer.
