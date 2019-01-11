@@ -2,7 +2,7 @@
 <table border="2">
   <tr>
     <td bgcolor="#E9FFE5">Cette page et ce site sont consacrés à la traduction vers le français. 
-<ul><li> Si vous souhaitez plutôt traduire vers une autre langue, suivez <a href="https://wiki.mozilla.org/L10n:Contribute">les instructions sur Mozilla Wiki (en anglais)</a> pour créer ou rejoindre une équipe existante.</li>
+<ul><li>Si vous souhaitez plutôt traduire vers une autre langue, suivez <a href="https://wiki.mozilla.org/L10n:Contribute">les instructions sur Mozilla Wiki (en anglais)</a> pour créer ou rejoindre une équipe existante.</li>
 </ul></td>
   </tr>
 </table>
@@ -15,11 +15,11 @@ L’utilisation de Pontoon est intuitive, mais pour une description plus complè
 
 
 ## Autres domaines de traduction
-De nombreuses pages d'aide aux utilisateurs des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (SUpport MOzilla). Consultez [cette page](https://support.mozilla.org/fr/kb/traduire-laide-de-mozilla) pour contribuer.
+De nombreuses pages d'aide aux utilisateurs des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (SUpport MOzilla). Consultez [cette page](https://support.mozilla.org/fr/kb/traduire-aide-mozilla) pour contribuer.
 
 Des articles pour les blogs de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction).
 
-Des articles plus techniques sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur MDN (Mozilla Developer Network). Pour savoir comment débuter, consultez [cette page](https://developer.mozilla.org/fr/docs/MDN/D%C3%A9buter_sur_MDN ).
+Des articles plus techniques sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur MDN (Mozilla Developer Network). Pour savoir comment débuter, consultez [cette page](https://developer.mozilla.org/fr/docs/MDN/D%C3%A9buter_sur_MDN).
 
 ## Révision
 Nous attachons une grande importance à la qualité des traductions et, d'une manière générale, tous les travaux de traduction nécessitent des relectures, révisions et corrections. Les membres de la communauté travaillent ensemble et la relecture croisée, notamment, nous permet de nous assurer que la qualité sera au rendez-vous. 
@@ -27,7 +27,6 @@ Nous attachons une grande importance à la qualité des traductions et, d'une ma
 Si vous débutez, les contributeurs et contributrices chevronné⋅e⋅s réviseront vos traductions. C'est une façon efficace de garantir que les contributions de différentes personnes resteront harmonieuses. Les personnes chargées de la révision seront disponibles pour vous expliquer plus en détail leurs corrections si vous le souhaitez. N'hésitez pas à les contacter si vous avez des questions.
 
 Bien entendu, vous pouvez vous aussi relire les traductions d'un·e autre contributeur ou contributrice même si vous êtes novice. Votre regard attentif de relecture est le bienvenu, et il est important pour toute la communauté de pouvoir bénéficier d'un regard neuf ! Pour contribuer à l'assurance qualité, voyez ce [mini-guide](https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction).
-
 
 ## Contacts
 
@@ -37,13 +36,12 @@ Nous vous invitons à nous rejoindre sur l’un des canaux suivants :
 
 * Le canal IRC [#l10n-fr](https://kiwiirc.com/client/irc.mozilla.org/?nick=%7C?#l10n-fr) pour discuter en direct avec l’équipe de traduction, également accessible via Telegram (nous contacter pour recevoir une invitation)
 
-
 ## Jargon
 Certains termes utilisés dans le domaine des logiciels et par la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple, on verra souvent :
 
 * localisation (ou l10n) à la place de traduction ;
 
-* chaîne (de caractères), ou en anglais string, à la place de segment (de texte) ;
+* chaîne (de caractères), ou en anglais *string*, à la place de segment (de texte) ;
 
 * locale, en anglais et en français, à la place de langue.
 
