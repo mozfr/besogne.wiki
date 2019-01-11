@@ -8,18 +8,18 @@
 </table>
 
 ## Pontoon
-C'est le nom de la plateforme sur laquelle ont lieu les efforts de traduction en français : [Pontoon](https://pontoon.mozilla.org/) permet de traduire et réviser aisément la plupart des textes à traduire : applications comme Firefox et Firefox Focus, pages web comme celles du portail mozilla.org, etc.
+C'est le nom de la plateforme sur laquelle ont lieu les efforts de traduction en français : [Pontoon](https://pontoon.mozilla.org/) permet de traduire et réviser aisément la plupart des textes à traduire : applications comme Firefox et Firefox Focus, pages web comme celles du portail mozilla.org, etc.
 Pour participer, rien de plus simple, il suffit de [créer un compte](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/users.html) et de [commencer à proposer des suggestions](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/translate.html).
 
 L’utilisation de Pontoon est intuitive, mais pour une description plus complète de ses fonctionnalités, consultez [cette section de la documentation Mozilla](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/).
 
 
 ## Autres domaines de traduction
-De nombreuses pages d'aide aux utilisateurs des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (SUpport MOzilla). Consultez [cette page](https://support.mozilla.org/fr/kb/traduire-aide-mozilla) pour contribuer.
+De nombreuses pages d'**aide aux utilisateurs** des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (SUpport MOzilla). Consultez [cette page](https://support.mozilla.org/fr/kb/traduire-aide-mozilla) pour contribuer.
 
-Des articles pour les blogs de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction).
+Des **articles pour les blogs** de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction).
 
-Des articles plus techniques sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur MDN (Mozilla Developer Network). Pour savoir comment débuter, consultez [cette page](https://developer.mozilla.org/fr/docs/MDN/D%C3%A9buter_sur_MDN).
+Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur MDN (Mozilla Developer Network). Pour savoir comment débuter, consultez [cette page](https://developer.mozilla.org/fr/docs/MDN/D%C3%A9buter_sur_MDN).
 
 ## Révision
 Nous attachons une grande importance à la qualité des traductions et, d'une manière générale, tous les travaux de traduction nécessitent des relectures, révisions et corrections. Les membres de la communauté travaillent ensemble et la relecture croisée, notamment, nous permet de nous assurer que la qualité sera au rendez-vous. 
