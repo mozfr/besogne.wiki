@@ -283,3 +283,6 @@ Passez la valeur `network.captive-portal-service.enabled` à `false`
 ### Fausse mise à jour de Firefox
 
 https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
+
+### Malwaire
+-> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-logiciels-malveillants
