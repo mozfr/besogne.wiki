@@ -286,3 +286,6 @@ https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 ### Malwaire
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-logiciels-malveillants
+
+### Avoir un site en ligne en https et le meme en local en http
+-> Suggestion :  browser.cache.check_doc_frequency à 1
