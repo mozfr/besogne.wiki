@@ -289,3 +289,7 @@ https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 ### Avoir un site en ligne en https et le meme en local en http
 -> Suggestion :  browser.cache.check_doc_frequency à 1
+
+### connexion non sécurisé
+https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises?redirectlocale=en-US&redirectslug=troubleshoot-SEC_ERROR_UNKNOWN_ISSUER
+
