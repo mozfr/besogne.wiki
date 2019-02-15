@@ -2,8 +2,8 @@ Si vous savez déjà ce qu'est IRC et comment l'utiliser, vous voulez probableme
 * [irc://irc.mozilla.org/mozfr #mozfr] pour les réunions de Mozilla fr et de manière générale le travail effectué par les membres de Mozilla fr
 * [irc://irc.mozilla.org/frenchmoz #frenchmoz] pour discuter avec les gens de la communauté : consultez [https://etherpad.mozilla.org/frenchmozdemploi le mode d'emploi] plus d'informations sur ce canal
 * [irc://irc.mozilla.org/devfr #devfr] pour les questions techniques à propos des technologies Mozilla et du développement web (historiquement, aussi [irc://irc.mozilla.org/xulfr #xulfr])
-* [irc://irc.mozilla.org/l10n-fr #l10n-fr] pour les questions sur la traduction des logiciels et sites Mozilla (avec un miroir sur [https://telegram.org/ Telegram ])
-* [irc://irc.mozilla.org/SUMO-fr #SUMO-fr] pour les discussions des traducteur·rice·s de [https://support.mozilla.org support.mozilla.org] (SUMO) en français (avec un miroir sur Telegram : [https://t.me/joinchat/A7h94Q_P6nP9PpKx7GKKDg rejoindre])
+* [irc://irc.mozilla.org/l10n-fr #l10n-fr] pour les questions sur la traduction des logiciels et sites Mozilla (avec un miroir sur [https://telegram.org/ Telegram])
+* [irc://irc.mozilla.org/SUMO-fr #SUMO-fr] pour les discussions des traducteur·rice·s de [https://support.mozilla.org support.mozilla.org] (SUMO) en français (avec un miroir sur [https://telegram.org/ Telegram])
 * [irc://irc.mozilla.org/politiques #politiques] pour les discussions communautaires sur les politiques internet
 * [irc://irc.mozilla.org/mozfr-admin #mozfr-admin] pour les questions sur l'administration des serveurs de Mozilla fr
 * [irc://irc.mozilla.org/lagaule #lagaule] pour rencontrer des employés Mozilla francophones pour des questions professionnelles liées à Mozilla, attention ce n'est pas un canal de loisir où l'on reste en touriste !
