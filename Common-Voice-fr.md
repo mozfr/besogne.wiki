@@ -62,7 +62,7 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 * https://www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
 
 ### Rajouter des phrases
-* PR sur https://github.com/mozilla/voice-web/tree/master/server/data/fr avec un fichier texte contenant vos phrases
+* https://common-voice.github.io/sentence-collector/#/add
 
 ## Annonces et articles intéressants
 
