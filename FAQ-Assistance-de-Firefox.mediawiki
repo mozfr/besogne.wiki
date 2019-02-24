@@ -232,15 +232,15 @@ lien court : http://mzl.la/1i5s1Dj
 
 lien court : http://mzl.la/1KVUNDK
 
-== Marque-pages ==
+== Marque-pages (''bookmarks'') ==
 
-=== Comment ajouter un maque-page (bookmark) ===
+=== Comment ajouter un maque-page ===
 
 -> Suggestion : https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
 
 lien court :
 
-=== Récupérer mes marque-pages (bookmarks) ===
+=== Récupérer mes marque-pages ===
 
 -> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
@@ -252,11 +252,11 @@ Suggestion : https://support.mozilla.org/fr/kb/importer-marque-pages-fichier-ht
 
 lien court : http://mzl.la/1BAQuVo
 
-=== Le champ description à disparu des marque-pages ===
+=== Le champ description a disparu des marque-pages ===
 
 Le champ a été supprimé car il s’agit d’un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
 
-== Téléchargements ==
+== Téléchargement ==
 
 === Problème de téléchargement de fichier dans Firefox ===
 
@@ -350,7 +350,7 @@ Plus d’explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-es
 
 La fonctionnalité a été enlevé de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/awesome-rss/ ou https://addons.mozilla.org/fr/firefox/addon/livemarks/
 
-=== Comment stopper http://detectportal.firefox.com ===
+=== Comment stopper ''detectportal.firefox.com'' ===
 
 Ce détecteur est extrêmement important, car il évite qu’en changeant de point Wi-Fi, on ne se retrouve sur un point de portail captif.
 
