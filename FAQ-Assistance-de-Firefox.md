@@ -108,7 +108,7 @@ lien court : http://mzl.la/1BAQGUu
 
 ### le champ description à disparu des bookmarks
 
-Le champ a été supprimé car il d'agit d'un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
+Le champ a été supprimé car il s'agit d'un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
 
 
 ### Comment imprimer une page web
@@ -254,7 +254,7 @@ lien court : http://mzl.la/1BARU1S
 
 lien court : 
 
-### mode sans echec
+### mode sans échec
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
 lien court : http://mzl.la/1xKrE7R
@@ -274,7 +274,7 @@ La fonctionnalité a été enlevé de Firefox. Il est possible d'installer une e
 -> Suggestion :  https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregistrer-fichiers
 
 ### comment stopper http://detectportal.firefox.com
-Ce détecteur est extrêmement important car il évite qu'en changeant de point Wi-Fi, on ne se retrouve sur un point de portail captif.
+Ce détecteur est extrêmement important, car il évite qu'en changeant de point Wi-Fi, on ne se retrouve sur un point de portail captif.
 
 Sinon 
 about:config. 
@@ -284,10 +284,10 @@ Passez la valeur `network.captive-portal-service.enabled` à `false`
 
 https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
-### Malwaire
+### Malware
 -> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-logiciels-malveillants
 
-### Avoir un site en ligne en https et le meme en local en http
+### Avoir un site en ligne en https et le même en local en http
 -> Suggestion :  browser.cache.check_doc_frequency à 1
 
 ### connexion non sécurisé
