@@ -6,95 +6,95 @@ __TOC__
 
 === Mode sans échec ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
+-> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
-lien court&nbsp;: http://mzl.la/1xKrE7R
+lien court : http://mzl.la/1xKrE7R
 
 == Performances ==
 
 === Firefox est lent ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
+-> Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
 
-lien court&nbsp;: http://mzl.la/1SGjNOX
+lien court : http://mzl.la/1SGjNOX
 
 === Firefox consomme trop de mémoire ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
+-> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-de-memoire-y-remedier
 
-lien court&nbsp;: http://mzl.la/14BdXZg
+lien court : http://mzl.la/14BdXZg
 
 === Firefox consomme trop de processeur (CPU) ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
+-> Suggestion : https://support.mozilla.org/fr/kb/firefox-consomme-trop-processeur-corriger
 
-lien court&nbsp;: http://mzl.la/1BAQIeY
+lien court : http://mzl.la/1BAQIeY
 
-=== performance (en complément RAM) about: memory ===
+=== Performance (en complément RAM) about:memory ===
 
-Additionally, try lowering the number of content processes Firefox uses via the Performance Settings like so&nbsp;: https://support.mozilla.org/fr/kb/parametres-performance-firefox
+Additionally, try lowering the number of content processes Firefox uses via the Performance Settings like so : https://support.mozilla.org/fr/kb/parametres-performance-firefox
 
 == Vie privée ==
 
 === Comment supprimer un cookie donné sans vider l’historique ? ===
 
-Le plus simple est de passer par la barre d’adresse. Affichez le centre de sécurité en cliquant sur l’icône au début de la barre, puis sur le chevron droit «&nbsp;>&nbsp;» puis sur Plus d’informations. Dans le volet Sécurité, cliquez sur Voir les cookies.
+Le plus simple est de passer par la barre d’adresse. Affichez le centre de sécurité en cliquant sur l’icône au début de la barre, puis sur le chevron droit « > » puis sur Plus d’informations. Dans le volet Sécurité, cliquez sur Voir les cookies.
 
 === Comment supprimer son historique ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/bouton-effacer-donnees-supprimer-rapidement-historique-navigation
+-> Suggestion : https://support.mozilla.org/fr/kb/bouton-effacer-donnees-supprimer-rapidement-historique-navigation
 
-lien court&nbsp;: http://mzl.la/1twD5e9
+lien court : http://mzl.la/1twD5e9
 
 === Comment vider le cache ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/comment-vider-le-cache-de-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-vider-le-cache-de-firefox
 
-lien court&nbsp;: http://mzl.la/1L3UVz9
+lien court : http://mzl.la/1L3UVz9
 
 === Problème de permissions avec le micro ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
+-> Suggestion : https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
 
-lien court&nbsp;: http://mzl.la/1BARU1S
+lien court : http://mzl.la/1BARU1S
 
 === Protéger sa vie privée ? ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/products/firefox/protect-your-privacy
+-> Suggestion : https://support.mozilla.org/fr/products/firefox/protect-your-privacy
 
 === Blocage du contenu ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/blocage-de-contenu-protection-contre-le-pistage
+-> Suggestion : https://support.mozilla.org/fr/kb/blocage-de-contenu-protection-contre-le-pistage
 
-lien court&nbsp;:
+lien court :
 
 === Comment désactiver les publicités dans Firefox 60 ? ===
 
-Allez dans l’onglet des nouveaux onglets Préférences et décochez la case ''Show Sponsored Stories'' -> capture d’écran&nbsp;: https://twitter.com/MkllSUMO/status/994220320545492993
+Allez dans l’onglet des nouveaux onglets Préférences et décochez la case ''Show Sponsored Stories'' -> capture d’écran : https://twitter.com/MkllSUMO/status/994220320545492993
 
 https://pbs.twimg.com/media/DcwuG8uX0AEA410.jpg: large
 
-lien court&nbsp;:
+lien court :
 
 == Sécurité ==
 
 === J’ai le message suivant : « Votre connexion n’est pas sécurisée » // Your connection is not secure ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/que-signifie-votre-connexion-nest-pas-securisee
+-> Suggestion : https://support.mozilla.org/fr/kb/que-signifie-votre-connexion-nest-pas-securisee
 
-lien court&nbsp;: http://mzl.la/1M2JxD0
+lien court : http://mzl.la/1M2JxD0
 
 === J’ai le message suivant : « Échec de la connexion sécurisée » // Secure Connection Failed ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
+-> Suggestion : https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
 
-lien court&nbsp;: http://mzl.la/1BAQm8b
+lien court : http://mzl.la/1BAQm8b
 
 === J’ai le message suivant : « Cette connexion n’est pas certifiée » // This Connection is Untrusted ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/message-erreur-connexion-pas-certifiee
+-> Suggestion : https://support.mozilla.org/fr/kb/message-erreur-connexion-pas-certifiee
 
-lien court&nbsp;: http://mzl.la/17gSUcw
+lien court : http://mzl.la/17gSUcw
 
 === Connexion non sécurisée ===
 
@@ -102,17 +102,17 @@ https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-site
 
 === Avoir un site en ligne en https et le même en local en http ===
 
--> Suggestion&nbsp;: browser.cache.check_doc_frequency à 1
+-> Suggestion : browser.cache.check_doc_frequency à 1
 
 === Malware ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-logiciels-malveillants
+-> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-logiciels-malveillants
 
 === Firefox Monitor ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/firefox-monitor-faq
+-> Suggestion : https://support.mozilla.org/fr/kb/firefox-monitor-faq
 
-lien court&nbsp;:
+lien court :
 
 == Affichage ==
 
@@ -120,15 +120,15 @@ lien court&nbsp;:
 
 Le problème vient souvent de l’accélérateur graphique qu’il faut désactiver.
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-extensions-theme
+-> Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-extensions-theme
 
-lien court&nbsp;: http://mzl.la/1xKrH3y
+lien court : http://mzl.la/1xKrH3y
 
 === Problème avec les animations (ex-webGL) ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/mettre-jour-pilotes-graphiques
+-> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-pilotes-graphiques
 
-lien court&nbsp;: http://mzl.la/1xKsEca
+lien court : http://mzl.la/1xKsEca
 
 === Les vidéos se relancent toute seule ===
 
@@ -136,49 +136,49 @@ il semble qu’il y a un bug mais en attendant il y a une extension https://addo
 
 === Mes vidéos ne s’affichent plus ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/corriger-problemes-audio-video-courants
+-> Suggestion : https://support.mozilla.org/fr/kb/corriger-problemes-audio-video-courants
 
-lien court&nbsp;: http://mzl.la/14CDtx2
+lien court : http://mzl.la/14CDtx2
 
 === Problème de son ou vidéo sous Windows ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/regler-problemes-lecture-video-et-audio-firefox-windows
+-> Suggestion : https://support.mozilla.org/fr/kb/regler-problemes-lecture-video-et-audio-firefox-windows
 
-lien court&nbsp;: http://mzl.la/1zLUDHu
+lien court : http://mzl.la/1zLUDHu
 
 === YouTube ne fonctionne pas avec le format H264 ===
 
--> Suggestion&nbsp;: Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
+-> Suggestion : Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
 === Activer le 4 K ou HD pour YouTube ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
+-> Suggestion : https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
 
 === Voir les fichiers PDF dans Firefox sans les télécharger ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/voir-fichiers-pdf-firefox-sans-telecharger?redirectlocale=fr&redirectslug=Ouvrir+les+fichiers+PDF+dans+Firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/voir-fichiers-pdf-firefox-sans-telecharger?redirectlocale=fr&redirectslug=Ouvrir+les+fichiers+PDF+dans+Firefox
 
-lien court&nbsp;: https://mzl.la/2c6HzZP
+lien court : https://mzl.la/2c6HzZP
 
 == Mise à jour ==
 
 === Connaître sa version de Firefox ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/trouver-version-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/trouver-version-firefox
 
-lien court&nbsp;: http://mzl.la/182bDYq
+lien court : http://mzl.la/182bDYq
 
 === Bloquer les mises à jour ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/comment-empecher-firefox-etablir-automatiquement-connexions
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-empecher-firefox-etablir-automatiquement-connexions
 
-lien court&nbsp;: http://mzl.la/1DFDuS2
+lien court : http://mzl.la/1DFDuS2
 
 === Mettre à jour Firefox vers la dernière version ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version
+-> Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-version
 
-lien court&nbsp;: http://mzl.la/152VFwM
+lien court : http://mzl.la/152VFwM
 
 === Fausse mise à jour de Firefox ===
 
@@ -188,69 +188,69 @@ https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 === Comment mettre à jour ses onglets ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/comment-mettre-jour-nouveau-firefox-sync
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-mettre-jour-nouveau-firefox-sync
 
-lien court&nbsp;: http://mzl.la/1WmcvAh
+lien court : http://mzl.la/1WmcvAh
 
 === Comment synchroniser ses onglets ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
 
-lien court&nbsp;: http://mzl.la/1hFlWgB
+lien court : http://mzl.la/1hFlWgB
 
 === Où sont passés mes onglets ou favoris ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
+-> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
-lien court&nbsp;: http://mzl.la/1BAQGUu
+lien court : http://mzl.la/1BAQGUu
 
 === Personnaliser un nouvel onglet ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/page-nouvel-onglet-afficher-masquer-personnaliser-sites-preferes
+-> Suggestion : https://support.mozilla.org/fr/kb/page-nouvel-onglet-afficher-masquer-personnaliser-sites-preferes
 
-lien court&nbsp;: http://mzl.la/1Uuh6Bv
+lien court : http://mzl.la/1Uuh6Bv
 
 === Remplaçant de l’extension Faviconize Tab ===
 
-Fonctionnalité disponible dans Firefox appelé&nbsp;: Tab Pinning
+Fonctionnalité disponible dans Firefox appelé : Tab Pinning
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
+-> Suggestion : https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
 
-lien court&nbsp;: http://mzl.la/1BARsAT
+lien court : http://mzl.la/1BARsAT
 
 == Recherche ==
 
 === Changer le moteur de recherche par défaut ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/modifier-parametres-recherche-par-defaut-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/modifier-parametres-recherche-par-defaut-firefox
 
-lien court&nbsp;: http://mzl.la/1i5s1Dj
+lien court : http://mzl.la/1i5s1Dj
 
 === Ajouter un nouveau moteur de recherche ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/ajouter-ou-supprimer-un-moteur-de-recherche-dans-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/ajouter-ou-supprimer-un-moteur-de-recherche-dans-firefox
 
-lien court&nbsp;: http://mzl.la/1KVUNDK
+lien court : http://mzl.la/1KVUNDK
 
 == Marque-pages ==
 
 === Comment ajouter un maque-page (bookmark) ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
 
-lien court&nbsp;:
+lien court :
 
 === Récupérer mes marque-pages (bookmarks) ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
+-> Suggestion : https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
-lien court&nbsp;: http://mzl.la/1BAQGUu
+lien court : http://mzl.la/1BAQGUu
 
 === Importer des marque-pages à partir d’un fichier ===
 
-Suggestion&nbsp;: https://support.mozilla.org/fr/kb/importer-marque-pages-fichier-html
+Suggestion : https://support.mozilla.org/fr/kb/importer-marque-pages-fichier-html
 
-lien court&nbsp;: http://mzl.la/1BAQuVo
+lien court : http://mzl.la/1BAQuVo
 
 === Le champ description à disparu des marque-pages ===
 
@@ -260,81 +260,81 @@ Le champ a été supprimé car il s’agit d’un code ancien et difficile à ma
 
 === Problème de téléchargement de fichier dans Firefox ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregistrer-fichiers
+-> Suggestion : https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregistrer-fichiers
 
 === Téléchargements Google Drive ===
 
 Problème de téléchargement depuis ''Google Drive'' dans sa version en ligne, systématiquement une page blanche sous Firefox. Le problème advient si vous avez plusieurs comptes Google ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, ils ne fonctionnent pas sur les autres.
 
--> Suggestion&nbsp;: vous pouvez utiliser les onglets contextuels (''containers'') https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
+-> Suggestion : vous pouvez utiliser les onglets contextuels (''containers'') https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
 
 == Interface ==
 
 === Ma barre personnelle a disparu ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/barre-personnelle-afficher-sites-favoris
+-> Suggestion : https://support.mozilla.org/fr/kb/barre-personnelle-afficher-sites-favoris
 
-lien court&nbsp;: http://mzl.la/172YwXE
+lien court : http://mzl.la/172YwXE
 
 === Modifier sa page d’accueil ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/parametres-demarrage-page-accueil-telechargements
+-> Suggestion : https://support.mozilla.org/fr/kb/parametres-demarrage-page-accueil-telechargements
 
-lien court&nbsp;: http://mzl.la/1Sdozli
+lien court : http://mzl.la/1Sdozli
 
 === Mon navigateur ne parle plus français ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/utiliser-interface-firefox-autres-langues
+-> Suggestion : https://support.mozilla.org/fr/kb/utiliser-interface-firefox-autres-langues
 
-lien court&nbsp;: http://mzl.la/1FMnJt0
+lien court : http://mzl.la/1FMnJt0
 
 == Impression ==
 
 === Comment imprimer une page web ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/comment-imprimer-sites
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-imprimer-sites
 
-lien court&nbsp;: http://mzl.la/1RKOR0T
+lien court : http://mzl.la/1RKOR0T
 
 == Sessions et profils ==
 
 === Restaurer la session précédente ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/restaurer-session-precedente
+-> Suggestion : https://support.mozilla.org/fr/kb/restaurer-session-precedente
 
-lien court&nbsp;: http://mzl.la/1BAQAMJ
+lien court : http://mzl.la/1BAQAMJ
 
 === Problème de profils dans Firefox ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
+-> Suggestion : https://support.mozilla.org/fr/kb/utiliser-gestionnaire-profils-creer-supprimer-profils
 
-lien court&nbsp;: http://mzl.la/1BAQGnB
+lien court : http://mzl.la/1BAQGnB
 
 === Récupérer les données d’un ancien profil ===
 
--> Suggestion&nbsp;: https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
+-> Suggestion : https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
 
-lien court&nbsp;: https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
+lien court : https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
 == Personnalisations ==
 
 === Raccourcis clavier ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/raccourcis-clavier
+-> Suggestion : https://support.mozilla.org/fr/kb/raccourcis-clavier
 
-lien court&nbsp;: http://mzl.la/16NAhwz
+lien court : http://mzl.la/16NAhwz
 
 === Configurer la localisation ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/firefox-partage-t-il-ma-position-avec-sites-web
+-> Suggestion : https://support.mozilla.org/fr/kb/firefox-partage-t-il-ma-position-avec-sites-web
 
-lien court&nbsp;:
+lien court :
 
 === Les notifications dans Firefox ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/notifications-web-push-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/notifications-web-push-firefox
 
-lien court&nbsp;: http://mzl.la/20jwSoU
+lien court : http://mzl.la/20jwSoU
 
 == Divers ==
 
@@ -342,11 +342,11 @@ lien court&nbsp;: http://mzl.la/20jwSoU
 
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
-Plus d’explications&nbsp;: https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
+Plus d’explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
 
 === Où est passé le flux RSS ? ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
+-> Suggestion : https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
 
 La fonctionnalité a été enlevé de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/awesome-rss/ ou https://addons.mozilla.org/fr/firefox/addon/livemarks/
 
@@ -360,4 +360,4 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 
 === Problème sous Android ===
 
--> Suggestion&nbsp;: https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
+-> Suggestion : https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
