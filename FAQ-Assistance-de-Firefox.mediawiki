@@ -100,6 +100,10 @@ lien court : http://mzl.la/17gSUcw
 
 https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises?redirectlocale=en-US&redirectslug=troubleshoot-SEC_ERROR_UNKNOWN_ISSUER
 
+=== Anvitirus ou Malware ou sec-error-unknown-issuer  ===
+
+https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises
+
 === Avoir un site en ligne en https et le même en local en http ===
 
 -> Suggestion : browser.cache.check_doc_frequency à 1
