@@ -120,6 +120,10 @@ lien court :
 
 == Affichage ==
 
+=== Mettre les onglets en bas ===
+
+https://github.com/Aris-t2/CustomCSSforFx
+
 === Les pages ne s’affichent pas entièrement ===
 
 Le problème vient souvent de l’accélérateur graphique qu’il faut désactiver.
