@@ -288,6 +288,11 @@ Problème de téléchargement depuis ''Google Drive'' dans sa version en ligne, 
 
 lien court : http://mzl.la/172YwXE
 
+
+=== Définir sa page d’accueil ===
+
+-> Suggestion : https://support.mozilla.org/fr/kb/comment-definir-page-accueil
+
 === Modifier sa page d’accueil ===
 
 -> Suggestion : https://support.mozilla.org/fr/kb/parametres-demarrage-page-accueil-telechargements
