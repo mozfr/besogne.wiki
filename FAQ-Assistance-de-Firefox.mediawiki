@@ -98,7 +98,7 @@ lien court : http://mzl.la/17gSUcw
 
 === Connexion non sécurisée ===
 
-https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises?redirectlocale=en-US&redirectslug=troubleshoot-SEC_ERROR_UNKNOWN_ISSUER
+https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises
 
 === Anvitirus ou Malware ou sec-error-unknown-issuer  ===
 
