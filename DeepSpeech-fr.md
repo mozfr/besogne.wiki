@@ -1,3 +1,3 @@
 # Groupe de travail pour DeepSpeech en français
 
-## Canaux
+> EN CONSTRUCTION
