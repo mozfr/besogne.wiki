@@ -48,6 +48,7 @@
 * [[Techno]]
 * [[Contribuer à MDN]]
 * [[Common Voice fr]]
+* [[DeepSpeech fr]]
 * [[Devops]]
 * [[TupperVim]]
 * [[GitHub]]
