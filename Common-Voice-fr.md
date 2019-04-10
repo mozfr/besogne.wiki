@@ -74,9 +74,8 @@ Article de Kelly Davis du 28 juillet 2017 sur les plans de Mozilla d'ouvrir la r
 Traduction de la Section Presse de l'annonce de Mozilla du 7 juin 2018
 * [La guerre des assistants vocaux commence aujouird'hui en France](https://www.forbes.fr/technologie/la-guerre-des-assistants-vocaux-commence-aujourdhui-en-france/)
 * [Mozilla veut amplifier son virage sur les contenus personnlisés](https://www.lesechos.fr/07/03/2018/lesechos.fr/0301387403003_mozilla-veut-amplifier-son-virage-sur-les-contenus-personnalises.htm)
-
+* [Projet common voice pour que la voix soit libre](https://framablog.org/2018/12/19/projet-common-voice-pour-que-la-voix-soit-libre/) 
 * [Common Voice arrive en France !](https://www.ausy.fr/fr/actualites-techniques/common-voice-arrive-en-france)
 Interview 
-
 * [Common voice : Mozilla reconnaissance vocale](https://www.blogdumoderateur.com/common-voice-mozilla-reconnaissance-vocale/)
 Interview
