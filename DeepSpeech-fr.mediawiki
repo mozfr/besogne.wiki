@@ -6,7 +6,7 @@ __TOC__
 Vous trouverez dans ce wiki l'ensemble des instructions, documentations… pour le projet Common Voice
 
 == Introduction ==
- Le projet DeepSpeech est un autre projet pour transformer les ondes sonores en texte à partir de l’algorithme d’apprentissage proposé par [https://github.com/mozfr/besogne/wiki/Common-Voice-fr Common Voice].
+Le projet DeepSpeech est un autre projet pour transformer les ondes sonores en texte à partir de l’algorithme d’apprentissage proposé par [https://github.com/mozfr/besogne/wiki/Common-Voice-fr Common Voice].
 
 == Canaux == 
 * '''DeepSpeech''' utilise le canal '''Common Voice fr''' pour la discussion/coordination : [https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw s'inscrire au groupe]
