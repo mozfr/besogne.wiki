@@ -13,10 +13,8 @@ Le projet DeepSpeech est un autre projet pour transformer les ondes sonores en t
 * [https://discourse.mozilla.org/c/voice Discourse Mozilla]
 
 == Participer à DeepSpeech (pour tous) == 
-Le projet '''DeepSpeech''' utilise des jeux de données du projet '''Common Voice fr''', vous pouvez aider à améliorer cette base de données : [https://github.com/mozfr/besogne/wiki/Common-Voice-fr#Participer__Common_Voice_pour_tous 
+Le projet '''DeepSpeech''' utilise des jeux de données du projet '''Common Voice fr''', vous pouvez aider à faire grandir cette base de données : [https://github.com/mozfr/besogne/wiki/Common-Voice-fr#Participer__Common_Voice_pour_tous 
 Participer à Common Voice]
-
-https://common-voice.github.io/sentence-collector/#/review/fr
 
 
 
