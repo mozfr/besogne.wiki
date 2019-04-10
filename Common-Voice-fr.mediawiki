@@ -1,10 +1,13 @@
-# Groupe de travail pour Common Voice en français
+'''Groupe de travail pour Common Voice en français'''
 
-## Canaux
+__TOC__
+
+
+== Canaux == 
 * « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw)
 * Ce wiki pour les instructions, documentations…
 
-## Processus pour Common Voice fr – DeepSpeech fr
+== Processus pour Common Voice fr – DeepSpeech fr == 
 
 C'est un processus en deux grosses étapes :
 
@@ -21,16 +24,16 @@ On essaie de construire un premier ensemble de départ, ~10k phrases de sources 
 Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (Pastebin, etc. dépôts git…) pour les grosses quantités. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.    
 Pour faire partie de cette équipe de validateurs, prenez langue sur https://discourse.mozilla.org/c/voice
 
-## Construction du corpus de texte
+== Construction du corpus de texte == 
 
-### Contraintes
+=== Contraintes ===
 * Common Voice redistribue en [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel"), il faut des corpus de texte « compatibles »
 * Texte représentatif (dialogues de film, débats, théâtre)
 * Différents registres de langue nécessaires
 * Normalisation des nombres (chiffres romains aussi) 
 * **Voir `commonvoice-fr` pour du code qui normalise proprement le texte**
 
-### Sources de données en CC0
+=== Sources de données en CC0 ===
 * http://data.assemblee-nationale.fr/
     * Licence ≃ CC0, avec attribution
     * Débats en XML
@@ -56,15 +59,15 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
     * PDF
     * **À PARSER**
 
-### Liens à garder pour plus tard
+=== Liens à garder pour plus tard ===
 * Corpus vocaux scientifiques en français sur [Ortolang](https://www.ortolang.fr/market/corpora?filters=%7B%22corporaType.id%22:%5B%22speech_corpora%22%5D%7D&viewMode=tile&orderProp=rank&orderDir=desc)
 * http://golem13.fr/5000-films-tombes-dans-le-domaine-public-a-telecharger-gratuitement/
 * https://www.apar.tv/cinema/700-films-rares-et-gratuits-disponibles-ici-et-maintenant/
 
-### Rajouter des phrases
+=== Rajouter des phrases ===
 * https://common-voice.github.io/sentence-collector/#/add
 
-## Annonces et articles intéressants
+== Annonces et articles intéressants ==
 
 * [Haussons la voix tous ensemble pour le Web – Common Voice](https://blog.mozfr.org/post/2017/07/Haussons-la-voix-tous-ensemble-pour-le-Web-Common-Voice "Haussons la voix tous ensemble pour le Web – Common Voice - Communauté Mozilla francophone")
 Traduction de l'article de Daniel Kessler du 19 juillet 2017 par la communauté Mozilla francophone
