@@ -44,7 +44,7 @@ C'est un processus en deux grosses étapes :
 === Convertir la parole vers le texte ===
 * [https://hacks.mozilla.org/2018/09/speech-recognition-deepspeech/ convertir la parole en texte]
 
-=== Utiliser DeepSpeech avec des projets webs ===
+=== Utiliser DeepSpeech pour vos projets webs ===
 * [https://github.com/mozilla/DeepSpeech/tree/master/examples/net_framework C#]
 * [https://github.com/mozilla/DeepSpeech/tree/master/examples/nodejs_wav NodeJS]
 * [https://github.com/mozilla/DeepSpeech/tree/master/examples/ffmpeg_vad_streaming Streaming NodeJS]
