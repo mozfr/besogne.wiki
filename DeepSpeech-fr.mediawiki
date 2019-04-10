@@ -56,8 +56,9 @@ C'est un processus en deux grosses étapes :
 * [https://mycroft.ai/blog/deepspeech-update/ mycroft] - Assistant vocal open source
 * [https://getleon.ai/ Leon] - Assistant personnel open source
 * [https://github.com/mozilla/deepspeech Baidu] Implémentation d'une architecture DeepSpeech 
-* FusionPBX - Aystème de commutation téléphonique installé dans une organisation privée et servant à transcrire des messages téléphoniques
-* Snips
+* [https://snips.ai/ Snips] Assistant vocal décentralisé et privé.
+* FusionPBX - Système de commutation téléphonique installé dans une organisation privée et servant à transcrire des messages téléphoniques
+
 
 == Annonces et articles intéressants ==
 
