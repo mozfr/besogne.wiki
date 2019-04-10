@@ -4,7 +4,7 @@ __TOC__
 
 
 == Canaux == 
-* « Common Voice fr » sur Telegram pour la discussion/coordination : [s'inscrire au groupe](https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw)
+* « Common Voice fr » sur Telegram pour la discussion/coordination : [https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw s'inscrire au groupe]
 * Ce wiki pour les instructions, documentations…
 
 == Processus pour Common Voice fr – DeepSpeech fr == 
