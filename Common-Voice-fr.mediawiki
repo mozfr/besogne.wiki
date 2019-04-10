@@ -1,14 +1,25 @@
 '''Groupe de travail pour Common Voice en français'''
 
+
 __TOC__
+
+Vous trouverez dans ce wiki l'ensemble des instructions, documentations… pour le projet Common Voice
 
 
 == Canaux == 
 * '''Common Voice fr''' sur Telegram pour la discussion/coordination : [https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw s'inscrire au groupe]
 * [https://discourse.mozilla.org/c/voice Discourse Mozilla]
-* Ce wiki pour les instructions, documentations…
 
-== Processus pour Common Voice fr == 
+
+
+== Participer à Common Voice (pour tous) == 
+Il est possible de parler et d'écouter des voix pour faire grossir la base de données
+* [https://voice.mozilla.org  site officiel Common Voice]
+* [https://voice.mozilla.org/fr/speak Parler]
+* [https://voice.mozilla.org/fr/listen Ecouter]
+
+
+== Processus pour Common Voice fr== 
 
 C'est un processus en deux grosses étapes :
 
@@ -25,16 +36,16 @@ On essaie de construire un premier ensemble de départ, ~10k phrases de sources 
 Soumission des textes via https://voice-sprint.mozilla.community/upload/, soit directement pour des petits volumes, soit indirectement (Pastebin, etc. dépôts git…) pour les grosses quantités. Ensuite, processus **manuel** de validation des envois pour vérifier un minimum de qualité.    
 Pour faire partie de cette équipe de validateurs, prenez langue sur https://discourse.mozilla.org/c/voice
 
-== Construction du corpus de texte == 
+=== Construction du corpus de texte === 
 
-=== Contraintes ===
+==== Contraintes ====
 * Common Voice redistribue en [https://creativecommons.org/publicdomain/zero/1.0/deed.fr CC0] "Creative Commons — CC0 1.0 universel"), il faut des corpus de texte « compatibles »
 * Texte représentatif (dialogues de film, débats, théâtre)
 * Différents registres de langue nécessaires
 * Normalisation des nombres (chiffres romains aussi) 
 * **Voir `commonvoice-fr` pour du code qui normalise proprement le texte**
 
-=== Sources de données en CC0 ===
+==== Sources de données en CC0 ====
 * http://data.assemblee-nationale.fr/
     * Licence ≃ CC0, avec attribution
     * Débats en XML
@@ -70,12 +81,22 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 
 == Annonces et articles intéressants ==
 
+=== Section Presse Mozilla ===
+* [https://blog.mozilla.org/press-fr/2018/06/07/common-voice-devient-multilingue-et-senrichit-de-nouvelles-langues/ "Common Voice devient multilingue et s’enrichit de nouvelles langues – Section Presse Mozilla"] - Traduction de la Section Presse de l'annonce de Mozilla du 7 juin 2018
+* [https://blog.mozilla.org/press-fr/2019/02/28/common-voice-mutualiser-nos-voix-mozilla-publie-le-plus-grand-jeu-de-donnees-vocales-transcrites-du-domaine-public-a-ce-jour/ Common Voice : Mutualiser nos voix – Mozilla publie le plus grand jeu de données vocales transcrites du domaine public à ce jour] Traduction de la Section Presse de l'annonce de Mozilla du 28 février 2019
+
+=== Article de la communauté Française ===
 * [https://blog.mozfr.org/post/2017/07/Haussons-la-voix-tous-ensemble-pour-le-Web-Common-Voice "Haussons la voix tous ensemble pour le Web – Common Voice - Communauté Mozilla francophone"] - Traduction de l'article de Daniel Kessler du 19 juillet 2017 par la communauté Mozilla francophone
 * [https://blog.mozfr.org/post/2017/07/Mozilla-ouvre-la-voix-reconnaissance-vocale Mozilla ouvre la voix - Communauté Mozilla francophone] - Article de Kelly Davis du 28 juillet 2017 sur les plans de Mozilla d'ouvrir la reconnaissance vocale traduit par la communauté Mozilla francophone
-* [https://blog.mozilla.org/press-fr/2018/06/07/common-voice-devient-multilingue-et-senrichit-de-nouvelles-langues/ "Common Voice devient multilingue et s’enrichit de nouvelles langues – Section Presse Mozilla"] - Traduction de la Section Presse de l'annonce de Mozilla du 7 juin 2018
+
+=== Interview ===
+* [https://www.ausy.fr/fr/actualites-techniques/common-voice-arrive-en-france Common Voice arrive en France !]
+* [https://www.blogdumoderateur.com/common-voice-mozilla-reconnaissance-vocale/ Common voice : Mozilla reconnaissance vocale]
+
+=== Autres articles ===
 * [https://www.forbes.fr/technologie/la-guerre-des-assistants-vocaux-commence-aujourdhui-en-france/ La guerre des assistants vocaux commence aujourd'hui en France]
 * [https://www.lesechos.fr/07/03/2018/lesechos.fr/0301387403003_mozilla-veut-amplifier-son-virage-sur-les-contenus-personnalises.htm Mozilla veut amplifier son virage sur les contenus personnalisés]
 * [https://framablog.org/2018/12/19/projet-common-voice-pour-que-la-voix-soit-libre/ Projet common voice pour que la voix soit libre] Framablog du 19 décembre 2018
-* [https://www.ausy.fr/fr/actualites-techniques/common-voice-arrive-en-france Common Voice arrive en France !] Interview
-* [https://www.blogdumoderateur.com/common-voice-mozilla-reconnaissance-vocale/ Common voice : Mozilla reconnaissance vocale] Interview
-* [https://blog.mozilla.org/press-fr/2019/02/28/common-voice-mutualiser-nos-voix-mozilla-publie-le-plus-grand-jeu-de-donnees-vocales-transcrites-du-domaine-public-a-ce-jour/ Common Voice : Mutualiser nos voix – Mozilla publie le plus grand jeu de données vocales transcrites du domaine public à ce jour] Traduction de la Section Presse de l'annonce de Mozilla du 28 février 2019
+
+
+
