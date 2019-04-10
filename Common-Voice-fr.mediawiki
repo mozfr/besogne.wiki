@@ -16,10 +16,22 @@ Le projet Common Voice est une initiative de Mozilla pour aider à apprendre aux
 
 
 == Participer à Common Voice (pour tous) == 
+
+=== La voix ===
 Il est possible de parler et d'écouter des voix pour faire grossir la base de données
 * [https://voice.mozilla.org  site officiel Common Voice]
 * [https://voice.mozilla.org/fr/speak Parler]
 * [https://voice.mozilla.org/fr/listen Ecouter]
+
+=== Proposer et valider de nouvelles phrases ===
+
+Vous devez posséder un compte sur [https://voice.mozilla.org Common Voice]
+
+Identifiez-vous sur [https://common-voice.github.io/sentence-collector/#/login Collecteur de phrases]
+
+Pour valider les phrases, il faut utiliser la [https://common-voice.github.io/sentence-collector/#/review/fr page de validation]
+
+Si vous souhaitez ajouter de nouvelles phrases, vous devez vous rendre sur [https://common-voice.github.io/sentence-collector/#/add Ajouter une nouvelle phrase]
 
 
 == Processus pour Common Voice fr== 
