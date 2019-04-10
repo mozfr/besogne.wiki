@@ -81,9 +81,9 @@ Pour faire partie de cette équipe de validateurs, prenez langue sur https://dis
 
 == Annonces et articles intéressants ==
 
-=== Section Presse Mozilla ===
-* [https://blog.mozilla.org/press-fr/2018/06/07/common-voice-devient-multilingue-et-senrichit-de-nouvelles-langues/ "Common Voice devient multilingue et s’enrichit de nouvelles langues – Section Presse Mozilla"] - Traduction de la Section Presse de l'annonce de Mozilla du 7 juin 2018
-* [https://blog.mozilla.org/press-fr/2019/02/28/common-voice-mutualiser-nos-voix-mozilla-publie-le-plus-grand-jeu-de-donnees-vocales-transcrites-du-domaine-public-a-ce-jour/ Common Voice : Mutualiser nos voix – Mozilla publie le plus grand jeu de données vocales transcrites du domaine public à ce jour] Traduction de la Section Presse de l'annonce de Mozilla du 28 février 2019
+=== Section Presse annonce Mozilla ===
+* [https://blog.mozilla.org/press-fr/2018/06/07/common-voice-devient-multilingue-et-senrichit-de-nouvelles-langues/ "Common Voice devient multilingue et s’enrichit de nouvelles langues – Section Presse Mozilla"] - 7 juin 2018
+* [https://blog.mozilla.org/press-fr/2019/02/28/common-voice-mutualiser-nos-voix-mozilla-publie-le-plus-grand-jeu-de-donnees-vocales-transcrites-du-domaine-public-a-ce-jour/ Common Voice : Mutualiser nos voix – Mozilla publie le plus grand jeu de données vocales transcrites du domaine public à ce jour] - 28 février 2019
 
 === Article de la communauté Française ===
 * [https://blog.mozfr.org/post/2017/07/Haussons-la-voix-tous-ensemble-pour-le-Web-Common-Voice "Haussons la voix tous ensemble pour le Web – Common Voice - Communauté Mozilla francophone"] - Traduction de l'article de Daniel Kessler du 19 juillet 2017 par la communauté Mozilla francophone
