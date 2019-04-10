@@ -26,8 +26,11 @@ Il est possible de parler et d'écouter des voix pour faire grossir la base de d
 === Proposer et valider de nouvelles phrases ===
 Plusieurs étapes : 
 1. Vous devez posséder un compte sur [https://voice.mozilla.org Common Voice]
+
 2. Identifiez-vous sur [https://common-voice.github.io/sentence-collector/#/login Collecteur de phrases] avec les identifiants de Common voice
+
 3. Pour valider les phrases, il faut utiliser la [https://common-voice.github.io/sentence-collector/#/review/fr page de validation]
+
 4. Si vous souhaitez ajouter de nouvelles phrases, vous devez vous rendre sur [https://common-voice.github.io/sentence-collector/#/add Ajouter une nouvelle phrase]
 
 
@@ -36,10 +39,12 @@ Plusieurs étapes :
 C'est un processus en deux grosses étapes :
 
 1. Construction d'un corpus de texte à faire lire, cf. les contraintes ci-dessous.
+
 2. Contribution vocale :
 * Différents genres
 * Différents âges
 * Différentes accents
+
 3. Une fois collecté suffisamment de variétés **et** de quantité (centaines d'heures d'audio), construction des ensembles pour l'apprentissage du modèle français.
 
 === Étape en cours : 1 ===
