@@ -1,20 +1,14 @@
 '''Groupe de travail pour Common Voice en français'''
 
-
-
-Vous trouverez dans ce wiki l'ensemble des instructions, documentations… pour le projet Common Voice
-
 == Introduction ==
-Le projet Common Voice est une initiative de Mozilla pour aider à apprendre aux machines à parler comme tout un chacun. Il va permettre de collecter les données pour fournir du contenu aux algorithmes comme pour [https://github.com/mozfr/besogne/wiki/DeepSpeech-fr DeepSpeech]
-
+Le projet [https://voice.mozilla.org Common Voice] est une initiative de Mozilla pour aider à apprendre aux machines à parler comme tout un chacun. Il va permettre de collecter les données pour fournir du contenu aux algorithmes comme ceux de [https://github.com/mozfr/besogne/wiki/DeepSpeech-fr DeepSpeech].
 
 == Canaux == 
 * '''Common Voice fr''' sur Telegram pour la discussion/coordination : [https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw s'inscrire au groupe]
 * [https://discourse.mozilla.org/c/voice Discourse Mozilla]
 
-
-
 == Participer à Common Voice == 
 
-La communauté a regroupé l'ensemble des informations, documentations, sources dans un projet centralité.
-Vous pouvez accéder à la page suivante : [https://github.com/Common-Voice/commonvoice-fr/tree/master/CommonVoice Groupe de travail pour Common Voice en français]
+La communauté a regroupé l'ensemble des informations, documentations, sources dans un projet centralisé.
+
+Vous pouvez y accéder à la page suivante : [https://github.com/Common-Voice/commonvoice-fr/tree/master/CommonVoice Groupe de travail pour Common Voice en français].
