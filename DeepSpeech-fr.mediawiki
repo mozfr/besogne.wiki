@@ -13,4 +13,4 @@ Le projet DeepSpeech est un autre projet pour transformer les ondes sonores en t
 == Participer à DeepSpeech == 
 
 La communauté a regroupé l'ensemble des informations, documentations, sources dans un projet centralité.
-Vous pouvez accéder à la page suivante : [https://github.com/Common-Voice/commonvoice-fr/tree/master/DeepSpeech GGroupe de travail pour DeepSpeech en français]
+Vous pouvez accéder à la page suivante : [https://github.com/Common-Voice/commonvoice-fr/tree/master/DeepSpeech Groupe de travail pour DeepSpeech en français]
