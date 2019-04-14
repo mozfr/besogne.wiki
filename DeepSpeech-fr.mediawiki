@@ -1,8 +1,6 @@
 '''Groupe de travail pour DeepSpeech en français'''
 
 
-
-
 Vous trouverez dans ce wiki l'ensemble des instructions, documentations… pour le projet Common Voice
 
 == Introduction ==
@@ -12,9 +10,7 @@ Le projet DeepSpeech est un autre projet pour transformer les ondes sonores en t
 * '''DeepSpeech''' utilise le canal '''Common Voice fr''' pour la discussion/coordination : [https://t.me/joinchat/A7h94U7VCFrCnXrDMff2Vw s'inscrire au groupe]
 * [https://discourse.mozilla.org/c/voice Discourse Mozilla]
 
-== Participer à DeepSpeech (pour tous) == 
-
-== Participer à Common Voice == 
+== Participer à DeepSpeech == 
 
 La communauté a regroupé l'ensemble des informations, documentations, sources dans un projet centralité.
 Vous pouvez accéder à la page suivante : [https://github.com/Common-Voice/commonvoice-fr/tree/master/DeepSpeech GGroupe de travail pour DeepSpeech en français]
