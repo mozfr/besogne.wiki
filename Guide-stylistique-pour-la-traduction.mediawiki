@@ -156,7 +156,7 @@ Le recours à la voix passive est moins usuel en français qu’en anglais. D’
  The file can be accessed by all users.
  Tous les utilisateurs peuvent accéder au fichier.
 
-En anglais le futur est souvent employé pour exprimer un présent, il est donc nécessaire de le traduire par un présent en français sauf si l’action décrite s’inscrit véritablement dans le futur (ou pour des raisons de concordance des temps). 
+En anglais, le futur est souvent employé pour exprimer un présent. Il est donc nécessaire de le traduire par un présent en français, sauf si l’action décrite s’inscrit véritablement dans le futur (ou pour des raisons de concordance des temps). 
 
  This chapter will describe the procedures to install a client/server system.
  Ce chapitre documente les procédures d’installation d’un système client/serveur.
@@ -166,7 +166,7 @@ La formule anglaise « infinitif + all » doit être traduite « Tout + infiniti
  Select all
  Tout sélectionner
 
-Note : ne suivez pas le mauvais exemple des logiciels fournis avec Windows qui utilisent « Sélectionner tout ».
+Note : ne suivez pas le mauvais exemple des logiciels fournis avec Windows qui utilisent « Sélectionner tout ».
 
 == S’adresser à l’utilisateur ou l’utilisatrice ==
 Lorsque vous vous adressez à l’utilisateur ou l’utilisatrice, n’oubliez pas qu’il ou elle n’est pas forcément de genre masculin. Comme il n’existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l’accord des adjectifs.
@@ -197,10 +197,10 @@ Les formats de date et heure doivent être adaptés au français, à savoir :
 * la date au format jour (un ou deux chiffres) mois (en toute lettre, commençant par une minuscule) et année (4 chiffres) : le 14 février 1986, abrégé au format JJ/MM/AAAA : 14/02/1986 ;
 * les heures au format « hh:mm » sur 24 heures : 18:30.
 
-Lorsque vous rencontrez des dates au format strftime, par ex. « %a %d %b %Y », référez-vous à la documentation de strftime. Par exemple, « %a %d %b %Y » produit « Sun 10 Feb 2008 » en anglais et « dim 10 fév 2008 » en français, ce qui convient dans les deux cas. Par contre, il faut traduire « %I:%M %p » en « %H:%M » pour passer du format d’heure sur 12 heures (avec am/pm) au format 24h.
+Lorsque vous rencontrez des dates au format strftime, par ex. « %a %d %b %Y », référez-vous à la documentation de strftime. Par exemple, « %a %d %b %Y » produit « Sun 10 Feb 2008 » en anglais et « dim 10 fév 2008 » en français, ce qui convient dans les deux cas. Par contre, il faut traduire « %I:%M %p » en « %H:%M » pour passer du format d’heure sur 12 heures (avec am/pm) au format 24h.
 
 == Unités de mesure ==
-Les unités de mesures anglaises doivent être converties en unités du système international, sauf quelques exceptions comme la diagonale des moniteurs (en pouces). Par exemple :
+Les unités de mesures anglaises doivent être converties en unités du système international, sauf quelques exceptions comme la diagonale des moniteurs (en pouces). Par exemple :
 
  The monitor weights 74 lb.
  Le moniteur pèse 33,5 kg.
@@ -210,10 +210,10 @@ De même en français la séparation entre la partie entière et la partie déci
 == Divers ==
 '''Évènement''' : nous utilisons l’orthographe rectifiée pour « évènement » (et non « événement »).
 
-'''Web vs. web''' : lorsque ''web'' est utilisé comme un adjectif, il ne prend pas de majuscule. Lorsqu’il est utilisé comme un nom, il prend une majuscule. Ainsi, on écrira « le Web, du Web… » et « page web, site web, console web… ». La même règle s’applique pour ''internet''. 
+'''Web vs  web''' : lorsque ''web'' est utilisé comme un adjectif, il ne prend pas de majuscule. Lorsqu’il est utilisé comme un nom, il prend une majuscule. Ainsi, on écrira « le Web, du Web… » et « page web, site web, console web… ». La même règle s’applique à ''internet''. 
 
-Attention, il y a parfois confusion entre les deux termes même dans le texte source, demandez-vous toujours si l’on parle du réseau internet dans son ensemble (comprenant non seulement les sites web et leur contenu mais aussi les courriels, les échanges de fichiers via FTP ou P2P, etc.) ou seulement du Web sus-cité (les sites et leur contenu) et adaptez votre traduction en conséquence.
+Attention, il y a parfois confusion entre les deux termes même dans le texte source, demandez-vous toujours si l’on parle du réseau internet dans son ensemble (comprenant non seulement les sites web et leur contenu mais aussi les courriels, les échanges de fichiers via FTP, P2P, etc.) ou seulement du Web suscité (les sites et leur contenu) et adaptez votre traduction en conséquence.
 
-'''Modules vs. Modules complémentaires''' : ''add-ons'' doit être traduit par ''modules complémentaires'', cependant lorsque la traduction doit être raccourcie, ''modules'' est acceptable.
+'''Modules vs  Modules complémentaires''' : ''add-ons'' doit être traduit par ''modules complémentaires'', cependant lorsque la traduction doit être raccourcie, ''modules'' est acceptable.
 
 '''E-mail''' : nous traduisons toujours ''e-mail'', selon le contexte par ''courriel'', ''adresse électronique'', ''message'', ''message électronique''…
