@@ -5,3 +5,16 @@ Quelques pistes pour trouver de l'aide sur Firefox, Thunderbird ou d'autres prod
 * ou sur le canal [[IRC]] irc://irc.mozilla.org/support-fr (également [http://chat.mibbit.com/?server=irc.mozilla.org&channel=%23support-fr accessible en ligne]). Soyez patients, il n'y a pas toujours des gens connectés et prêts à répondre, mais nous faisons de notre mieux.
 
 Voir aussi [https://blog.mozfr.org/post/2017/12/probleme-avec-Firefox-assistance-Mozilla J'ai un problème avec Firefox ! et comment y remédier] sur le blog.
+
+Au 2 mai 2019, SUMO, l'assistance officielle de Mozilla traduite par la communauté prend en charge les logiciels suivants :
+
+* Firefox
+* Firefox pour entreprise (ESR)
+* Firefox pour Android
+* Firefox pour iOS
+* Firefox Focus (Android et iOS)
+* Firefox pour les appareils Amazon
+* Firefox Lite (non disponible pour les pays francophones)
+* Firefox Reality
+* ScreenshotGo (non disponible pour les pays francophones)
+* Thunderbird
