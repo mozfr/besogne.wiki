@@ -6,6 +6,8 @@ Quelques pistes pour trouver de l'aide sur Firefox, Thunderbird ou d'autres prod
 
 Voir aussi [https://blog.mozfr.org/post/2017/12/probleme-avec-Firefox-assistance-Mozilla J'ai un problème avec Firefox ! et comment y remédier] sur le blog.
 
+==Logiciels sur SUMO==
+
 Au 2 mai 2019, SUMO, l'assistance officielle de Mozilla traduite par la communauté prend en charge les logiciels suivants :
 
 * Firefox
