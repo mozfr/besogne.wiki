@@ -254,11 +254,9 @@ lien court : http://mzl.la/1KVUNDK
 
 == Marque-pages (''bookmarks'') ==
 
-=== Comment ajouter un maque-page ===
+=== Comment ajouter un marque-page ===
 
 Suggestion : https://support.mozilla.org/fr/kb/les-marque-pages-dans-firefox
-
-lien court :
 
 === Récupérer mes marque-pages ===
 
