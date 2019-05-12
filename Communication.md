@@ -72,6 +72,8 @@ Si vous voulez en ajouter d’autres, venez nous en parler.
 - Nous utilisons [une instance publique](https://trello.com/mozfrcomm "MozFr communication (mozfrcomm) – Trello") du service en ligne Trello avec plusieurs tableaux pour la planification des articles, des réseaux sociaux ou des événements. Il faut cependant être inscrit·e à Trello (gratuitement) pour commenter (pas le choix). Une liste de cartes illustrées vous assiste dans vos premiers pas.
 - Les traductions sont annoncées sur la liste et dans des [_issues_ de notre GitHub](https://github.com/mozfr/besogne/issues "Issues · mozfr/besogne"). Vous pouvez en discuter [sur IRC](https://github.com/mozfr/besogne/wiki/IRC "IRC · mozfr/besogne Wiki") avec des membres de la communauté.
 
+Voir [[Comment travaille le groupe communication]].
+
 ### L’équipe
 
 [Mozinet](https://mozillians.org/u/Mozinet/ "Mozillien : Pierre “Mozinet”"), référent
