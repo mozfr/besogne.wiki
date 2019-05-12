@@ -1,0 +1,119 @@
+'''Comment travaille le groupe communication de Mozilla francophone'''
+
+
+''En abrégé&nbsp;: groupe comm Mozilla fr.''
+
+
+<blockquote>Communauté Mozilla francophone&nbsp;:
+
+* [https://mozfr.org/ site]
+* [https://github.com/mozfr/ GitHub]*
+* [https://github.com/mozfr/besogne/wiki wiki]
+</blockquote>
+
+__TOC__
+
+==Réunions==
+
+
+Tous les '''lundis à 20&nbsp;heures''' et pendant 2&nbsp;ou 3&nbsp;heures nous nous réunissons sur '''Vidyo* '''pour évoquer de manière décontractée les actualités de la semaine précédente, le travail qui a été fait ou pas fait bien que planifié et les informations sur les événements intéressants, et planifier les contenus pour les semaines suivantes. Nous passons en revue les statistiques des réseaux sociaux et avons une routine de points à vérifier pour ne rien oublier.
+
+
+Chaque lundi soir est créée une '''carte Trello*''' (ex. [https://trello.com/c/ep8oAQnr 29 avril]) pour la semaine suivante avec une '''checklist''' des points à traiter. Durant la semaine, chacun peut y ajouter en commentaire des contenus ou sujets intéressants à partager ou traiter en réunion.
+
+
+Nous avons aussi deux '''agendas Google'''*&nbsp;:
+
+* un pour les [https://calendar.google.com/calendar?cid=aGlqcmtwMmtrbG4xa2ppN29lbnRjMW84czhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ dates récurrentes intéressantes pour la comm] (ex. journées mondiales)
+* un pour les [https://calendar.google.com/calendar?cid=MGpuczRvamhodWxsczU5a2JicGN0dWNhNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ anniversaires Mozilla] (ex. création de la fondation ou sortie de Firefox&nbsp;1.0)
+
+
+
+==Trello*==
+
+
+Nous planifions les contenus et centralisons l'organisation via le service pas libre et centralisé Trello. Nous utilisons surtout les '''vues calendrier''' et incitons fortement '''le·a débutant·e''' à commencer par là. La vue des listes peut faire peur de prime abord.
+
+
+Il est malheureusement '''obligatoire de se créer un compte Trello* gratuit''' pour pouvoir commenter les cartes bien que nos tableaux soient publics.
+
+
+L’équipe [https://trello.com/mozfrcomm Mozilla fr communication] travaille avec 3&nbsp;tableaux dont deux principaux pour la planification.
+
+
+Le tableau [https://trello.com/b/OdQncwwj/communication Communication] ([https://trello.com/b/OdQncwwj/communication/calendar/ vue calendrier]) sert à l'organisation, à conserver les contenus importants pour le travail du groupe et surtout à planifier la publication des articles sur les blogs.
+
+
+Le tableau [https://trello.com/b/8nE9iHqV/événements-mozfr Événements] ([https://trello.com/b/8nE9iHqV/événements-mozilla-fr/calendar/ vue][https://trello.com/b/8nE9iHqV/événements-mozilla-fr/calendar/  calendrier]) nous permet de suivre les événements auxquels participe la communauté Mozilla francophone ou auxquels s’intéresse le groupe communication. Nous n’avons pas d’outil de suivi ni de recensement au niveau de la communauté.
+
+
+Le tableau [https://trello.com/b/WnqCI0YK/réseaux-sociaux-mozilla-fr Réseaux sociaux] ([https://trello.com/b/WnqCI0YK/réseaux-sociaux-mozilla-fr/calendar/ vue calendrier]) ne nous sert plus à planifier les publications sur nos 3&nbsp;réseaux sociaux au quotidien. Nous y gérons les anniversaires (ex. anniversaires Mozilla et journées mondiales) avec répétition automatique des cartes. Nous y stockons aussi les informations sur la gestion et l'organisation de nos réseaux sociaux.
+
+
+==Rédaction==
+
+
+===Articles===
+
+
+Pour rédiger les articles qui ont besoin de mise en forme (qui fait partie intégrante de la rédaction web), nous utilisons des '''Google Docs*''' à partir d’[https://docs.google.com/document/d/1-g-35R_-Fm5V0_f149VkPJ_VDjX_CMJ_5Ap_cEVJKTs/edit?usp=sharing un modèle] décomposant l'article, avec des conseils de rédaction et une ''checklist'' pour notre processus de rédaction-relecture-publication.
+
+
+===Traductions===
+
+
+Pour les traductions communautaires, nous utilisons des '''pads''' de Framasoft. Le service [https://mypads.framapad.org/ MyPads], évolution d’Etherpad lite, a ajouté la gestion des pads par équipe et donc les pads à accès restreint ou privés, avec d’autres améliorations.
+
+
+Les traductions sont proposées sur notre [https://mozfr.org/liste/ liste communautaire] et [https://github.com/mozfr/besogne/labels/traduction répertoriées sur notre compte GitHub]*. Elles sont ensuite publiées sur un de nos blogs.
+
+
+Nous publions aussi sur ''Mozilla et la vie publique'' les traductions envoyées par la '''newsletter de la fondation Mozilla'''.
+
+
+==Blogs==
+
+
+Nous publions sur 3 blogs thématiques&nbsp;:
+
+* le [https://blog.mozfr.org/ blog principal]
+* le blog politique [https://notreinternet.mozfr.org/ Mozilla et la vie publique]
+* le blog technique [https://tech.mozfr.org/ Bidouilleux d’Web]
+
+
+
+==Réseaux sociaux==
+
+* [https://twitter.com/mozilla_fr Twitter* @mozilla_fr] communautaire
+* [https://twitter.com/firefox_FR Twitter* @Firefox_fr] lancé par Mozilla
+* [https://mamot.fr/@Mozilla Mastodon @Mozilla@mamot.fr] ''expérience'' communautaire
+* [https://www.facebook.com/frmozilla/ Facebook* frmozilla] communautaire
+
+
+Nous n’utilisons plus Trello pour la planification des messages sur les réseaux sociaux. Nous rédigeons dans un '''tableau Google Sheets*''' et avec un '''agenda Google*''' pour vérifier la répartition des tweets.
+
+Nous programmons les tweets avec '''TweetDeck* '''à des heures bien précises.
+
+
+Les abonné·e·s '''Mastodon''' sont plus libristes et geeks que les abonné·e·s Twitter et représentent souvent plus d’engagement que ceux de @mozilla_fr sur Twitter* qui sont pourtant beaucoup plus nombreux. Pour ce profil particulier d’abonné·e·s, nous publions automatiquement ([https://crossposter.masto.donte.com.br/ crossposter]) les tweets de @mozilla_fr et manuellement les actualités du projet Mozilla publiées par Mozinet sur [https://twitter.com/MozillaZineFr @MozillaZineFr]*. Nous prévoyons d’expérimenter de nouveaux types de contenus suite aux réponses au sondage mené en 2018 sur ce réseau.
+
+==Bilans et objectifs==
+
+* [http://blogzinet.free.fr/annexes/bilan/2018-2/Communication_de_Mozilla_francophone_objectifs_pour_le_1er_semestre_2019_et_bilan_du_2d_semestre_2018.html Objectifs pour le 1er semestre 2019 et bilan du 2d semestre 2018]
+* [http://blogzinet.free.fr/annexes/CommunicationMozillafrancophone2dsemestre2018.html Objectifs pour le 2d semestre 2018 et bilan du 1er]
+
+
+==Tutos débutants==
+
+* [https://github.com/mozfr/besogne/wiki/Guide-du-débutant Guide du débutant]
+* [https://github.com/mozfr/besogne/wiki/Guide-pratique-du-rédacteur Guide pratique du rédacteur]
+* Liste ''Vos premiers pas'' [https://trello.com/b/OdQncwwj/communication sur Trello]*
+* [https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction Guide stylistique pour la traduction] (s'applique à tout l'effort de localisation en français)
+
+<hr />
+
+(*) Oui, c’est pourri, c’est pas libre&nbsp;!
+
+
+Contact : [https://mozillians.org/u/Mozinet Mozinet] ''mozinet[AD]gmail[POINT]com''<br />
+Telegram : [https://telegram.me/mozinet mozinet]
