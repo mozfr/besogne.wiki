@@ -42,6 +42,7 @@
 * [[Communication]]
 * [[Guide du débutant]]
 * [[Guide pratique du rédacteur]]
+* [[Comment travaille le groupe communication]]
 * [[Thunderbird communication]]
 
 **:octocat: Techno / Code :octocat:**
