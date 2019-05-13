@@ -116,4 +116,4 @@ Les abonné·e·s '''Mastodon''' sont plus libristes et geeks que les abonné·e
 
 
 Contact : [https://mozillians.org/u/Mozinet Mozinet] ''mozinet[AD]gmail[POINT]com''<br />
-Telegram : [https://telegram.me/mozinet mozinet]
+Telegram* : [https://telegram.me/mozinet mozinet]
