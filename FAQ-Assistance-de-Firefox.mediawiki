@@ -130,6 +130,12 @@ Suggestion : https://support.mozilla.org/fr/kb/firefox-monitor-faq
 
 lien court :
 
+== Compte Firefox ==
+
+=== J'ai des problèmes avec mon compte Firefox ===
+
+https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
+
 == Affichage ==
 
 === Mettre les onglets en bas ===
