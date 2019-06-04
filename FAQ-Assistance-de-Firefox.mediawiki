@@ -12,7 +12,7 @@ lien court : http://mzl.la/1xKrE7R
 
 == Performances ==
 
-=== Firefox est lent ===
+=== Firefox est lent ou plante à répétition ===
 
 Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
 
