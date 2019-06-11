@@ -206,6 +206,11 @@ Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-ver
 
 lien court : http://mzl.la/152VFwM
 
+=== Fausse mise à jour de Firefox ===
+
+https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
+
+
 
 
 == Firefox Lockwise ==
@@ -230,9 +235,6 @@ lien court :
 
 
 
-=== Fausse mise à jour de Firefox ===
-
-https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 == Onglets ==
 
