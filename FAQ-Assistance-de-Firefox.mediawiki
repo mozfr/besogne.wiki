@@ -206,6 +206,28 @@ Suggestion : https://support.mozilla.org/fr/kb/mettre-jour-firefox-derniere-ver
 
 lien court : http://mzl.la/152VFwM
 
+== Firefox Lockwise ==
+
+=== Commencer avec Lockwise ===
+
+Suggestion : https://support.mozilla.org/fr/kb/commencer-avec-firefox-lockwise
+
+lien court : 
+
+=== Ajouter un identifiant à Lockwise ===
+
+Suggestion : https://support.mozilla.org/fr/kb/ajouter-identifiant-firefox-lockwise-ordinateur
+
+lien court : 
+
+=== Modifier un identifiant à Lockwise ===
+
+Suggestion : https://support.mozilla.org/fr/kb/modifier-supprimer-identifiant-firefox-lockwise-ordinateur
+
+lien court : 
+
+
+
 === Fausse mise à jour de Firefox ===
 
 https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
