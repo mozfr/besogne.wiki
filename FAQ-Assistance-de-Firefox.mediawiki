@@ -12,11 +12,17 @@ lien court : http://mzl.la/1xKrE7R
 
 == Performances ==
 
-=== Firefox est lent ou plante à répétition ===
+=== Firefox est lent ===
 
 Suggestion : https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
 
 lien court : http://mzl.la/1SGjNOX
+
+=== Firefox plante ===
+
+Éviter les plantages – trucs et astuces https://support.mozilla.org/fr/kb/eviter-plantages-trucs-astuces
+
+Si Firefox plante et cela ne vous dérange pas de faire un petit travail de détective, jetez un œil à l'article Firefox plante – résoudre, prévenir et obtenir de l'aide https://support.mozilla.org/fr/kb/firefox-plante-resoudre-prevenir-obtenir-aide
 
 === Firefox consomme trop de mémoire ===
 
@@ -420,3 +426,9 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 === Problème sous Android ===
 
 Suggestion : https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
+
+== Autres ressources ==
+
+===SUMO===
+
+[https://support.mozilla.org/en-US/kb/army-of-awesome-common-replies Army of Awesome Common Replies – Contributors Help]
