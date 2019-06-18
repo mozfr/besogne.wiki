@@ -216,6 +216,10 @@ lien court : http://mzl.la/152VFwM
 
 https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
+=== Bloquer ou autoriser la lecture automatique 
+
+https://support.mozilla.org/fr/kb/autoriser-bloquer-lecture-automatique-medias
+
 
 
 
