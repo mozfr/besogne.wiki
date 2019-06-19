@@ -14,6 +14,28 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Mots-clés : MozFR, Contribuer
 * Les slides : https://docs.google.com/presentation/d/1TpnTd_dFQTzxnB8O7MnSwm0ilYrorWQsrg2qd_HWKSo/edit?usp=sharing 
 
+
+=== Common Voice / DeepSpeech ===
+
+==== Common Voice – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
+
+
+=== Reality : AR - VR - XR ===
+
+==== La réalité mixte – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
+
+==== Créer votre expérience de réalite virtuelle avec drupal – 16 février 2019 ====
+* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], drupalcamp 2019 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal] sous licence CC-NC-SA
+
+
 === Mozilla ===
 
 ==== Contribuer à Mozilla avec ou sans connaissance technique – 3 juin 2017 ====
@@ -67,6 +89,11 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 
 === Firefox ===
 
+==== Support Firefox - octobre 2018 ====
+* Évènement : [http://xxx Root66, Paris], octobre 2018 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/utiliser-le-support-firefox-sumo Utiliser le SUpport Firefox] sous licence CC-NC-SA
+  
 ==== Firefox comme navigateur alternatif – 21 janvier 2018 ====
 * Évènement : [https://www.geekfaeries.fr/ Geek Faëries on the Web], 21 janvier 2018 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
@@ -82,32 +109,15 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/realiser-des-tests-avec-firefox-nightly-et-drupal Réaliser des tests avec Firefox Nightly et Drupal] sous licence CC-NC-SA
 
-=== Common Voice / DeepSpeech ===
-
-==== Common Voice – 9 juin 2019 ====
-* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
-
- 
-
-
-=== Reality : AR - VR - XR ===
-
-==== La réalité mixte – 9 juin 2019 ====
-* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
-
-==== Créer votre expérience de réalite virtuelle avec drupal – 16 février 2019 ====
-* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], drupalcamp 2019 — Paris
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal] sous licence CC-NC-SA
-
-=== Support Mozilla ===
-  
 
 === WebExtensions ===
+
+==== Utliliser et ameliorer firefox avec les webExtensions – 2 octobre 2018 ====
+* Évènement : [http://cookie.paris/ Root66], 2 octobre 2018 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/utiliser-et-ameliorer-firefox-avec-les-webextensions Utiliser et ameliorer avec les WebExtensions] sous licence CC-NC-SA
+
+
 
 ==== Les écrans animés dans les navigateurs – 9 décembre 2017 ====
 * Évènement : [http://cookie.paris/ Cookie demoparty], 9 décembre 2017 — Paris
