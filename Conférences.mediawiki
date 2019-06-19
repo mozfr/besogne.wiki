@@ -82,6 +82,25 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/realiser-des-tests-avec-firefox-nightly-et-drupal Réaliser des tests avec Firefox Nightly et Drupal] sous licence CC-NC-SA
 
+=== Common Voice / DeepSpeech ===
+
+==== Common Voice – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
+
+ 
+
+
+=== Reality : AR - VR - XR ===
+
+==== La réalité mixte – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
+
+ 
+
 === WebExtensions ===
 
 ==== Les écrans animés dans les navigateurs – 9 décembre 2017 ====
