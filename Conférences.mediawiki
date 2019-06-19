@@ -99,7 +99,13 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
 
- 
+==== Créer votre expérience de réalite virtuelle avec drupal – 16 février 2019 ====
+* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], drupalcamp 2019 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal] sous licence CC-NC-SA
+
+=== Support Mozilla ===
+  
 
 === WebExtensions ===
 
