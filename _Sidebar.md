@@ -1,4 +1,5 @@
-[[/images/mozfr_128.jpg]]
+`<>
+`[[/images/mozfr_128.jpg]]
 
 **:blue_book: Introduction :blue_book:**
 * [Accueil](Home)
