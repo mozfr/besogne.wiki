@@ -431,6 +431,12 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 
 Suggestion : https://support.mozilla.org/fr/products/mobile/basic-browsing-firefox-android
 
+=== Firefox Preview ===
+
+Il s'agit d'un produit à un stade précoce de développement. C'est le bon moment pour faire connaitre vos retours d'expérience.
+La boite des nouveautés du Google Play vous donne des liens.
+\[capture de la page nouveautés de Fenix sur le Play Store avec mail et lien GitHub https://mozinet-drive.mycozy.cloud/public?sharecode=xuDRlXMXciFH ]
+
 == Autres ressources ==
 
 ===SUMO===
