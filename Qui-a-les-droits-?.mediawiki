@@ -19,13 +19,6 @@ Pour obtenir un compte, demandez à l'une des personnes suivantes :
 * PascalC
 * Kaze
 
-== Bonjour Mozilla ==
-* Gestion du blog, des utilisateurs, etc.
-** Pandark
-** PascalC
-* Gestion du nom de domaine, du serveur, du mail, etc.
-** Vivien
-
 == piwik.mozfr.org ==
 Pour obtenir un compte, demandez à l’une des personnes suivantes :
 * tchevalier
