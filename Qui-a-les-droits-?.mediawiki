@@ -11,7 +11,7 @@ Besoin d'un compte sur un des blogs de MozFr pour y publier un billet ? des droi
 ; Personnes pouvant ajouter des gens à la liste précédente
 : https://github.com/organizations/mozfr/teams/178389
 
-== Les blogs (communication, technique et French Mozilla) ==
+== Les blogs (communication, technique et Mozilla et la vie publique) ==
 Pour obtenir un compte, demandez à l'une des personnes suivantes :
 * Pandark
 * Jeremie
