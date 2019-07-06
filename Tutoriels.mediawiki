@@ -16,6 +16,3 @@ Quelques marque-pages pour des tutoriels en français sur les technos web…
 * http://www.alsacreations.com/tutoriels/
 * http://www.pompage.net/articles_par_theme
 * https://p2pu.org/en/schools/school-of-webcraft/ (en anglais ou espagnol)
-
-[[Catégorie:Techno]]
-[[Catégorie:Devops]]
