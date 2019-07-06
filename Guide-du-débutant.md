@@ -126,7 +126,7 @@
     Si vous avez des talents de graphiste, n’hésite pas à nous les faire
     partager en proposant des illustrations pour embellir nos articles et nos
     supports.<br>
-    <h3>7.3. Je publie sur les réseaux sociaux de MozFr</h3>
+    <h3>7.3. Je publie sur les réseaux sociaux de Mozilla fr</h3>
     <p>Bien sûr vous pouvez (devez ! :p ) partager les articles et messages des
       comptes communautaires sur vos propres réseaux, mais vous pouvez aussi
       participer à la publication des messages et contenus sur nos réseaux
