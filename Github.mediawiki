@@ -75,10 +75,8 @@ Voilà, nous avons maintenant une configuration locale pour proposer des patchs.
 
 [[Fichier:poulericouestbutton.png]]
 
-=== Pour aller plus loin... ===
+=== Pour aller plus loin ===
 * [http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/fr/ Un gros tutoriel en français]
 
-=== Pour aller moins loin...===
-* [[Github_pour_les_nuls|Github pour les nuls, vachement plus facile !]]
-
-[[Catégorie:Devops]]
+=== Pour aller moins loin ===
+* [https://github.com/mozfr/besogne/wiki/Github-pour-les-nuls Github pour les nuls, vachement plus facile !]
