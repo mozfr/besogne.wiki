@@ -10,4 +10,4 @@
 * https://bugzilla.mozilla.org/
 
 
-Référent : [[User:Pascalc]]
+Référent : Pascalc
