@@ -19,7 +19,7 @@ Passons tout de suite à une présentation rapide des groupes de travail…
 ### Traduction
 Vous saurez tout ou presque en [suivant ce lien](Traduction).
 
-Référent : __[Goofy](https://twitter.com/goofy_fr)__
+Référent : __[Goofy](https://framapiaf.org/@goofy)__
 
 ### Développement
 * Extensions et applications Mozilla
