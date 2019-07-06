@@ -9,5 +9,5 @@
 * http://www.joshmatthews.net/bugsahoy/
 * https://bugzilla.mozilla.org/
 
-
+<br>
 Référent : Pascalc
