@@ -2,12 +2,9 @@
 
 ## Quelques pages à voir
 * [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
-* Un [agenda qui liste les événements ponctuels ou récurrents](Actualit%C3%A9s)
 * Un [lexique de termes techniques ou spécifiques à Mozilla](Lexique)
-* Les [questions fréquentes](Questions-fr%C3%A9quentes)
 * Les [conférences](Conférences) réalisées par les contributeurs
 * La [liste des tâches à faire](https://github.com/mozfr/besogne/issues)
-* Un [pad qui liste la plupart des pads](https://etherpad.mozilla.org/mozfr-lepaddespads)
 
 ## Groupes de travail
 Chaque groupe de travail de la communauté Mozilla francophone a sa page sur le wiki :
@@ -16,7 +13,6 @@ Chaque groupe de travail de la communauté Mozilla francophone a sa page sur le 
 * __[Devops](Devops)__
 * __[Assistance](Assistance)__
 * __[Techno](Techno)__
-* __[Webmaker](Webmaker)__
 
 Passons tout de suite à une présentation rapide des groupes de travail…
 
@@ -34,9 +30,9 @@ Référent : __[Goofy](https://twitter.com/goofy_fr)__
 
 Référent : __Pascalc__
 
-### Assistance / Support
+### Assistance (_support_)
 * [Forums Geckozone](http://forums.mozfr.org)
-* [SUMO](http://support.mozilla.org), assistance de Mozilla pour Firefox, Thunderbird… 
+* [SUMO](http://support.mozilla.org), assistance officielle de Mozilla 
 * Réseaux sociaux (voir Communication)
 
 [Plus d'informations](Assistance)
@@ -56,20 +52,10 @@ Objectifs du [groupe](Communication) :
 * Trouver des représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
-* [Twitter](https://twitter.com/mozilla_fr), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), etc.
+* [Twitter](https://twitter.com/mozilla_fr), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
-Référent : __[Mozinet](https://twitter.com/Mozinet)__
-
-### Webmaker
-
-[Webmaker / Mozilla Learning – Liste des ateliers avec fiches descriptives sur la mise en place](https://github.com/WebmakerFR/)
-* Protection de la vie privée en ligne
-* Initiation à la programmation de site web avec HTML et CSS
-
-Référents : [My Lê](https://twitter.com/l_myle_l), Arroway, [ksad](https://twitter.com/ksadorf), [Yann Sionneau](https://twitter.com/yannsionneau).
-
-Site : [http://webmaker.org](webmaker.org)
+Référent : Mozinet sur __[Twitter](https://twitter.com/Mozinet)__ et sur __[Mastodon](https://mamot.fr/@Mozinet)__
 
 ### Autres activités
 Les cinq groupes de travail ci-dessus constituent le cœur d’activité de Mozilla francophone, mais ses membres ont aussi l’occasion de mener des projets plus personnels ou ponctuels. Les moyens de mozfr.org (site web, liste de diffusion…) seront mis à la disposition des projets qui les demandent !
