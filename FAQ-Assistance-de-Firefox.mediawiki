@@ -429,6 +429,10 @@ Ce détecteur est extrêmement important, car il évite qu’en changeant de poi
 
 Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service.enabled</tt> à <tt>false</tt>
 
+=== Corriger la disparition des mots de passe causé par le logiciel AVG security ===
+
+Suggestion : https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
+
 == Android ==
 
 === Problème sous Android ===
