@@ -40,4 +40,4 @@ Certains termes utilisés dans le domaine des logiciels et par la communauté Mo
 * localisation (ou l10n) à la place de traduction ;
 * chaîne (de caractères), ou en anglais *string*, à la place de segment (de texte) ;
 * locale, en anglais et en français, à la place de langue.
-* [l10n-drivers](https://wiki.mozilla.org/L10n:Mozilla_Team), désigne l’équipe d’employés qui coordonnent les efforts de traduction dans toutes les langues.
+* [l10n-drivers](https://wiki.mozilla.org/L10n:Mozilla_Team), désigne l’équipe d’employé·e·s qui coordonnent les efforts de traduction dans toutes les langues.
