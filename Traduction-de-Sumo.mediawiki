@@ -40,6 +40,6 @@ Vous pouvez aussi demander sur le canal IRC/groupe Telegram une relecture pour u
 
 ==Discussions IRC/Telegram==
 
-Telegram permet de garder l'historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter si des personnes sont connectées si tu as une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
+Telegram permet de garder l'historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
 
 N'hésitez pas à y poster, vous présenter ou y poser des questions qui vous semblent « bêtes ». Ça ne fait pas longtemps qu'on l'a créé, donc seulement les plus motivé·e·s en ce moment sont dans le groupe.
