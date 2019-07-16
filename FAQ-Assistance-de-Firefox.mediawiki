@@ -433,6 +433,10 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 
 Suggestion : https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
 
+=== erreurs de glisser-déposer ===
+
+L’exécution de Windows en tant qu’administrateur avec le processus de lancement activé entraîne des erreurs de glisser-déposer – Comment réparer https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
+
 == Android ==
 
 === Problème sous Android ===
