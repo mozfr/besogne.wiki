@@ -415,7 +415,7 @@ lien court : http://mzl.la/20jwSoU
 
 En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
-Plus d’explications : https://mozillazine-fr.org/chasse-aux-trolls-firefox-est-un-panda-roux/
+Plus d’explications : https://blog.mozfr.org/post/2019/06/Firefox-panda-roux-renard
 
 === Où est passé le flux RSS ? ===
 
