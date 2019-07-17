@@ -8,7 +8,13 @@ __TOC__
 
 Suggestion : https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
-lien court : http://mzl.la/1xKrE7R
+lien court : http://mzl.la/1xKrE7R
+
+=== Réinitialiser Firefox ===
+
+Réinitialiser Firefox – restaurer les modules et les paramètres https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
+
+lien court : http://mzl.la/1SGjNOX
 
 == Performances ==
 
