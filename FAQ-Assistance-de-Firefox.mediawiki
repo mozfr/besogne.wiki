@@ -340,7 +340,7 @@ Suggestion : https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregi
 
 Problème de téléchargement depuis ''Google Drive'' dans sa version en ligne, systématiquement une page blanche sous Firefox. Le problème advient si vous avez plusieurs comptes Google ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, ils ne fonctionnent pas sur les autres.
 
-Suggestion : vous pouvez utiliser les onglets contextuels (''containers'') https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
+Suggestion : vous pouvez utiliser les onglets contextuels (''containers'') https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/ https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
 
 == Interface ==
 
@@ -427,7 +427,7 @@ Plus d’explications : https://blog.mozfr.org/post/2019/06/Firefox-panda-roux-
 
 Suggestion : https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
 
-La fonctionnalité a été enlevé de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/awesome-rss/ ou https://addons.mozilla.org/fr/firefox/addon/livemarks/
+La fonctionnalité a été enlevé de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/livemarks/
 
 === Comment stopper ''detectportal.firefox.com'' ===
 
