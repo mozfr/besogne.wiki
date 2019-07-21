@@ -94,7 +94,8 @@ lien court :
 
 == Sécurité ==
 
-=== J’ai le message suivant : « Votre connexion n’est pas sécurisée » // Your connection is not secure ===
+
+=== J’ai le message suivant : "risque probable de sécurité" ou "Votre connexion n’est pas sécurisée" // Your connection is not secure ===
 
 Suggestion : https://support.mozilla.org/fr/kb/que-signifie-votre-connexion-nest-pas-securisee
 
@@ -111,6 +112,10 @@ lien court : http://mzl.la/1BAQm8b
 Suggestion : https://support.mozilla.org/fr/kb/message-erreur-connexion-pas-certifiee
 
 lien court : http://mzl.la/17gSUcw
+
+=== Échec de la connexion sécurisée ou Connexion bloquée : problème de sécurité potentiel 
+
+Suggestion : https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
 
 === Connexion non sécurisée ===
 
@@ -146,7 +151,11 @@ lien court :
 
 === J'ai des problèmes avec mon compte Firefox ===
 
-https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
+Suggestion : https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
+
+=== Sécurisez votre compte Firefox (double authentification) ou 2FA ===
+
+Suggestion : https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-deux-etapes
 
 == Affichage ==
 
@@ -366,6 +375,14 @@ lien court : http://mzl.la/1Sdozli
 Suggestion : https://support.mozilla.org/fr/kb/utiliser-interface-firefox-autres-langues
 
 lien court : http://mzl.la/1FMnJt0
+
+=== Créer un raccourci bureau ===
+
+Suggestion : https://support.mozilla.org/fr/kb/creer-raccourci-bureau-site
+
+=== Glisser-coller / Drap and drop -> entre Firefox et windows ===
+
+Suggestion : https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
 
 == Impression ==
 
