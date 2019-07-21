@@ -444,7 +444,7 @@ Plus d’explications : https://blog.mozfr.org/post/2019/06/Firefox-panda-roux-
 
 Suggestion : https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
 
-La fonctionnalité a été enlevé de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/livemarks/
+La fonctionnalité a été enlevée de Firefox. Il est possible d’installer une extension https://addons.mozilla.org/fr/firefox/addon/livemarks/
 
 === Comment stopper ''detectportal.firefox.com'' ===
 
