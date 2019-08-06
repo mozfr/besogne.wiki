@@ -1,4 +1,4 @@
-Bienvenue dans l'équipe de la traduction en français de l'[https://support.mozilla.org/fr/ assistance officielle de Mozilla], SUMO !
+Bienvenue dans l’équipe de la traduction en français de l’[https://support.mozilla.org/fr/ assistance officielle de Mozilla], SUMO !
 
 Pour participer, il vous suffit de vous [https://support.mozilla.org/fr/users/auth créer un compte] et de choisir un article à traduire ou à mettre à jour, et de commencer à contribuer.
 
@@ -6,40 +6,40 @@ Cependant, voici quelques conseils et pistes de lecture qui devraient vous facil
 
 ==Ressources==
 
-Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mozilla Traduire l’aide de Mozilla] qui vous explique comment commencer, le fonctionnement de SUMO, comment bien choisir son article et utiliser l'interface de traduction. Vous y trouverez aussi des ressources supplémentaires pour réaliser une bonne traduction.
+Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mozilla Traduire l’aide de Mozilla] qui vous explique comment commencer, le fonctionnement de SUMO, comment bien choisir son article et utiliser l’interface de traduction. Vous y trouverez aussi des ressources supplémentaires pour réaliser une bonne traduction.
 
-==Discuter avec les autres membres de l'équipe de traduction==
+==Discuter avec les autres membres de l’équipe de traduction==
 
-Nous avons des canaux de discussion pour la localisation de SUMO : un miroir en notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr'' que vous pouvez rejoindre avec [https://t.me/joinchat/A7h94Q_P6nPnmNS-HDXKMw ce lien d'invitation].
+Nous avons des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr'' que vous pouvez rejoindre avec [https://t.me/joinchat/A7h94Q_P6nPnmNS-HDXKMw ce lien d’invitation].
 
-N'hésite pas à poser des questions. Il n'y en pas de bêtes.
+N’hésite pas à poser des questions. Il n’y en pas de bêtes.
 
-N’ayez pas peur de faire des bourdes. Nous avons un processus de relecture pour nous assurer de ne pas publier des choses qui n'atteindraient pas nos standards de langue ou de contenu.
+N’ayez pas peur de faire des bourdes. Nous avons un processus de relecture pour nous assurer de ne pas publier des choses qui n’atteindraient pas nos standards de langue ou de contenu.
 
 ==Choisir un article à traduire==
 
-Nous ne nous répartissons pas les tâches. Chacun choisit ses articles selon son temps et ses préférences. Certains ont plus de temps et traduisent pas mal. D'autres font plus de relecture.
+Nous ne nous répartissons pas les tâches. Chacun choisit ses articles selon son temps et ses préférences. Certains ont plus de temps et traduisent pas mal. D’autres font plus de relecture.
 
-Dans le [https://support.mozilla.org/fr/localization tableau de bord], tu vois les articles qui font le plus de vues. Ce n'est pas forcément le bon critère. Certains sujets nouveaux n'ont évidemment pas de vue. Les sujets vraiment prioritaires sont ceux qui sont liés dans l'interface des logiciels et de Firefox en particulier.
+Dans le [https://support.mozilla.org/fr/localization tableau de bord], tu vois les articles qui font le plus de vues. Ce n’est pas forcément le bon critère. Certains sujets nouveaux n’ont évidemment pas de vue. Les sujets vraiment prioritaires sont ceux qui sont liés dans l’interface des logiciels et de Firefox en particulier.
 
 Dans le [https://discourse.mozilla.org/c/sumo forum des contributeurs], les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox (toutes les 6 à 8 semaines)]. Par exemple, [https://discourse.mozilla.org/t/firefox-68-and-firefox-ios-18-articles-july-9th/41878 pour Firefox 68] qui vient de sortir.
 
-Dans la liste qui figure dans le tableau de bord, vous pourriez commencer par un article à l'icône de losange jaune « À mettre à jour » pour apprendre en douceur et vous inspirer de traductions déjà validées.
+Dans la liste qui figure dans le tableau de bord, vous pourriez commencer par un article à l’icône de losange jaune « À mettre à jour » pour apprendre en douceur et vous inspirer de traductions déjà validées.
 
 Bien sûr, vous pouvez aussi vouloir être téméraire et vous lancer dans un article à triangle rouge « Traduction nécessaire ».
 
-En haut du tableau de bord, un menu vous permet de filtrer le contenu par produit. Certains produits ne sont pas prioritaires ou ne sont pas disponibles dans l'espace francophones. Au moindre doute, demandez sur notre canal communautaire francophone.
+En haut du tableau de bord, un menu vous permet de filtrer le contenu par produit. Certains produits ne sont pas prioritaires ou ne sont pas disponibles dans l’espace francophone. Au moindre doute, demandez sur notre canal communautaire francophone.
 
 Vous pouvez vous abonner à diverses pages et sortes pages de SUMO (bouton sous la liste des produits). Ainsi, vous pouvez vous abonner aux révisions prêtes pour la localisation. Vous pouvez aussi cocher la case pour suivre les modifications, dans chaque article auquel vous participez.
 
 ==Relecture==
 
-Si vous traduisez un article qui contient une date butoir (comme la date de sortie du logiciel), il serait bien de l'indiquer dans le résumé de mise à jour. Les relecteurs et relectrices peuvent ainsi prioriser leur travail selon le temps qu'ils ont.
+Si vous traduisez un article qui contient une date butoir (comme la date de sortie du logiciel), il serait bien de l’indiquer dans le résumé de mise à jour. Les relecteurs et relectrices peuvent ainsi prioriser leur travail selon le temps qu’ils ont.
 
 Vous pouvez aussi demander sur le canal IRC/groupe Telegram une relecture pour un article urgent ou que vous trouvez important.
 
 ==Discussions IRC/Telegram==
 
-Telegram permet de garder l'historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
+Telegram permet de garder l’historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
 
-N'hésitez pas à y poster, vous présenter ou y poser des questions qui vous semblent « bêtes ». Ça ne fait pas longtemps qu'on l'a créé, donc seulement les plus motivé·e·s en ce moment sont dans le groupe.
+N’hésitez pas à y poster, vous présenter ou y poser des questions qui vous semblent « bêtes ». Ça ne fait pas longtemps qu’on l’a créé, donc seulement les plus motivé·e·s en ce moment sont dans le groupe.
