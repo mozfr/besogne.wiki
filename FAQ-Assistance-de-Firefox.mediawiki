@@ -370,6 +370,10 @@ Suggestion : https://support.mozilla.org/fr/kb/parametres-demarrage-page-accuei
 
 lien court : http://mzl.la/1Sdozli
 
+=== Programme d'extensions recommandées ===
+
+https://support.mozilla.org/fr/kb/programme-extensions-recommandees
+
 === Mon navigateur ne parle plus français ===
 
 Suggestion : https://support.mozilla.org/fr/kb/utiliser-interface-firefox-autres-langues
