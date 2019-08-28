@@ -88,7 +88,9 @@ lien court :
 
 Allez dans l’onglet des nouveaux onglets Préférences et décochez la case ''Show Sponsored Stories''  capture d’écran : https://twitter.com/MkllSUMO/status/994220320545492993
 
-https://pbs.twimg.com/media/DcwuG8uX0AEA410.jpg: large
+
+Those who do not want to see Sponsored Stories in Firefox 60.0+ (USA only) can disable them in two clicks - and if they already had Recommended by Pocket unchecked, they would not see them at all.
+Click the cog on the new tab page >> Uncheck Show Sponsored Stories >> Done.
 
 lien court :
 
