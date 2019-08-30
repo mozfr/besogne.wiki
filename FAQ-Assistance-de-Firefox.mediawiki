@@ -88,9 +88,8 @@ lien court :
 
 Allez dans l’onglet des nouveaux onglets Préférences et décochez la case ''Show Sponsored Stories''  capture d’écran : https://twitter.com/MkllSUMO/status/994220320545492993
 
-
-Those who do not want to see Sponsored Stories in Firefox 60.0+ (USA only) can disable them in two clicks - and if they already had Recommended by Pocket unchecked, they would not see them at all.
-Click the cog on the new tab page >> Uncheck Show Sponsored Stories >> Done.
+<blockquote>Those who do not want to see Sponsored Stories in Firefox 60.0+ (USA only) can disable them in two clicks - and if they already had Recommended by Pocket unchecked, they would not see them at all.
+Click the cog on the new tab page >> Uncheck Show Sponsored Stories >> Done.</blockquote>
 
 lien court :
 
@@ -115,21 +114,21 @@ https://support.mozilla.org/fr/kb/message-erreur-connexion-pas-certifiee
 
 lien court : http://mzl.la/17gSUcw
 
-=== Échec de la connexion sécurisée ou Connexion bloquée : problème de sécurité potentiel 
+=== Échec de la connexion sécurisée ou Connexion bloquée : problème de sécurité potentiel ===
 
-Suggestion : https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
+https://support.mozilla.org/fr/kb/que-faire-devant-erreur-echec-connexion-securisee
 
 === Connexion non sécurisée ===
 
 https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises
 
-=== Anvitirus ou Malware ou sec-error-unknown-issuer  ===
+=== Anvitirus, malware ou sec-error-unknown-issuer  ===
 
 https://support.mozilla.org/fr/kb/que-faire-erreur-sec_error_unknown_issuer-sites-securises
 
 === Avoir un site en ligne en https et le même en local en http ===
 
-browser.cache.check_doc_frequency à 1
+Passer <code>browser.cache.check_doc_frequency</code> à 1
 
 === Malware/logiciel malveillant ===
 
@@ -153,11 +152,11 @@ lien court :
 
 === J'ai des problèmes avec mon compte Firefox ===
 
-Suggestion : https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
+https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
 
 === Sécurisez votre compte Firefox (double authentification) ou 2FA ===
 
-Suggestion : https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-deux-etapes
+https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-deux-etapes
 
 == Affichage ==
 
@@ -181,7 +180,7 @@ lien court : http://mzl.la/1xKsEca
 
 === Les vidéos se relancent toute seule ===
 
-il semble qu’il y a un bug mais en attendant il y a une extension https://addons.mozilla.org/en-US/firefox/addon/disable-autoplay/
+Il semble qu’il y ait un bogue, mais en attendant il y a une extension https://addons.mozilla.org/en-US/firefox/addon/disable-autoplay/
 
 === Mes vidéos ne s’affichent plus ===
 
@@ -199,7 +198,7 @@ lien court : http://mzl.la/1zLUDHu
 
 Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
-=== Activer le 4 K ou HD pour YouTube ===
+=== Activer le 4K ou HD pour YouTube ===
 
 https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
 
@@ -237,26 +236,23 @@ https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 https://support.mozilla.org/fr/kb/autoriser-bloquer-lecture-automatique-medias
 
-
-
-
 == Firefox Lockwise ==
 
 === Commencer avec Lockwise ===
 
-Suggestion : https://support.mozilla.org/fr/kb/commencer-avec-firefox-lockwise
+https://support.mozilla.org/fr/kb/commencer-avec-firefox-lockwise
 
 lien court : 
 
 === Ajouter un identifiant à Lockwise ===
 
-Suggestion : https://support.mozilla.org/fr/kb/ajouter-identifiant-firefox-lockwise-ordinateur
+https://support.mozilla.org/fr/kb/ajouter-identifiant-firefox-lockwise-ordinateur
 
 lien court : 
 
 === Modifier un identifiant à Lockwise ===
 
-Suggestion : https://support.mozilla.org/fr/kb/modifier-supprimer-identifiant-firefox-lockwise-ordinateur
+https://support.mozilla.org/fr/kb/modifier-supprimer-identifiant-firefox-lockwise-ordinateur
 
 lien court : 
 
@@ -291,7 +287,7 @@ lien court : http://mzl.la/1Uuh6Bv
 
 === Remplaçant de l’extension Faviconize Tab ===
 
-Fonctionnalité disponible dans Firefox appelé : Tab Pinning
+Fonctionnalité disponible dans Firefox appelée ''Épingler les onglets'' ou ''Tab Pinning''
 
 https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
 
@@ -331,15 +327,15 @@ lien court : http://mzl.la/1BAQuVo
 
 === Récupérer les données importantes (Old Firefox Data) ===
 
-Suggestion : https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
+https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
 === Importer les favoris de chrome vers Firefox ===
 
-Suggestion : https://support.mozilla.org/fr/kb/importer-favoris-chrome
+https://support.mozilla.org/fr/kb/importer-favoris-chrome
 
 === Le champ description a disparu des marque-pages ===
 
-Le champ a été supprimé car il s’agit d’un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
+Le champ a été supprimé, car il s’agit d’un code ancien et difficile à maintenir. Nous travaillons actuellement sur sa base de code pour la rendre plus moderne et plus efficace. En attendant, il y a une extension pour retrouver ce champ https://addons.mozilla.org/fr/firefox/addon/bookmark-notes/
 
 == Téléchargement ==
 
@@ -364,7 +360,7 @@ lien court : http://mzl.la/172YwXE
 
 === Définir sa page d’accueil ===
 
-Suggestion : https://support.mozilla.org/fr/kb/comment-definir-page-accueil
+https://support.mozilla.org/fr/kb/comment-definir-page-accueil
 
 === Modifier sa page d’accueil ===
 
@@ -372,9 +368,11 @@ https://support.mozilla.org/fr/kb/parametres-demarrage-page-accueil-telechargeme
 
 lien court : http://mzl.la/1Sdozli
 
-=== Programme d'extensions recommandées ===
+=== Programme d’extensions recommandées ===
 
 https://support.mozilla.org/fr/kb/programme-extensions-recommandees
+
+Voir aussi : https://support.mozilla.org/fr/kb/recommandations-de-firefox
 
 === Mon navigateur ne parle plus français ===
 
@@ -384,11 +382,11 @@ lien court : http://mzl.la/1FMnJt0
 
 === Créer un raccourci bureau ===
 
-Suggestion : https://support.mozilla.org/fr/kb/creer-raccourci-bureau-site
+https://support.mozilla.org/fr/kb/creer-raccourci-bureau-site
 
 === Glisser-coller / Drap and drop -> entre Firefox et windows ===
 
-Suggestion : https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
+https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
 
 == Impression ==
 
@@ -460,7 +458,7 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 
 === Corriger la disparition des mots de passe causé par le logiciel AVG security ===
 
-Suggestion : https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
+https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
 
 === Erreurs de glisser-déposer ===
 
