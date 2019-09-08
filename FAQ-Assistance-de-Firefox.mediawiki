@@ -80,7 +80,7 @@ https://support.mozilla.org/fr/products/firefox/protect-your-privacy
 
 === Blocage du contenu ===
 
-https://support.mozilla.org/fr/kb/blocage-de-contenu-protection-contre-le-pistage
+https://support.mozilla.org/fr/kb/blocage-de-contenu
 
 lien court :
 
