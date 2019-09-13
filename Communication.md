@@ -10,7 +10,7 @@ La communication communautaire est diverse et offre des **opportunités de contr
 <li><a href="#nos-canaux-de-communication-communautaire">Nos canaux de communication communautaire</a></li>
 <li><a href="#quelques-propositions-de-contributions">Quelques propositions de contributions</a></li>
 <li><a href="#notre-organisation">Notre organisation</a></li>
-<li><a href="#l%C3%A9quipe">L'équipe</a></li>
+<li><a href="#l%C3%A9quipe">L’équipe</a></li>
 </ul>
 <br />
 
@@ -54,7 +54,7 @@ Si vous voulez en ajouter d’autres, venez nous en parler.
 
 ##### Édité par Mozilla
 
-_avec participation communuataire_
+_avec participation communautaire_
 
 * [Twitter @Firefox_fr](https://twitter.com/firefox_FR "Firefox en français (@firefox_FR) sur Twitter")
 
