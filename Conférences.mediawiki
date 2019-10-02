@@ -8,10 +8,20 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * [https://assets.mozillalabs.com/Communications/Presentations/ Modèle en HTML et PPT fournis par Mozilla]
 * [https://github.com/lissyx/mozbeamer Modèle Beamer créé par Lissyx]
 
-=== C'est quoi la communauté francophone et comment y contribuer ? ===
-* Évènement : Apéro "petits nouveaux" du 12 mars 2014
+=== Mozilla, la communauté francophone et comment y contribuer ? ===
+
+====Mozilla vu depuis la communauté Mozilla francophone – 27 oct. 2019====
+
+* Évènement : 27 oct. 2019
+* Conférencier : [https://mozillians.org/u/Mozinet/ Mozinet]
+* Mots-clés : Mozilla, organisation, communauté, contributions, Firefox, mobile, Common Voice
+* Supports de présentation : [https://bit.ly/mozillamag] sous licence CC BY-SA 4.0+
+
+====Bienvenus chez MozFR – 2014====
+
+* Évènement : Apéro “petits nouveaux” du 12 mars 2014
 * Conférencière : Clarista
-* Mots-clés : MozFR, Contribuer
+* Mots-clés : MozFR, contribuer
 * Les slides : https://docs.google.com/presentation/d/1TpnTd_dFQTzxnB8O7MnSwm0ilYrorWQsrg2qd_HWKSo/edit?usp=sharing 
 
 
@@ -23,30 +33,30 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
 
 
-=== Reality : AR - VR - XR ===
+=== Reality : AR – VR – XR ===
 
 ==== La réalité mixte – 9 juin 2019 ====
-* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Évènement : [https://www.geekfaeries.fr/ GeekFaëries, Selles-sur-Cher], geek GeekFaëries 2019 — Selles-sur-Cher
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
 
-==== Créer votre expérience de réalite virtuelle avec drupal – 16 février 2019 ====
-* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], drupalcamp 2019 — Paris
+==== Créer votre expérience de réalité virtuelle avec Drupal – 16 février 2019 ====
+* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], Drupalcamp 2019 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal Créer votre expérience de réalité virtuelle avec Drupal] sous licence CC-NC-SA
 
-==== La réalité à l'assaut du web – 5 juillet 2018 ====
-* Évènement : [https://2018.rmll.info RMLL 2018, Strasbourg], RMLL 2018 - Strasbourg
+==== La réalité à l’assaut du Web – 5 juillet 2018 ====
+* Évènement : [https://2018.rmll.info RMLL 2018, Strasbourg], RMLL 2018 – Strasbourg
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-a-l-assaut-du-web La réalité à l'assaut du web] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-a-l-assaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
 
-==== La réalité à l'assaut du web – 2 juin 2018 ====
-* Évènement : [https://2018.rmll.info Geek faeries 2018, Selles sur cher], Geek faeries 2018 - Selles sur Cher
+==== La réalité à l’assaut du web – 2 juin 2018 ====
+* Évènement : [https://2018.rmll.info Geek Faëries 2018, Selles sur cher], Geek Faëries 2018 – Selles-sur-Cher
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/le-realite-virtuelle-lassaut-du-web La réalité à l'assaut du web] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/le-realite-virtuelle-lassaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
 
 ==== AR / VR / XR dans les navigateurs – 24 avril 2018 ====
-* Évènement : [https://devcon.fr Devcon 2018, Paris], Devcon 2018 - Paris
+* Évènement : [https://devcon.fr Devcon 2018, Paris], Devcon 2018 – Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/ar-vr-xr-dans-les-navigateurs AR / VR / XR dans les navigateurs] sous licence CC-NC-SA
 
@@ -54,7 +64,7 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 === Mozilla ===
 
 ==== Contribuer à Mozilla avec ou sans connaissance technique – 3 juin 2017 ====
-* Évènement : [http://xxx Geek faeries, Selles S/ Cher], 3 juin 2017 — Paris
+* Évènement : [http://xxx Geek Faëries, Selles-sur-Cher], 3 juin 2017 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/contribuer-mozilla-avec-ou-sans-connaissance-technique WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA
 
@@ -83,9 +93,9 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Mots-clés : Mozilla, contribuer
 * [https://docs.google.com/presentation/d/1sGUJ2DYdUzGN2rIQ9c-0M2bCvQdmP1RuJS9Gh3CvHbQ/edit supports de conférence]
 
-==== Contribuer quand on n'est pas technique – avril 2012 ====
+==== Contribuer quand on n’est pas technique – avril 2012 ====
 
-Conférence à destination des personnes souhaitant contribuer à Mozilla mais n'ayant pas de compétences techniques.
+Conférence à destination des personnes souhaitant contribuer à Mozilla mais n’ayant pas de compétences techniques.
 
 * Évènement : Mozilla Sénégal Tour, avril 2012
 * Conférencière : Clarista
@@ -99,22 +109,22 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Présentation par : [https://mozillians.org/u/goofy/ Goofy]
 * Mots-clés : Mozilla, traduction, localisation, révision
 * Support de présentation : [[Média:Traduire_pour_Mozilla.zip]]
-** mode d'emploi : décompresser, puis ouvrir avec le navigateur un des deux fichiers .html. Si vous souhaitez adapter, ouvrez avec un éditeur de texte, c'est seulement une page HTML avec CSS, merci à Paul Rouget pour le modèle réutilisable !
+** mode d’emploi : décompresser, puis ouvrir avec le navigateur un des deux fichiers .html. Si vous souhaitez adapter, ouvrez avec un éditeur de texte, c’est seulement une page HTML avec CSS, merci à Paul Rouget pour le modèle réutilisable !
 * La vidéo est disponible ici : http://mozfr-video.paul.cx/localisation.html
 
 === Firefox ===
 
-==== Support Firefox - octobre 2018 ====
+==== Support Firefox – octobre 2018 ====
 * Évènement : [http://xxx Root66, Paris], octobre 2018 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/utiliser-le-support-firefox-sumo Utiliser le SUpport Firefox] sous licence CC-NC-SA
   
-==== Garder le controle sur sa navigation web - septembre 2018 ====
-* Évènement : [http://xxx UTC, Saint quentin], septembre 2018 — Saint quentin
+==== Garder le contrôle sur sa navigation web – septembre 2018 ====
+* Évènement : [http://xxx UTC, Saint-Quentin], septembre 2018 — Saint-Quentin
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/garder-le-controle-sur-sa-navigation-web Garder le controle sur sa navigation web] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/garder-le-controle-sur-sa-navigation-web Garder le contrôle sur sa navigation web] sous licence CC-NC-SA
 
-==== Firefox comme navigateur alternatif - 6 juillet 2018 ====
+==== Firefox comme navigateur alternatif – 6 juillet 2018 ====
 * Évènement : [https://2018.rmll.info/ RMLL, Strasbourg], RMLL 2018 — Strasbourg
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/firefox-comme-navigateur-alternatif-107682576 Firefox comme navigateur alternatif] sous licence CC-NC-SA
@@ -140,27 +150,27 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 ==== Utiliser et ameliorer firefox avec les webExtensions – 2 octobre 2018 ====
 * Évènement : [http://cookie.paris/ Root66], 2 octobre 2018 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/utiliser-et-ameliorer-firefox-avec-les-webextensions Utiliser et ameliorer avec les WebExtensions] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/utiliser-et-ameliorer-firefox-avec-les-webextensions Utiliser et améliorer avec les WebExtensions] sous licence CC-NC-SA
 
-==== La face cachee des web extensions – 5 juillet 2018 ====
+==== La face cachée des WebExtensions – 5 juillet 2018 ====
 * Évènement : [https://2018.rmll.info/ RMLL], 5 juillet 2018 — Strasbourg
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/la-face-cachee-des-web-extensions Utiliser et ameliorer avec les WebExtensions] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-face-cachee-des-web-extensions Utiliser et améliorer avec les WebExtensions] sous licence CC-NC-SA
 
-==== The hidden side of webExtensions - 29 Juin 2018 ====
-* Évènement : [https://www.passageenseine.fr/ Pas sage en seine, Choisy le roi], 29 juin 2018 — Choisy le roi
+==== The hidden side of webExtensions – 29 juin 2018 ====
+* Évènement : [https://www.passageenseine.fr/ Pas sage en seine, Choisy-le-Roi], 29 juin 2018 — Choisy-le-Roi
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://www.slideshare.net/hellosct1/the-hidden-side-of-webextensions The hidden side of webextensions] sous licence CC-NC-SA
 
 
-==== habillez votre navigateur avec les webExtensions - 3 Juin 2018 ====
-* Évènement : [habillez votre navigateur avec les webExtensions Geek faeries 2018, Selles sur cher], 3 juin 2018 — Selles sur Cher
+==== Habillez votre navigateur avec les WebExtensions – 3 juin 2018 ====
+* Évènement : [habillez votre navigateur avec les WebExtensions Geek Faëries 2018, Selles-sur-Cher], 3 juin 2018 — Selles-sur-Cher
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/habillez-votre-navigateur-avec-les-webextensions habillez votre navigateur avec les webExtensions] sous licence CC-NC-SA
+* Supports de présentation : [https://www.slideshare.net/hellosct1/habillez-votre-navigateur-avec-les-webextensions habillez votre navigateur avec les WebExtensions] sous licence CC-NC-SA
 
 
 ==== Les écrans animés dans les navigateurs – 9 décembre 2017 ====
-* Évènement : [http://cookie.paris/ Cookie demoparty], 9 décembre 2017 — Paris
+* Évènement : [http://cookie.paris/ Cookie Demoparty], 9 décembre 2017 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/les-crans-anims-dans-les-navigateurs Les écrans animés dans les navigateurs] sous licence CC-NC-SA
 
@@ -168,10 +178,10 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Évènement : [http://xxx Hackathon], 17 novembre 2017 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/le-portage-des-webextensions Le portage des WebExtensions] sous licence CC-NC-SA
-==== WebExtensions, c'est maintenant – 11 novembre 2017 ====
+==== WebExtensions, c’est maintenant – 11 novembre 2017 ====
 * Évènement : [http://xxx Alchimie], 11 novembre 2017 — Paris
 * Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://fr.slideshare.net/hellosct1/webextensions-its-now-cest-maintenant WebExtensions – it's now / c'est maintenant] sous licence CC-NC-SA
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/webextensions-its-now-cest-maintenant WebExtensions – it's now / c’est maintenant] sous licence CC-NC-SA
 
 ==== Introduction aux WebExtensions – 16 octobre 2017 ====
 * Évènement : [http://xxx Meetup], 16 octobre 2017 — Paris
@@ -206,7 +216,7 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Supports de présentation : [https://fr.slideshare.net/hellosct1/vie-privee-et-les-outils-mozilla Vie privée et les outils Mozilla] sous licence CC-NC-SA
 
 ==== Vie privée web – 30 octobre 2013 ====
-* Évènement : [[Sni_Burkina_2013|Semaine nationale de l'internet 2013]], 30 octobre 2013 — Ouagadougou
+* Évènement : [[Sni_Burkina_2013|Semaine nationale de l’internet 2013]], 30 octobre 2013 — Ouagadougou
 * Conférencier : Titinto
 * Mots-clés : Lightbeam, Privacy, Adblock Plus, Ghostery
 * [https://github.com/titinto/vie-privee-web Vie privée web] sous licence CC-BY-SA 3.0
@@ -218,7 +228,7 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * [https://github.com/Flaburgan/presentations-mozilla/tree/master/web-et-vie-privee Web et vie privée] sous licence CC-BY-SA 3.0
 
 === Accessibilité – juin 2013 ===
-Mini-conférence (20 min) pour faire découvrir l'accessibilité numérique et inviter chacun à contribuer selon ses compétences.
+Mini-conférence (20 min) pour faire découvrir l’accessibilité numérique et inviter chacun à contribuer selon ses compétences.
 
 * Événement : Meetup Mozfr Paris juin 2013
 * Conférencière : Armony
