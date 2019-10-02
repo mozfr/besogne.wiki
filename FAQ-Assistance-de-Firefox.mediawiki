@@ -12,7 +12,7 @@ lien court : http://mzl.la/1xKrE7R
 
 === Réinitialiser Firefox ===
 
-Réinitialiser Firefox – restaurer les modules et les paramètres https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
+Réparer Firefox – réinitialiser les modules et les paramètres https://support.mozilla.org/fr/kb/reparer-firefox-reinitialiser-modules-parametres
 
 lien court : http://mzl.la/1SGjNOX
 
@@ -20,7 +20,7 @@ lien court : http://mzl.la/1SGjNOX
 
 === Firefox est lent ===
 
-https://support.mozilla.org/fr/kb/reinitialiser-firefox-restaurer-modules-parametres
+Réparer Firefox – réinitialiser les modules et les paramètres https://support.mozilla.org/fr/kb/reparer-firefox-reinitialiser-modules-parametres
 
 lien court : http://mzl.la/1SGjNOX
 
