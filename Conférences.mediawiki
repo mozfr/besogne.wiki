@@ -11,11 +11,15 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 === Mozilla, la communauté francophone et comment y contribuer ? ===
 
 ====Mozilla vu depuis la communauté Mozilla francophone – 27 oct. 2019====
-
 * Évènement : 27 oct. 2019
 * Conférencier : [https://mozillians.org/u/Mozinet/ Mozinet]
 * Mots-clés : Mozilla, organisation, communauté, contributions, Firefox, mobile, Common Voice
 * Supports de présentation : [https://bit.ly/mozillamag] sous licence CC BY-SA 4.0+
+
+==== Contribuer à Mozilla avec ou sans connaissance technique – 3 juin 2017 ====
+* Évènement : [http://xxx Geek Faëries, Selles-sur-Cher], 3 juin 2017 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://fr.slideshare.net/hellosct1/contribuer-mozilla-avec-ou-sans-connaissance-technique WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA
 
 ====Bienvenus chez MozFR – 2014====
 
@@ -24,51 +28,7 @@ Si vous donnez une conférence, merci de l’ajouter sur cette page (la plus ré
 * Mots-clés : MozFR, contribuer
 * Les slides : https://docs.google.com/presentation/d/1TpnTd_dFQTzxnB8O7MnSwm0ilYrorWQsrg2qd_HWKSo/edit?usp=sharing 
 
-
-=== Common Voice / DeepSpeech ===
-
-==== Common Voice – 9 juin 2019 ====
-* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
-
-
-=== Reality : AR – VR – XR ===
-
-==== La réalité mixte – 9 juin 2019 ====
-* Évènement : [https://www.geekfaeries.fr/ GeekFaëries, Selles-sur-Cher], geek GeekFaëries 2019 — Selles-sur-Cher
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
-
-==== Créer votre expérience de réalité virtuelle avec Drupal – 16 février 2019 ====
-* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], Drupalcamp 2019 — Paris
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal Créer votre expérience de réalité virtuelle avec Drupal] sous licence CC-NC-SA
-
-==== La réalité à l’assaut du Web – 5 juillet 2018 ====
-* Évènement : [https://2018.rmll.info RMLL 2018, Strasbourg], RMLL 2018 – Strasbourg
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-a-l-assaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
-
-==== La réalité à l’assaut du web – 2 juin 2018 ====
-* Évènement : [https://2018.rmll.info Geek Faëries 2018, Selles sur cher], Geek Faëries 2018 – Selles-sur-Cher
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/le-realite-virtuelle-lassaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
-
-==== AR / VR / XR dans les navigateurs – 24 avril 2018 ====
-* Évènement : [https://devcon.fr Devcon 2018, Paris], Devcon 2018 – Paris
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://www.slideshare.net/hellosct1/ar-vr-xr-dans-les-navigateurs AR / VR / XR dans les navigateurs] sous licence CC-NC-SA
-
-
-=== Mozilla ===
-
-==== Contribuer à Mozilla avec ou sans connaissance technique – 3 juin 2017 ====
-* Évènement : [http://xxx Geek Faëries, Selles-sur-Cher], 3 juin 2017 — Paris
-* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
-* Supports de présentation : [https://fr.slideshare.net/hellosct1/contribuer-mozilla-avec-ou-sans-connaissance-technique WebExtensions : Où en est-on ? /// Where we are ?] sous licence CC-NC-SA
-
-==== Présentation de Mozilla et sa Mission ? – 19 décembre 2012 ====
+==== Présentation de Mozilla et sa Mission ? – 19 déc. 2012 ====
 * Évènement : Meetup Mozilla, 19 décembre 2012 — Tours
 * Conférencier : Lissyx
 * Mots-clés : Mozilla, Mission, Web ouvert
@@ -111,6 +71,41 @@ Mini-conférence (25 min) pour présenter succinctement les domaines et outils d
 * Support de présentation : [[Média:Traduire_pour_Mozilla.zip]]
 ** mode d’emploi : décompresser, puis ouvrir avec le navigateur un des deux fichiers .html. Si vous souhaitez adapter, ouvrez avec un éditeur de texte, c’est seulement une page HTML avec CSS, merci à Paul Rouget pour le modèle réutilisable !
 * La vidéo est disponible ici : http://mozfr-video.paul.cx/localisation.html
+
+=== Common Voice / DeepSpeech ===
+
+==== Common Voice – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaeries, Selles sur cher], geek faeries 2019 — Selles sur cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/common-voice] sous licence CC-NC-SA
+
+
+=== Reality : AR – VR – XR ===
+
+==== La réalité mixte – 9 juin 2019 ====
+* Évènement : [https://www.geekfaeries.fr/ GeekFaëries, Selles-sur-Cher], geek GeekFaëries 2019 — Selles-sur-Cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-mixte] sous licence CC-NC-SA
+
+==== Créer votre expérience de réalité virtuelle avec Drupal – 16 février 2019 ====
+* Évènement : [https://paris2019.drupalcamp.fr/ Drupalcamp, Paris], Drupalcamp 2019 — Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/creer-votre-experience-de-realite-virtuaelle-avec-drupal Créer votre expérience de réalité virtuelle avec Drupal] sous licence CC-NC-SA
+
+==== La réalité à l’assaut du Web – 5 juillet 2018 ====
+* Évènement : [https://2018.rmll.info RMLL 2018, Strasbourg], RMLL 2018 – Strasbourg
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/la-realite-a-l-assaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
+
+==== La réalité à l’assaut du web – 2 juin 2018 ====
+* Évènement : [https://2018.rmll.info Geek Faëries 2018, Selles sur cher], Geek Faëries 2018 – Selles-sur-Cher
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/le-realite-virtuelle-lassaut-du-web La réalité à l’assaut du web] sous licence CC-NC-SA
+
+==== AR / VR / XR dans les navigateurs – 24 avril 2018 ====
+* Évènement : [https://devcon.fr Devcon 2018, Paris], Devcon 2018 – Paris
+* Conférencier : [https://mozillians.org/u/hellosct1/ Christophe Villeneuve]
+* Supports de présentation : [https://www.slideshare.net/hellosct1/ar-vr-xr-dans-les-navigateurs AR / VR / XR dans les navigateurs] sous licence CC-NC-SA
 
 === Firefox ===
 
