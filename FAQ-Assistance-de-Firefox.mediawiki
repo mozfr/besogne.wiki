@@ -325,7 +325,7 @@ https://support.mozilla.org/fr/kb/importer-marque-pages-fichier-html
 
 lien court : http://mzl.la/1BAQuVo
 
-=== Récupérer les données importantes (Old Firefox Data) ===
+=== Récupérer les données importantes (''Old Firefox Data'') ===
 
 https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
@@ -384,9 +384,9 @@ lien court : http://mzl.la/1FMnJt0
 
 https://support.mozilla.org/fr/kb/creer-raccourci-bureau-site
 
-=== Glisser-coller / Drap and drop -> entre Firefox et windows ===
+=== Erreurs de glisser-déposer (''drap and drop'') entre Firefox et Windows ===
 
-https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
+L’exécution de Windows en tant qu’administrateur avec le processus de lancement activé entraîne des erreurs de glisser-déposer – Comment réparer https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
 
 == Impression ==
 
@@ -456,13 +456,9 @@ Ce détecteur est extrêmement important, car il évite qu’en changeant de poi
 
 Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service.enabled</tt> à <tt>false</tt>
 
-=== Corriger la disparition des mots de passe causé par le logiciel AVG security ===
+=== Corriger la disparition des mots de passe causé par le logiciel ''AVG Security'' ===
 
 https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
-
-=== Erreurs de glisser-déposer ===
-
-L’exécution de Windows en tant qu’administrateur avec le processus de lancement activé entraîne des erreurs de glisser-déposer – Comment réparer https://support.mozilla.org/fr/kb/windows-administrateur-processus-lancement-glisser-deposer
 
 == Android ==
 
