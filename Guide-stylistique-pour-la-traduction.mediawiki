@@ -171,12 +171,7 @@ Note : ne suivez pas le mauvais exemple des logiciels fournis avec Windows qui u
 == S’adresser à l’utilisateur ou l’utilisatrice ==
 Lorsque vous vous adressez à l’utilisateur ou l’utilisatrice, n’oubliez pas qu’il ou elle n’est pas forcément de genre masculin. Comme il n’existe pas de genre neutre en français, cela peut poser des problèmes notamment en ce qui concerne l’accord des adjectifs.
 
-Dans les applications, la solution la plus simple (et la moins jolie) est d’adapter la terminaison entre parenthèses :
-
- You are now connected.
- Vous êtes à présent connecté(e).
-
-Pourtant il est souvent possible de tourner la phrase autrement, ce qui est préférable :
+Il est souvent possible de tourner la phrase autrement, ce qui est préférable :
 
  You are now connected.
  La connexion est établie.
@@ -186,7 +181,7 @@ ou encore :
  Are you sure you want to delete this message?
  Voulez-vous vraiment supprimer ce message ?
 
-En dehors des logiciels, s’il n’est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
+S’il n’est pas possible de trouver une formule neutre ou citant les deux genres, vous pouvez recourir au point médian :
 
  Users are ready to browse.
  Les utilisateurs et utilisatrices sont prêt·e·s à naviguer.
