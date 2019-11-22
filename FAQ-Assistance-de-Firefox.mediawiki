@@ -16,6 +16,10 @@ Réparer Firefox – réinitialiser les modules et les paramètres https://suppo
 
 lien court : http://mzl.la/1SGjNOX
 
+
+=== Corriger les problèmes de connexion aux sites Internet suite à une mise à jour ===
+https://support.mozilla.org/fr/kb/corriger-problemes-connexion-sites-suite-mise-jour
+
 == Performances ==
 
 === Firefox est lent ===
@@ -68,6 +72,22 @@ https://support.mozilla.org/fr/kb/comment-vider-le-cache-de-firefox
 
 lien court : http://mzl.la/1L3UVz9
 
+=== Autoriser et bloquer les cookies que les sites web (traqueur) ===
+
+https://support.mozilla.org/fr/kb/autoriser-bloquer-cookies-preferences-sites
+
+=== Les sites internet disent que les cookies sont bloqués – les débloquer ===
+https://support.mozilla.org/fr/kb/sites-disent-cookies-bloques-les-debloquer
+
+
+=== Désactiver les cookies tiers ===
+
+https://support.mozilla.org/fr/kb/desactiver-cookies-tiers
+
+=== Protection renforcée contre le pistage ===
+https://support.mozilla.org/fr/kb/protection-renforcee-contre-pistage-firefox-ordinateur
+
+
 === Problème de permissions avec le micro ===
 
 https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
@@ -82,7 +102,9 @@ https://support.mozilla.org/fr/products/firefox/protect-your-privacy
 
 https://support.mozilla.org/fr/kb/blocage-de-contenu
 
-lien court :
+=== Blocage des popups ===
+
+https://support.mozilla.org/fr/kb/parametres-exceptions-depannage-blocage-popup
 
 === Comment désactiver les publicités dans Firefox 60 ? ===
 
@@ -157,6 +179,12 @@ https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
 === Sécurisez votre compte Firefox (double authentification) ou 2FA ===
 
 https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-deux-etapes
+
+=== Réinitialiser le mot de passe du compte Firefox ===
+
+=== Modifier le mot de passe de votre compte Firefox ===
+https://support.mozilla.org/fr/kb/modifier-le-mot-de-passe-de-votre-compte-firefox
+
 
 == Affichage ==
 
@@ -273,6 +301,12 @@ https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
 
 lien court : http://mzl.la/1hFlWgB
 
+== Réinitialiser le mot de passe du compte Firefox ===
+https://support.mozilla.org/fr/kb/reinitialiser-mot-de-passe-compte-firefox-avec-cles-recuperation
+
+=== Supprimer mon compte Firefox ===
+https://support.mozilla.org/fr/kb/comment-supprimer-mon-compte-firefox
+
 === Où sont passés mes onglets ou favoris ===
 
 https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
@@ -328,6 +362,9 @@ lien court : http://mzl.la/1BAQuVo
 === Récupérer les données importantes (''Old Firefox Data'') ===
 
 https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
+
+=== Sauvegarder et restaurer les informations dans les profils ===
+https://support.mozilla.org/fr/kb/sauvegarder-restaurer-informations-profils-firefox
 
 === Importer les favoris de chrome vers Firefox ===
 
