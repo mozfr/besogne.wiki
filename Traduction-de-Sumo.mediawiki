@@ -48,4 +48,4 @@ N’hésitez pas à y poster, vous présenter ou y poser des questions qui vous 
 
 Comme avec toute activité communautaire intégrée à Mozilla, vous relevez et êtes protégé·e par les [https://www.mozilla.org/fr/about/governance/policies/participation/ Directives relatives à la participation communautaire de Mozilla]. Merci d’en prendre connaissance avant de contribuer et d’en respecter les principes.
 
-Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un ou une responsable de la langue]).
+Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un ou une responsable de la langue].
