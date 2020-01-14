@@ -3,7 +3,7 @@
 ## Quelques pages à voir
 * [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
 * Un [lexique de termes techniques ou spécifiques à Mozilla](Lexique)
-* Les [conférences](Conférences) réalisées par les contributeurs
+* Les [conférences](Conférences) réalisées par les contributeurs et contributrices
 * La [liste des tâches à faire](https://github.com/mozfr/besogne/issues)
 
 ## Groupes de travail
@@ -48,8 +48,8 @@ Référent : __[Jeremie](http://twitter.com/JeremiePat)__
 ### Communication
 
 Objectifs du [groupe](Communication) :
-* Accueillir et guider les nouveaux arrivants
-* Trouver des représentants pour les événements
+* Accueillir et guider les nouveaux et nouvelles
+* Trouver des représentantes ou représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
 * [Twitter](https://twitter.com/mozilla_fr), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), etc.
