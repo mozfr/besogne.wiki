@@ -1,3 +1,7 @@
+''Le groupe [[Communication]] tient un [https://trello.com/b/8nE9iHqV/%C3%A9v%C3%A9nements-mozilla-fr/calendar/ calendrier sur Trello] pour les événements à suivre.''
+
+----
+
 Cette page a pour vocation de recenser tous les événements (passés et à venir) concernant la communauté francophone. Ceux organisés par des membres de la communauté, mais aussi ceux qui aimeraient accueillir des Mozilliens francophones.
 
 Vous êtes donc les bienvenus pour renseigner des événements en précisant si besoin&#160;:
