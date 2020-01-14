@@ -26,7 +26,9 @@ La communication communautaire est **indépendante de Mozilla**. Elle s’attach
 
 #### Événements avec présence Mozilla
 
-Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent (nous avons la chance d’avoir de très beaux locaux parisiens qui servent à accueillir toute une gamme d’événements). Si vous avez besoin d’un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un·e conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
+Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent (nous avons la chance d’avoir des [https://www.mozilla.org/en-US/contact/spaces/paris/ locaux parisiens] qui servent à accueillir toute une gamme d’événements).
+
+Si vous avez besoin d’un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un·e conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
 
 #### Vos projets
 
