@@ -7,6 +7,12 @@ Quelques pistes pour trouver de l'aide sur Firefox, Thunderbird ou d'autres prod
 
 Voir aussi [https://blog.mozfr.org/post/2018/06/Firefox-aider-etre-aide Firefox : aider et être aidé·e] sur le blog.
 
+<table border="2">
+<tr>
+<td>De nombreuses pages d'**aide aux utilisateurs et utilisatrices** des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (_SUpport MOzilla_). Consultez [cette page](https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo) pour bien commencer à contribuer.</td>
+</tr>
+</table>
+
 ==Logiciels sur SUMO==
 
 Au 6 juillet 2019, SUMO, l'assistance officielle de Mozilla traduite par la communauté prend en charge les logiciels suivants :
