@@ -10,7 +10,9 @@ Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mo
 
 ==Discuter avec les autres membres de l’équipe de traduction==
 
-Nous avons des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr'' que vous pouvez rejoindre avec [https://t.me/joinchat/A7h94Q_P6nPnmNS-HDXKMw ce lien d’invitation].
+* '''''Mozilla est en train de [https://discourse.mozilla.org/t/synchronous-messaging-at-mozilla-the-decision/50620 remplacer son serveur IRC par une solution basée sur Riot/Matrix].'''''
+
+Nous avons des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr''' que vous pouvez rejoindre avec [https://t.me/joinchat/A7h94Q_P6nPnmNS-HDXKMw ce lien d’invitation].
 
 N’hésite pas à poser des questions. Il n’y en pas de bêtes.
 
