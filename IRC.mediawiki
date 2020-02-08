@@ -1,3 +1,5 @@
+'''Mozilla est en train de [https://discourse.mozilla.org/t/synchronous-messaging-at-mozilla-the-decision/50620 passer à une solution Riot/Matrix] pour ses canaux de discussion. Connectez-vous à [https://chat.mozilla.org chat.mozilla.org].'''
+
 Si vous savez déjà ce qu'est IRC et comment l'utiliser, vous voulez probablement juste savoir quels sont les canaux IRC francophones de Mozilla. Les voilà :
 * [irc://irc.mozilla.org/mozfr #mozfr] pour les réunions de Mozilla fr et de manière générale le travail effectué par les membres de Mozilla fr
 * [irc://irc.mozilla.org/frenchmoz #frenchmoz] pour discuter avec les gens de la communauté : consultez [https://etherpad.mozilla.org/frenchmozdemploi le mode d'emploi] plus d'informations sur ce canal
