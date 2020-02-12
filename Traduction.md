@@ -32,7 +32,7 @@ Bien entendu, vous pouvez vous aussi relire les traductions d'un autre contribut
 Nous vous invitons à nous rejoindre sur l’un des canaux suivants :
 
 * Le [Discourse](https://discourse.mozilla.org/c/fr-l10n ) pour être au courant de tous les projets et travaux en cours de la communauté Mozilla francophone
-* Le canal IRC [#l10n-fr](https://kiwiirc.com/client/irc.mozilla.org/?nick=%7C?#l10n-fr) pour discuter en direct avec l’équipe de traduction, également accessible via Telegram (nous contacter pour recevoir une invitation)
+* Le salon Matrix [#l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter en direct avec l’équipe de traduction.
 
 ## Jargon
 Certains termes utilisés dans le domaine des logiciels et par la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple, on verra souvent :
