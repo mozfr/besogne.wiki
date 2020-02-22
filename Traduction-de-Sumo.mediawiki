@@ -46,7 +46,7 @@ Si vous n’avez pas votre solution de correction orthographique et grammaticale
 
 ==Discussions IRC/Telegram==
 
-* IRC sera fermé fin février 2020
+* '''''IRC sera fermé fin février 2020'''''
 
 Telegram permet de garder l’historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
 
