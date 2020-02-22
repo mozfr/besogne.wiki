@@ -24,7 +24,7 @@ Nous ne nous répartissons pas les tâches. Chacun choisit ses articles selon so
 
 Dans le [https://support.mozilla.org/fr/localization tableau de bord] apparaissent les articles qui font le plus de vues. Ce n’est pas forcément le bon critère. Certains sujets nouveaux n’ont évidemment pas de vue. Les sujets vraiment prioritaires sont ceux qui sont liés dans l’interface des logiciels et de Firefox en particulier.
 
-Dans le [https://discourse.mozilla.org/c/sumo forum des contributeurs et contributrices], les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] (toutes les 6 à 8 semaines et [https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines bientôt toutes les 4 semaines]). Par exemple, [https://discourse.mozilla.org/t/firefox-68-and-firefox-ios-18-articles-july-9th/41878 pour Firefox 68].
+Dans le [https://discourse.mozilla.org/c/sumo forum des contributeurs et contributrices], les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines bientôt toutes les 4 semaines]). Par exemple, [https://discourse.mozilla.org/t/firefox-68-and-firefox-ios-18-articles-july-9th/41878 pour Firefox 68].
 
 Dans la liste qui figure dans le tableau de bord, vous pourriez commencer par un article à l’icône de losange jaune « À mettre à jour » pour apprendre en douceur et vous inspirer de traductions déjà validées.
 
@@ -45,6 +45,8 @@ Vous pouvez aussi demander sur le canal IRC/groupe Telegram une relecture pour u
 Si vous n’avez pas votre solution de correction orthographique et grammaticale, nous vous conseillons l’extension de Firefox [https://addons.mozilla.org/fr/firefox/addon/grammalecte-fr/ Grammalecte] pour la langue française. Vous pouvez aussi détecter les problèmes de typographie comme les apostrophes droites et les corriger facilement. Cependant pour que les extensions fonctionnent sur le site SUMO, il faut [http://blogzinet.free.fr/blog/index.php?post/2019/12/Firefox-activer-extensions-support.mozilla.org modifier une préférence cachée de Firefox].
 
 ==Discussions IRC/Telegram==
+
+* IRC sera fermé fin février 2020
 
 Telegram permet de garder l’historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
 
