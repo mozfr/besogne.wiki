@@ -4,7 +4,7 @@
 **:blue_book: Introduction :blue_book:**
 * [Accueil](Home)
 * [[Occasions de contributions idéales pour débuter]]
-* [[IRC]]
+* [[Matrix]]
 * [[Parrains Mozilla fr]]
 * [[Qui a les droits ?]]
 * [[Lexique]]
