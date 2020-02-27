@@ -18,9 +18,9 @@ Mozilla a choisi le protocole Matrix avec le client Riot hébergé avec la solut
 
 Matrix est un standard ouvert pour de la communication sur IP en temps réel, interopérable et décentralisée.
 
-La fédération permet de se connecter à des salons qui ne sont pas sur le serveur de Mozilla, comme #FreeBSD:matrix.org.
+La fédération permet de se connecter à des salons qui ne sont pas sur le serveur de Mozilla, comme [#FreeBSD:matrix.org](https://chat.mozilla.org/#/room/#FreeBSD:matrix.org).
 
-Matrix permet de participer à des __discussions de groupe__, d’échanger des __messages privés__, de __partager des fichiers__, de passer des __appels audio__ et de faire de la __vidéoconférence___. Matrix intègre aussi du __chiffrement de bout en bout__. Il permet aussi de créer des __ponts avec d’autres plateformes__ de communication.
+Matrix permet de participer à des __discussions de groupe__, d’échanger des __messages privés__, de __partager des fichiers__, de passer des __appels audio__ et de faire de la __vidéoconférence__. Matrix intègre aussi du __chiffrement de bout en bout__. Il permet aussi de créer des __ponts avec d’autres plateformes__ de communication.
 
 Matrix est maintenu par une [fondation à but non lucratif britanique](https://matrix.org/foundation/ "The Matrix.org Foundation – Matrix.org").
 
@@ -65,7 +65,7 @@ Le [serveur Matrix de Mozilla](https://chat.mozilla.org/#/login "Connectez-vous 
 * GitHub
 * Google
 
-_Voir les tutoriels de connexion ci-dessous._
+_Voir les tutoriels de connexion [ci-dessous](#tutoriels)._
 
 ### Paramètres de connexion
 
