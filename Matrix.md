@@ -41,19 +41,19 @@ Pour utiliser le client web, rendez-vous sur [chat.mozilla.org](https://chat.moz
 Les clients, en plus du client web, qui prennent en charge l’authentification unique comprennent :
 
 <table>
-<tr style="border: none;"><td width="60%">
+<tr style="border: none;"><td width="60%" style="border: none;">
 <ul>
-<li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through." rel="nofollow">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
-<li>Riot.im sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Riot.im – Communiquez, à votre façon – Applications sur Google Play" rel="nofollow">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Riot.im – F-Droid - Free and Open Source Android App Repository" rel="nofollow">F-Droid</a>
+<li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through.">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
+<li>Riot.im sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Riot.im – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Riot.im – F-Droid - Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li>RiotX, le client de nouvelle génération pour Android en version bêta, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="RiotX – Client Matrix nouvelle génération – Applications sur Google Play" rel="nofollow">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX – F-Droid - Free and Open Source Android App Repository" rel="nofollow">F-Droid</a>
+<li>RiotX, le client de nouvelle génération pour Android en version bêta, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="RiotX – Client Matrix nouvelle génération – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX – F-Droid - Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store" rel="nofollow">Riot iOS</a></li>
+<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Riot iOS</a></li>
 <li>
 <a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">instructions d’authentification unique</a>)</li>
 </ul></td>
-<td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot" rel="nofollow">pages de Riot</a> et de Mozilla, ne recevra plus de mises à jour.
-</td></tr>
+<td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot">pages de Riot</a> et de Mozilla, ne recevra plus de mises à jour.</td>
+</tr>
 </table>
 
 ## Connexion au serveur Matrix de Mozilla
@@ -87,7 +87,7 @@ Malgré tous nos efforts, il arrive parfois que des gens adoptent des comporteme
 
 En anglais :
 
-* [#synchronicity:mozilla.org](https://chat.mozilla.org/#/room/#synchronicity:mozilla.org) – pour rapporter les bogues apparaissant lors de la migration entre IRC et Matrix.
+* [#synchronicity:mozilla.org](https://chat.mozilla.org/#/room/#synchronicity:mozilla.org) – pour rapporter les bogues apparaissant lors de la migration entre IRC et Matrix
 * [Page Matrix](https://wiki.mozilla.org/Matrix#Getting_Started "Matrix - Mozilla Wiki") du wiki de Mozilla.
 * [Introduction à la documentation de Matrix](https://matrix.org/docs/guides/introduction "Introduction – Matrix.org") sur Matrix.org
 * [FAQ de Matrix.org](https://matrix.org/faq/ "FAQ – Matrix.org")
