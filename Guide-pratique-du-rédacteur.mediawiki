@@ -1,7 +1,7 @@
 __NOTOC__
-'''Guide pratique du rédacteur''' du groupe de communication de Mozilla francophone.
+'''Guide pratique du rédacteur''' du groupe de [[communication]] de Mozilla francophone.
 <br>
-'''''Travail en cours''' : participez en modifiant la page ou en en parlant sur [[IRC]].''
+'''''Travail en cours''' : participez en modifiant la page ou en en parlant sur [[Matrix]].''
 
 __TOC__
 
@@ -48,9 +48,9 @@ Pour les nombres, le séparateur des milliers doit être une espace insécable.
 
 Lorsque trois points sont présents (points de suspension), nous utilisons le caractère ellipse « … » à la place (&hellip; &#8230; Alt+0133). Attention, l’espace est après, pas avant et veillez à ne pas utiliser « etc… » ou « ,… ».
 
-Les tirets (à ne pas confondre avec le trait d’union plus court) sont les tirets demi-cadratin – (&ndash; &#8211; Alt+0150) pour les incises à l’intérieur d’une phrase (on peut mettre une virgule après le second tiret qui disparaît devant un point-virgule ou un point final) et cadratin — (&mdash; &#8212; Alt+0151) pour les répliques (sauf la première) dans un dialogue.
+Les tirets (à ne pas confondre avec le trait d’union plus court) sont les tirets demi-cadratins – (&ndash; &#8211; Alt+0150) pour les incises à l’intérieur d’une phrase (on peut mettre une virgule après le second tiret qui disparaît devant un point-virgule ou un point final) et cadratins — (&mdash; &#8212; Alt+0151) pour les répliques (sauf la première) dans un dialogue.
 
-Les titres ne prennent pas de ponctuation finale (ni point ni deux-points).
+Les titres ne prennent pas les ponctuations finales point ni deux-points.
 
 ===Accessibilité, lisibilité et utilisabilité===
 
@@ -68,7 +68,7 @@ Ne pas forcer les liens à s’ouvrir dans une nouvelle fenêtre sans prévenir 
 
 Ne pas mettre de liens trop longs. Être assez long pour être compris, mais suffisamment court pour éviter la confusion.
 
-Indiquer le poids et format de chaque document à télécharger, le nombre de pages et la durée des vidéos et fichiers audio liés (PDF, 98 Ko, 16 pages).
+Indiquer le poids et format de chaque document à télécharger, le nombre de pages et la durée des vidéos et fichiers audio liés (PDF, 98 Ko, 16 pages).
 
 HTML : remplissez bien l’attribut <code>title</code> dont la valeur apparaît en infobulle lors du survol par le curseur de la souris mais éviter de mettre là des informations essentielles que certains agents utilisateurs ne rendent pas.
 
@@ -92,13 +92,13 @@ HTML : l’attribut <code>summary</code> de la balise <code>table</code> a été
 
 Mettre des accents sur les lettres capitales.
 
-Appliquer un contraste suffisant entre contenus et arrière plan. Une application utile pour vérifier votre contraste est [http://www.paciellogroup.com/resources/contrastanalyser/ Colour Contrast Analyser].
+Appliquer un contraste suffisant entre contenus et arrière plan. Une application utile pour vérifier votre contraste est [http://www.paciellogroup.com/resources/contrastanalyser/ Colour Contrast Analyser]. Les outils de développement de Firefox peuvent aussi aider.
 
 ===Le HTML===
 
 Quelques conseils quel que soit le mode de saisie (wiki ou HTML) choisi :
 
-En résumé : Le HTML sert à structurer les données, le CSS à les habiller.
+En résumé : le HTML sert à structurer les données, le CSS à les habiller.
 
 '''''À finir'''''
 
@@ -125,7 +125,7 @@ Plusieurs questions permettent de diminuer ce risque :
 <br>
 Rien de pire qu’un contenu « mal » écrit qui est ensuite relayé en ligne.
 
-====Les « calls to action » sont-ils bien implémentés ?====
+====Les appels à l’action (''calls to action'') sont-ils bien implémentés ?====
 <br>
 Vérifiez à tout prix que les liens fonctionnent, que les ''hashtags'' sont pertinents et que les personnes à mentionner le sont effectivement.
 
@@ -171,7 +171,7 @@ Le rôle de curation est déjà bien fait par une myriade de médias, utilisateu
 ## le titre SEO, <code>title</code> de la page web pour améliorer le référencement sur les moteurs de recherche
 ## les ''tags'' ou mots-clés aussi pour améliorer le référencement
 ## un ''call to action'' ou incitation à faire réagir la communauté
-## la/les signature(s) du/des auteur(s)
+## la/les signature(s) du/des auteur(s) ou autrice(s)
 ## un lien vers l’article précédent dans la catégorie
 ## le crédit et les éventuelles licences pour les illustrations (internes et externes)
 ## une éventuelle licence pour le texte si elle s’avère dérogatoire de celle par défaut de notre site
@@ -185,5 +185,4 @@ Le rôle de curation est déjà bien fait par une myriade de médias, utilisateu
 # indiquer la publication ou l’heure de publication avec l’URL sur notre liste
 # faites la promotion de votre œuvre sur vos propres réseaux sociaux :-)
 
-
-'''Guide pratique du rédacteur''' commencé par le groupe de communication pour Firefox OS.
+'''Guide pratique du rédacteur''' commencé par le groupe de communication pour feu Firefox OS.
