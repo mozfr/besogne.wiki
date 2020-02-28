@@ -1,3 +1,5 @@
+'''Contenu obsolète'''
+
 == Où ? ==
 * Sur [irc://irc.mozilla.org/mozfr le canal #mozfr] du serveur [[IRC]] de Mozilla
 * dans les [https://www.mozilla.org/en-US/contact/spaces/paris/ locaux parisiens de Mozilla] (16, bis boulevard Montmartre) pour ceux qui veulent, ou un autre endroit IRL pour ceux qui ne sont pas à Paris
