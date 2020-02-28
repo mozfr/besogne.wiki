@@ -1,16 +1,16 @@
 == Tutoriels et HowTos ==
 
-* [[IRC|IRC, un système de discussion textuelle en temps réelle]]
+* [[Matrix|Matrix, système de discussion textuelle en temps réel &+]]
 
 === Github et systèmes de gestion de versions ===
 
-Des pages de ce site pour la prise en mains d'outils
+Des pages de ce site pour la prise en mains d’outils
 * [[Github|Premiers pas avec Github]]
 * [[Github pour les nuls|Github sans git, pour de petites modifications simples]]
 
 === Développement web ===
 
-Quelques marque-pages pour des tutoriels en français sur les technos web…
+Quelques marque-pages pour des tutoriels en français sur les technos web :
 * [https://developer.mozilla.org/fr/learn Tutoriels HTML, CSS et JavaScript sur MDN]
 * http://css.mammouthland.net/
 * http://www.alsacreations.com/tutoriels/
