@@ -1,26 +1,26 @@
 Voici des occasions de contributions pour les personnes voulant commencer à contribuer à [https://mozilla.org/fr/ Mozilla] et/ou à [https://mozfr.org/ Mozilla francophone]. Le week-end ou pendant vos vacances, vous pouvez avoir du temps à consacrer au bénévolat. Vous trouverez ici des idées de contributions. Vous serez guidé·e par la communauté et/ou plus personnellement par un parrain ou une marraine.
 
-Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de diffusion communautaire].
+Contactez la communauté sur [[Matrix]] et sur la [https://mozfr.org/liste liste de diffusion communautaire].
 
 == Communication ==
 
 <br>
-=== Screencasts (présentation vidéo de capture d'écran) ===
+=== Screencasts (présentation vidéo de capture d’écran) ===
 
 '''Description :''' réaliser de courtes vidéos de présentations de fonctionnalités des logiciels de Mozilla sur ordinateur ou sur mobile (Android ou iOS)
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' 2 heures
 
-'''Compétences requises :''' enthousiasme et disposer d'un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
+'''Compétences requises :''' enthousiasme et disposer d’un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
 
 <br>
 === Réaliser un  nouveau logo pour la communauté francophone ===
 
-'''Description :''' Mozilla a adopté un nouveau logo en lettres (moz://a) et a créé une police d'écriture, Zilla, maintenant disponible pour les communautés locales voulant adapter leur logo à la nouvelle identité visuelle de Mozilla. Il s'agirait de proposer un logo graphique conforme aux directives de Mozilla.
+'''Description :''' Mozilla a adopté un nouveau logo en lettres (moz://a) et a créé une police d’écriture, Zilla, maintenant disponible pour les communautés locales voulant adapter leur logo à la nouvelle identité visuelle de Mozilla. Il s’agirait de proposer un logo graphique conforme aux directives de Mozilla.
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures
 
@@ -29,9 +29,9 @@ Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de
 <br>
 === Identité visuelle des sites de Mozilla francophone ===
 
-'''Description :''' Mozilla a adopté un nouveau logo et une nouvelle identité visuelle. Il s'agirait d'adapter la maquette des sites de Mozilla fr à cette identité en conformité avec les directives de Mozilla.
+'''Description :''' Mozilla a adopté un nouveau logo et une nouvelle identité visuelle. Il s’agirait d’adapter la maquette des sites de Mozilla fr à cette identité en conformité avec les directives de Mozilla.
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques jours
 
@@ -41,15 +41,15 @@ Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de
 == Assistance officielle ==
 
 <br>
-=== Captures d'écran en français ===
+=== Captures d’écran en français ===
 
-'''Description :''' de nombreux article de l'assistance de Mozilla, SUMO, sont traduits en français par la communauté mais conservent les captures originales en anglais. Il s'agit de reproduire le contexte original dans une version française du logiciel en cause et de prendre une capture à enregistrer dans la VF de SUMO.
+'''Description :''' de nombreux article de l’assistance de Mozilla, SUMO, sont traduits en français par la communauté mais conservent les captures originales en anglais. Il s’agit de reproduire le contexte original dans une version française du logiciel en cause et de prendre une capture à enregistrer dans la VF de SUMO.
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques minutes
 
-'''Compétences requises :''' enthousiasme et disposer d'un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
+'''Compétences requises :''' enthousiasme et disposer d’un système pris en charge par Mozilla (Windows, macOS, GNU Linux, Android et iOS)
 
 <br>
 == Documentation ==
@@ -57,9 +57,9 @@ Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de
 <br>
 === Actualiser les pages du wiki communautaire ===
 
-'''Description :''' Le wiki a été migré vers GitHub, mais de nombreuses pages ne sont plus à jour. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaires pour déterminer s'il faut les mettre à jour, les supprimer ou en ajouter de nouvelles.
+'''Description :''' le wiki a été migré vers GitHub, mais de nombreuses pages ne sont plus à jour. Il s’agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaires pour déterminer s’il faut les mettre à jour, les supprimer ou en ajouter de nouvelles.
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures à quelques jours
 
@@ -68,9 +68,9 @@ Contactez la communauté sur [[IRC]] et sur la [https://mozfr.org/liste liste de
 <br>
 === Pages Mozilla de Wikipédia ===
 
-'''Description :''' Les pages de Wikipédia relatives à Mozilla sont obsolètes et incomplètes. Il s'agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaire à déterminer s'il faut les mettre à jour, les restructurer ou en ajouter de nouvelles.
+'''Description :''' les pages de Wikipédia relatives à Mozilla sont obsolètes et incomplètes. Il s’agit de recenser les pages et informations obsolètes, et de faire les recherches nécessaires à déterminer s’il faut les mettre à jour, les restructurer ou en ajouter de nouvelles.
 
-'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon])
+'''Parrains/marraines :''' Mozinet ([mailto:mozinetADmozfr.org]/[https://twitter.com/Mozinet Twitter]/[https://mamot.fr/@Mozinet Mastodon]/@mozinet:mozilla.org sur Matrix)
 
 '''Durée estimée de chaque tâche élémentaire :''' quelques heures à quelques jours
 
