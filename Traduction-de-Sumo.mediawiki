@@ -10,9 +10,9 @@ Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mo
 
 ==Discuter avec les autres membres de l’équipe de traduction==
 
-* '''''Mozilla est en train de [https://discourse.mozilla.org/t/synchronous-messaging-at-mozilla-the-decision/50620 remplacer son serveur IRC par une solution basée sur Riot/Matrix].'''''
+Pour discuter de la localisation de SUMO, rejoignez le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Nous avons des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr''' que vous pouvez rejoindre avec [https://t.me/joinchat/A7h94Q_P6nPnmNS-HDXKMw ce lien d’invitation].
+* '''''Mozilla est en train de [https://discourse.mozilla.org/t/synchronous-messaging-at-mozilla-the-decision/50620 remplacer son serveur IRC par une solution basée sur Riot/Matrix].''''' Le 1ᵉʳ mars 2020, le serveur IRC de Mozilla ferme. Nous avions des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr'''.
 
 N’hésite pas à poser des questions. Il n’y en pas de bêtes.
 
@@ -38,22 +38,14 @@ Vous pouvez vous abonner à diverses pages et sortes pages de SUMO (bouton sous 
 
 Si vous traduisez un article qui contient une date butoir (comme la date de sortie du logiciel), il serait bien de l’indiquer dans le résumé de mise à jour. Les relecteurs et relectrices peuvent ainsi prioriser leur travail selon le temps qu’ils ont.
 
-Vous pouvez aussi demander sur le canal IRC/groupe Telegram une relecture pour un article urgent ou que vous trouvez important.
+Vous pouvez aussi demander dans le salon [[Matrix]] une relecture pour un article urgent ou que vous trouvez important.
 
 ==Correction grammaticale==
 
 Si vous n’avez pas votre solution de correction orthographique et grammaticale, nous vous conseillons l’extension de Firefox [https://addons.mozilla.org/fr/firefox/addon/grammalecte-fr/ Grammalecte] pour la langue française. Vous pouvez aussi détecter les problèmes de typographie comme les apostrophes droites et les corriger facilement. Cependant pour que les extensions fonctionnent sur le site SUMO, il faut [http://blogzinet.free.fr/blog/index.php?post/2019/12/Firefox-activer-extensions-support.mozilla.org modifier une préférence cachée de Firefox].
 
-==Discussions IRC/Telegram==
-
-* '''''IRC sera fermé fin février 2020'''''
-
-Telegram permet de garder l’historique des discussions. Avec IRC uniquement, sauf si vous avez un serveur pour le monitorer, il faut être là quand la question est posée et guetter les personnes connectées si vous avez une question. Avec le miroir, les autres abonné·e·s à Telegram verront votre question sur le groupe, mais vous ne serez pas forcément là pour la réponse :)
-
-N’hésitez pas à y poster, vous présenter ou y poser des questions qui vous semblent « bêtes ». Ça ne fait pas longtemps qu’on l’a créé, donc seulement les plus motivé·e·s en ce moment sont dans le groupe.
-
 == Code de conduite et contacts ==
 
 Comme avec toute activité communautaire intégrée à Mozilla, vous relevez et êtes protégé·e par les [https://www.mozilla.org/fr/about/governance/policies/participation/ Directives relatives à la participation communautaire de Mozilla]. Merci d’en prendre connaissance avant de contribuer et d’en respecter les principes.
 
-Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un ou une responsable de la langue].
+Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un ou une responsable de la langue] sur le site de SUMO ou sur [[Matrix]].
