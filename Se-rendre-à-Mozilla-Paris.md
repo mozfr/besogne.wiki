@@ -23,7 +23,7 @@ _CityMapper_ : application [Android](https://play.google.com/store/apps/details?
 <br>
 <br>
 
-Pages en anglais de Mozilla.org :
+## Pages en anglais de Mozilla.org
 
 * [Mozilla Paris Space](https://www.mozilla.org/en-US/contact/spaces/paris/)
 * [Space operations guide](https://wiki.mozilla.org/People:MozSpaces_Guidelines:Paris "People:MozSpaces Guidelines:Paris - MozillaWiki")
