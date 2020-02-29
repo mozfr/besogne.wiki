@@ -81,9 +81,9 @@ Malgré tous nos efforts, il arrive parfois que des gens adoptent des comporteme
 
 ## Tutoriels
 
-* [https://blog.mozfr.org/pages/Commencer-avec-Matrix-creer-compte-Firefox Commencer avec Matrix : créer un compte Firefox]
-* [https://blog.mozfr.org/pages/Commencer-avec-Matrix-se-connecter-avec-compte-Firefox-existant Commencer avec Matrix : se connecter avec un compte Firefox existant]
-* [https://blog.mozfr.org/pages/Se-connecter-Matrix-RiotX-Android Se connecter à Matrix avec RiotX sur Android]
+* [Commencer avec Matrix : créer un compte Firefox](https://blog.mozfr.org/pages/Commencer-avec-Matrix-creer-compte-Firefox)
+* [Commencer avec Matrix : se connecter avec un compte Firefox existant](https://blog.mozfr.org/pages/Commencer-avec-Matrix-se-connecter-avec-compte-Firefox-existant)
+* [Se connecter à Matrix avec RiotX sur Android](https://blog.mozfr.org/pages/Se-connecter-Matrix-RiotX-Android)
 
 ## Ressources
 
