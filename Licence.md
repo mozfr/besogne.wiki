@@ -5,7 +5,7 @@ Les présentes conditions s’appliquent à tout le contenu présent sur des pag
 * https://notreinternet.mozfr.org/
 * https://github.com/mozfr/besogne/wiki
 
-Chaque auteur d’une contribution à une de ces pages accepte qu’elle soit soumise aux conditions décrites dans cette page de Licence. Il lui appartient d’indiquer d’autres conditions de reprise et de mentionner tout droit contraire ou spécifique à sa connaissance.
+Chaque auteur ou autrice d’une contribution à une de ces pages accepte qu’elle soit soumise aux conditions décrites dans cette page de Licence. Il lui appartient d’indiquer d’autres conditions de reprise et de mentionner tout droit contraire ou spécifique à sa connaissance.
 
 ## Texte
 
