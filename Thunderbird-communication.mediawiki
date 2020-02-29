@@ -4,16 +4,8 @@
 
 Le compte  Twitter [https://twitter.com/ThunderbirdFr @ThunderbirdFr]
 
-Référent : [[utilisateur:Mozinet|Mozinet]]
+Référent : [https://mozillians.org/u/Mozinet Mozinet]/[https://twitter.com/Mozinet @Mozinet]
 
 Vous pouvez participer directement ou en faisant remonter des informations, sans oublier de retweeter nos nouvelles sur votre compte perso.
 
-Trello : [https://trello.com/b/4cPG83ol/thunderbirdfr tableau de planification]
-
-[[Thunderbird/communication/Trello|Débuter avec Trello]]
-
-FramaTeam publique : [https://framateam.org/thunderbirdfr/ ThunderbirdFr]
-
-Présentation sur MozillaZine-fr : [https://mozillazine-fr.org/thunderbird-en-francais/ Thunderbird en français]
-
-[[Catégorie:Thunderbird]] [[Catégorie:Communication]]
+Présentation sur MozillaZine-fr (2016) : [https://mozillazine-fr.org/thunderbird-en-francais/ Thunderbird en français]
