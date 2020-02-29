@@ -20,9 +20,6 @@ Paris 10ᵉ ([plan libre](https://www.openstreetmap.org/node/6691720946 "Mozilla
 
 _CityMapper_ : application [Android](https://play.google.com/store/apps/details?id=com.citymapper.app.release&amp;hl=fr "Citymapper: Bus, Métro, Trains – Applications Android sur Google Play") et [iOS](https://itunes.apple.com/fr/app/apple-store/id469463298?mt=8 "Citymapper - Bus, Métro, Train pour Paris et plus dans l’App Store") (bus, métro, train… pour Paris)
 
-<br>
-<br>
-
 ## Pages en anglais de Mozilla.org
 
 * [Mozilla Paris Space](https://www.mozilla.org/en-US/contact/spaces/paris/)
