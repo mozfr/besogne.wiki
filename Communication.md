@@ -26,7 +26,7 @@ La communication communautaire est **indépendante de Mozilla**. Elle s’attach
 
 #### Événements avec présence Mozilla
 
-Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent (nous avons la chance d’avoir des [https://www.mozilla.org/en-US/contact/spaces/paris/ locaux parisiens] qui servent à accueillir toute une gamme d’événements).
+Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent (nous avons la chance d’avoir des [locaux parisiens](https://www.mozilla.org/en-US/contact/spaces/paris/ "Contacts, Spaces and Communities — Paris — Mozilla") qui servent à accueillir toute une gamme d’événements ; voir [[Se rendre à Mozilla Paris]]).
 
 Si vous avez besoin d’un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un·e conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
 
@@ -77,7 +77,7 @@ _avec participation communautaire_
 
 - Nous nous rencontrons régulièrement virtuellement.
 - Nous utilisons [une instance publique](https://trello.com/mozfrcomm "MozFr communication (mozfrcomm) – Trello") du service en ligne Trello avec plusieurs tableaux pour la planification des articles, des réseaux sociaux ou des événements. Il faut cependant être inscrit·e à Trello (gratuitement) pour commenter (pas le choix). Une liste de cartes illustrées vous assiste dans vos premiers pas.
-- Les traductions sont annoncées sur la liste et dans des [_issues_ de notre GitHub](https://github.com/mozfr/besogne/issues "Issues · mozfr/besogne"). Vous pouvez en discuter [sur IRC](https://github.com/mozfr/besogne/wiki/IRC "IRC · mozfr/besogne Wiki") avec des membres de la communauté.
+- Les traductions sont annoncées sur la liste et dans des [_issues_ de notre GitHub](https://github.com/mozfr/besogne/issues "Issues · mozfr/besogne"). Vous pouvez en discuter sur [[Matrix]] avec des membres de la communauté.
 
 Voir [[Comment travaille le groupe communication]].
 
