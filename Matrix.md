@@ -52,7 +52,7 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <li>
 <a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">instructions d’authentification unique</a>)</li>
 </ul></td>
-<td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot">pages de Riot</a> et de Mozilla, ne recevra plus de mises à jour.</td>
+<td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot">pages de Riot</a> et de Mozilla, ne recevra plus de nouvelles fonctionnalités.</td>
 </tr>
 </table>
 
