@@ -22,7 +22,7 @@ La fédération permet de se connecter à des salons qui ne sont pas sur le serv
 
 Matrix permet de participer à des __discussions de groupe__, d’échanger des __messages privés__, de __partager des fichiers__, de passer des __appels audio__ et de faire de la __vidéoconférence__. Matrix intègre aussi du __chiffrement de bout en bout__. Il permet aussi de créer des __ponts avec d’autres plateformes__ de communication.
 
-Matrix est maintenu par une [fondation à but non lucratif britanique](https://matrix.org/foundation/ "The Matrix.org Foundation – Matrix.org").
+Matrix est maintenu par une [fondation à but non lucratif britannique](https://matrix.org/foundation/ "The Matrix.org Foundation – Matrix.org").
 
 L’utilisation de serveurs permet entre autres de recevoir ses messages en absence lors de la prochaine connexion, de garder un historique complet des conversations de groupe et d’avoir une parfaite synchronicité sur tous ses appareils.
 
