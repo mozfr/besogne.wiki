@@ -31,8 +31,8 @@ Bien entendu, vous pouvez vous aussi relire les traductions d’un autre contrib
 ## Contacts
 Nous vous invitons à nous rejoindre sur l’un des canaux suivants :
 
-* Le [Discourse](https://discourse.mozilla.org/c/fr-l10n) pour être au courant de tous les projets et travaux en cours de la communauté Mozilla francophone
-* Le salon [[Matrix]] [#l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter en direct avec l’équipe de traduction.
+* Le forum [Discourse](https://discourse.mozilla.org/c/fr-l10n) pour discuter de façon asynchrone de sujets liés à la traduction en français des projets de Mozilla.
+* Le salon Matrix [Localisation / traduction en français (#l10n-fr)](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter en direct avec l’équipe de traduction. [Informations supplémentaires pour rejoindre un salon Matrix.](https://github.com/mozfr/besogne/wiki/Matrix)
 
 ## Jargon
 Certains termes utilisés dans le domaine des logiciels et par la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple, on verra souvent :
