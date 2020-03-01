@@ -16,10 +16,8 @@
 **:memo: Traduction / Localisation :memo:**
 * [[Traduction]]
 * [[Guide stylistique pour la traduction]]
-* [[Premiers pas avec Pontoon]]
 * [[Traduction de Sumo]]
 * [[Étapes d'une traduction d'article]]
-* [[Mise à jour de la traduction des produits Mozilla]]
 
 **:construction_worker: Assistance :construction_worker:**
 * [[Assistance]]
