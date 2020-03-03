@@ -12,8 +12,6 @@ Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mo
 
 Pour discuter de la localisation de SUMO, rejoignez le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-* '''''Mozilla est en train de [https://discourse.mozilla.org/t/synchronous-messaging-at-mozilla-the-decision/50620 remplacer son serveur IRC par une solution basée sur Riot/Matrix].''''' Le 1ᵉʳ mars 2020, le serveur IRC de Mozilla ferme. Nous avions des canaux de discussion pour la localisation de SUMO : un miroir entre notre [https://github.com/mozfr/besogne/wiki/IRC canal IRC] '''#SUMO-fr''' et un groupe '''Telegram SUMO fr'''.
-
 N’hésite pas à poser des questions. Il n’y en pas de bêtes.
 
 * N’ayez pas peur de faire des bourdes. Nous avons un processus de relecture pour nous assurer de ne pas publier des choses qui n’atteindraient pas nos standards de langue ou de contenu.
