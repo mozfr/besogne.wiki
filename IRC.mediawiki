@@ -1,4 +1,6 @@
-'''Mozilla est en train de passer à une solution [[Matrix]] pour ses canaux de discussion.  irc.mozilla.org fermera le 1ᵉʳ mars 2020.'''
+'''Mozilla est passé à une solution [[Matrix]] pour ses canaux de discussion. irc.mozilla.org a fermé le 2 mars 2020.'''
+
+'''Contenu obsolète'''
 
 Si vous savez déjà ce qu’est IRC et comment l’utiliser, vous voulez probablement juste savoir quels sont les canaux IRC francophones de Mozilla. Les voilà :
 * [irc://irc.mozilla.org/mozfr #mozfr] pour les réunions de Mozilla fr et de manière générale le travail effectué par les membres de Mozilla fr
