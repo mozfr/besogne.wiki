@@ -91,7 +91,7 @@ Malgré tous nos efforts, il arrive parfois que des gens adoptent des comporteme
 En anglais :
 
 * [#synchronicity:mozilla.org](https://chat.mozilla.org/#/room/#synchronicity:mozilla.org) – pour rapporter les bogues apparaissant lors de la migration entre IRC et Matrix
-* [Page Matrix](https://wiki.mozilla.org/Matrix#Getting_Started "Matrix – Mozilla Wiki") du wiki de Mozilla.
+* [Page Matrix](https://wiki.mozilla.org/Matrix#Getting_Started "Matrix – Mozilla Wiki") du wiki de Mozilla
 * [Introduction à la documentation de Matrix](https://matrix.org/docs/guides/introduction "Introduction – Matrix.org") sur Matrix.org
 * [FAQ de Matrix.org](https://matrix.org/faq/ "FAQ – Matrix.org")
 
