@@ -500,6 +500,11 @@ Sinon <tt>about:config</tt>. Passez la valeur <tt>network.captive-portal-service
 
 https://support.mozilla.org/fr/kb/corriger-disparition-mots-de-passe-cause-avg-security
 
+== Activer Flash == 
+
+https://support.mozilla.org/fr/kb/pourquoi-cliquer-pour-activer-plugins
+
+
 == Android ==
 
 === Problème sous Android ===
