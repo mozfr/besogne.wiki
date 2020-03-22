@@ -8,6 +8,11 @@ Cependant, voici quelques conseils et pistes de lecture qui devraient vous facil
 
 Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mozilla Traduire l’aide de Mozilla] qui vous explique comment commencer, le fonctionnement de SUMO, comment bien choisir son article et utiliser l’interface de traduction. Vous y trouverez aussi des ressources supplémentaires pour réaliser une bonne traduction.
 
+Voici aussi des conseils pour une bonne langue française :
+* [https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction Guide stylistique pour la traduction]
+* [https://support.mozilla.org/fr/kb/mieux-traduire-en-francais-les-termes-anglais Mieux traduire en français les termes anglais]
+* [https://lite.framacalc.org/glossaire-sumo Glossaire SUMO sur Framacalc]
+
 ==Discuter avec les autres membres de l’équipe de traduction==
 
 Pour discuter de la localisation de SUMO, rejoignez le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
