@@ -80,14 +80,12 @@ https://support.mozilla.org/fr/kb/autoriser-bloquer-cookies-preferences-sites
 === Les sites internet disent que les cookies sont bloqués – les débloquer ===
 https://support.mozilla.org/fr/kb/sites-disent-cookies-bloques-les-debloquer
 
-
 === Désactiver les cookies tiers ===
 
 https://support.mozilla.org/fr/kb/desactiver-cookies-tiers
 
 === Protection renforcée contre le pistage ===
 https://support.mozilla.org/fr/kb/protection-renforcee-contre-pistage-firefox-ordinateur
-
 
 === Problème de permissions avec le micro ===
 
@@ -117,7 +115,6 @@ Click the cog on the new tab page >> Uncheck Show Sponsored Stories >> Done.</bl
 lien court :
 
 == Sécurité ==
-
 
 === J’ai le message suivant : "risque probable de sécurité" ou "Votre connexion n’est pas sécurisée" // Your connection is not secure ===
 
@@ -170,6 +167,10 @@ Comment fonctionnent les protections contre l'hameçonnage et les logiciels malv
 https://support.mozilla.org/fr/kb/firefox-monitor-faq
 
 lien court :
+
+=== Navigation sécurisée ===
+
+Navigation sécurisée et implcation de Google : [https://blog.mozfr.org/post/2016/04/Comment-fonctionne-blocage-sites-malveillants-Firefox-navigation-securisee Comment fonctionne le blocage des sites malveillants dans Firefox (7 avr. 2016) Communauté Mozilla francophone] (traduction du billet de François Marier de Mozilla)
 
 == Compte Firefox ==
 
