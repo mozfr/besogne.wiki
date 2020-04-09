@@ -398,6 +398,9 @@ https://support.mozilla.org/fr/kb/barre-personnelle-afficher-sites-favoris
 
 lien court : http://mzl.la/172YwXE
 
+=== Revenir à l'ancienne barre d'adresse (Firefox 75) ===
+
+https://www.ghacks.net/2020/04/08/how-to-restore-the-old-firefox-address-bar/
 
 === Définir sa page d’accueil ===
 
