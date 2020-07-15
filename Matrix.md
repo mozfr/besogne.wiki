@@ -1,4 +1,4 @@
-Si vous connaissez déjà Matrix, Riot et consorts, voici tout de suite les __salons francophones__ :
+Si vous connaissez déjà Matrix, Element (anciennement Riot) et consorts, voici tout de suite les __salons francophones__ :
 
 * [mozfr](https://chat.mozilla.org/#/room/#mozfr:mozilla.org) est le salon pour le travail de la communauté Mozilla francophone
 * [l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter de la traduction de logiciels et sites de Mozilla en français
@@ -12,7 +12,7 @@ Sinon, voici nos explications :
 
 Jusqu’au 1ᵉʳ mars 2020, Mozilla avait un serveur [IRC](https://fr.wikipedia.org/wiki/Internet_Relay_Chat "Internet Relay Chat – Wikipédia") pour les discussions en temps réel.
 
-Mozilla a choisi le protocole Matrix avec le client Riot hébergé avec la solution Modular.IM de la société New Vector pour le remplacer. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
+Mozilla a choisi le protocole Matrix avec le client Element hébergé avec la solution _Element Matrix Services_ de la société Element pour le remplacer. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
 
 ## Qu’est-ce que Matrix ?
 
@@ -34,7 +34,7 @@ Matrix.org propose une [liste des principaux clients](https://matrix.org/docs/pr
 
 Il y a des clients web, des applications mobiles, des logiciels pour ordinateur, des terminaux pour ligne de commande… et il existe des clients pour les principaux systèmes d’exploitation et pour d’autres plus confidentiels.
 
-Les clients les plus avancés sont ceux de Riot.im. Leur éditeur est la société à la base du protocole Matrix. Ils sont _open source_.
+Les clients les plus avancés sont ceux de Riot.im (bientôt renommé en Element). Leur éditeur est la société à la base du protocole Matrix. Ils sont _open source_.
 
 Pour utiliser le client web, rendez-vous sur [chat.mozilla.org](https://chat.mozilla.org) dans votre navigateur.
 
@@ -46,12 +46,13 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through.">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
 <li>Riot.im sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Riot.im – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Riot.im – F-Droid - Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li>RiotX, le client de nouvelle génération pour Android en version bêta, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="RiotX – Client Matrix nouvelle génération – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX – F-Droid - Free and Open Source Android App Repository">F-Droid</a>
+<li>RiotX, le client de nouvelle génération pour Android, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="RiotX – Client Matrix nouvelle génération – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX – F-Droid - Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Riot iOS</a></li>
+<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Element (previously Riot.im) pour iOS</a></li>
 <li>
-<a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python">instructions d’authentification unique</a>)</li>
-<li><a href="https://github.com/tulir/gomuks" hreflang="fr" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
+<a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
+<li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
+<li><a href="https://github.com/quotient-im/Quaternion" title="quotient-im/Quaternion: A Qt5-based IM client for Matrix" hreflang="en">Quaternion</a>, client basé sur Qt5 pour Windows, Linux et macOS</li>
 </ul></td>
 <td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot">pages de Riot</a> et de Mozilla, ne recevra plus de nouvelles fonctionnalités.</td>
 </tr>
@@ -70,8 +71,8 @@ _Voir les tutoriels de connexion [ci-dessous](#tutoriels)._
 
 ### Paramètres de connexion
 
-* Serveur d’accueil (_homeserver_) :  https://mozilla.modular.im
-* Serveur d’identité (_identity server_) :  https://vector.im
+* Serveur d’accueil (_homeserver_) : https://mozilla.modular.im
+* Serveur d’identité (_identity server_) : https://vector.im
 
 
 ## Directives relatives à la participation communautaire de Mozilla
@@ -97,4 +98,4 @@ En anglais :
 
 En français :
 
-* [Riot – Documentation utilisateur](https://wiki.drycat.fr/riot/users/ "Riot – Documentation utilisateur – WIki — DryCat.fr") du wiki de DryCat.fr
+* [Riot – documentation utilisateur](https://wiki.drycat.fr/riot/users/ "Riot – Documentation utilisateur – WIki — DryCat.fr") du wiki de DryCat.fr
