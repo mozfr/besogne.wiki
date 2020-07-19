@@ -44,7 +44,7 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <tr style="border: none;"><td width="60%" style="border: none;">
 <ul>
 <li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through.">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
-<li>Element (_previously Riot.im_) sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element (Riot.im) – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Element (Riot.im) — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
+<li>Element (<i lang="en">previously Riot.im</i>) sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element (Riot.im) – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Element (Riot.im) — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
 </li>
 <li>[Old] RiotX (accès anticipé), le client de nouvelle génération pour Android, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="[Old] RiotX – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
 </li>
