@@ -48,7 +48,7 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 </li>
 <li>[Old] RiotX (accès anticipé), l’ex-client de nouvelle génération pour Android, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="[Old] RiotX – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Element (previously Riot.im) pour iOS</a></li>
+<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Element (<i lang="en">previously Riot.im</i>) pour iOS</a></li>
 <li>
 <a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
 <li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
