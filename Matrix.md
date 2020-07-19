@@ -54,7 +54,7 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
 <li><a href="https://github.com/quotient-im/Quaternion" title="quotient-im/Quaternion: A Qt5-based IM client for Matrix" hreflang="en">Quaternion</a>, client basé sur Qt5 pour Windows, Linux et macOS</li>
 </ul></td>
-<td>RiotX pour Android est <strong>l’avenir de Riot sur Android</strong>. Il est construit sur de nouvelles bases. Il n’a cependant pas atteint la parité de fonctionnalités avec Riot.im qui, bien que toujours conseillé sur les <a href="https://about.riot.im/downloads" title="Downloads – Riot">pages de Riot</a> et de Mozilla, ne recevra plus de nouvelles fonctionnalités.</td>
+<td>RiotX pour Android, construit sur de nouvelles bases, est sorti de bêta. Cette version désormais connue sous le nom d’Element est seule indiquée sur les <a href="https://element.io/get-started" title="Download Element Group Chat App Free – secure end-to-end encryption messaging and video calls for teams on iOS and Android">pages d’Element</a>.</td>
 </tr>
 </table>
 
