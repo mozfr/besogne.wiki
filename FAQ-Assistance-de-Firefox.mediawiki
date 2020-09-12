@@ -264,7 +264,7 @@ lien court : http://mzl.la/152VFwM
 
 https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
-=== Bloquer ou autoriser la lecture automatique 
+=== Bloquer ou autoriser la lecture automatique ===
 
 https://support.mozilla.org/fr/kb/autoriser-bloquer-lecture-automatique-medias
 
@@ -287,8 +287,6 @@ lien court :
 https://support.mozilla.org/fr/kb/modifier-supprimer-identifiant-firefox-lockwise-ordinateur
 
 lien court : 
-
-
 
 
 == Onglets ==
@@ -479,6 +477,15 @@ lien court :
 https://support.mozilla.org/fr/kb/notifications-web-push-firefox
 
 lien court : http://mzl.la/20jwSoU
+
+== Migration (Chrome, Edge…) ==
+
+=== Chrome ===
+
+Bonjour,
+À l’installation, Firefox vous proposera d’importer vos données de Chrome (pas uniquement les favoris) https://support.mozilla.org/fr/kb/passer-de-chrome-a-firefox
+Vous pouvez le faire ensuite aussi https://support.mozilla.org/fr/kb/importer-favoris-chrome
+Bien à vous,
 
 == Divers ==
 
