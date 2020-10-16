@@ -11,7 +11,7 @@ https://support.mozilla.org/fr/kb/resoudre-problemes-firefox-mode-sans-echec
 
 lien court : http://mzl.la/1xKrE7R
 
-=== Réinitialiser Firefox ===
+=== Réparer/réinitialiser Firefox ===
 
 Réparer Firefox – réinitialiser les modules et les paramètres https://support.mozilla.org/fr/kb/reparer-firefox-reinitialiser-modules-parametres
 
