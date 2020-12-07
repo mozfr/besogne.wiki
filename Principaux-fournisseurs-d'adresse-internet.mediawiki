@@ -62,11 +62,11 @@ Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''995'''**||SSL/TLS||Mot de passe chiffré
+|POP||pop.free.fr*||prénom.nom (avec ou sans @free.fr)||'''995'''**||SSL/TLS||Mot de passe chiffré
 |-
-|IMAP||imap.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''993'''**||SSL/TLS||Mot de passe chiffré
+|IMAP||imap.free.fr*||prénom.nom (avec ou sans @free.fr)||'''993'''**||SSL/TLS||Mot de passe chiffré
 |-
-|SMTP||smtp.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''465'''**||SSL/TLS||Mot de passe chiffré
+|SMTP||smtp.free.fr*||prénom.nom (avec ou sans @free.fr)||'''465'''**||SSL/TLS||Mot de passe chiffré
 |}
 (*) fonctionne aussi avec '''online''' à la place de '''free'''.<br>
 (**) ou 587 et '''Aucune''' dans Sécurité de connexion, ou bien avec des serveurs non sécurisés :
@@ -81,24 +81,24 @@ Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.h
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.sfr.fr||prénom.nom&#64;neuf.fr ||'''995'''||SSL/TLS ||Mot de passe normal
+|POP||pop.sfr.fr||prénom.nom&#64;neuf.fr||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP||imap.sfr.fr||prénom.nom&#64;neuf.fr ||'''993'''||SSL/TLS || Mot de passe normal
+|IMAP||imap.sfr.fr||prénom.nom&#64;neuf.fr||'''993'''||SSL/TLS||Mot de passe normal
 |-
-|SMTP||smtp.sfr.fr||prénom.nom&#64;neuf.fr ||'''465'''||SSL/TLS ||Mot de passe normal
+|SMTP||smtp.sfr.fr||prénom.nom&#64;neuf.fr||'''465'''||SSL/TLS||Mot de passe normal
 |}
 
 ==Numericable==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.numericable.fr || prénom.nom || '''110''' || Aucune || Mot de passe normal
+|POP||pop.numericable.fr||prénom.nom||'''110'''||Aucune||Mot de passe normal
 |-
-|IMAP || imap.numericable.fr || prénom.nom || '''143''' || Aucune || Mot de passe normal
+|IMAP||imap.numericable.fr||prénom.nom||'''143'''||Aucune||Mot de passe normal
 |-
-|SMTP || smtp.numericable.fr || adresse_complète || '''25''' || Aucune || Mot de passe normal
+|SMTP||smtp.numericable.fr||adresse_complète||'''25'''||Aucune||Mot de passe normal
 |-
-| ou || smtps.numericable.fr || adresse_complète || '''587''' ||STARTTLS || Mot de passe normal
+|ou||smtps.numericable.fr||adresse_complète||'''587'''||STARTTLS||Mot de passe normal
 |}
 
 Source : [http://assistance.numericable.fr/Les-adresses-de-serveur-de.html Assistance Numericable]
@@ -120,9 +120,9 @@ Source : [http://assistance.orange.fr/configurer-un-logiciel-de-messagerie-en-im
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.sfr.fr||prénom.nom&#64;sfr.fr||'''995'''||SSL/TLS ||Mot de passe normal
+|POP||pop.sfr.fr||prénom.nom&#64;sfr.fr||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP||imap.sfr.fr||prénom.nom&#64;sfr.fr||'''993'''||SSL/TLS || Mot de passe normal
+|IMAP||imap.sfr.fr||prénom.nom&#64;sfr.fr||'''993'''||SSL/TLS||Mot de passe normal
 |-
 |SMTP||smtp.sfr.fr||prénom.nom&#64;sfr.fr||'''465'''||SSL/TLS||Mot de passe normal
 |}
@@ -136,11 +136,11 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.aol.com || prénom.nom || '''995''' || SSL/TLS || Mot de passe normal
+|POP||pop.aol.com||prénom.nom||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP || imap.aol.com || prénom.nom || '''993''' || SSL/TLS || Mot de passe normal
+|IMAP||imap.aol.com||prénom.nom||'''993'''||SSL/TLS||Mot de passe normal
 |-
-|SMTP || smtp.aol.com || prénom.nom&#64;aol.fr*|| '''587''' || STARTTLS || Mot de passe normal
+|SMTP||smtp.aol.com||prénom.nom&#64;aol.fr*||'''587'''||STARTTLS||Mot de passe normal
 |}
 (*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi.
 
@@ -181,11 +181,11 @@ Source : [http://help.gmx.com/mail/overview/pop3/thunderbird3/?si=m0Wkx.1rF9Oi.3
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.laposte.net || prénom.nom || '''995''' || SSL/TLS || Mot de passe normal
+|POP||pop.laposte.net||prénom.nom||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP || imap.laposte.net || prénom.nom || '''993 ''' || SSL/TLS || Mot de passe normal
+|IMAP||imap.laposte.net||prénom.nom||'''993 '''||SSL/TLS||Mot de passe normal
 |-
-|SMTP || smtp.laposte.net || prénom.nom || '''465''' || SSL/TLS || Mot de passe normal
+|SMTP||smtp.laposte.net||prénom.nom||'''465'''||SSL/TLS||Mot de passe normal
 |}
 
 Depuis 2014 et le déploiement d’une nouvelle version du webmail, il est possible de synchroniser entre Laposte.net et Thunderbird :
@@ -193,13 +193,13 @@ Depuis 2014 et le déploiement d’une nouvelle version du webmail, il est possi
 * votre agenda, via CalDav
 Pour plus de détails, consultez [https://forums.mozfr.org/viewtopic.php?p=805088#p805088 cette discussion sur mozfr].
 
-Source : [http://aide.laposte.net/ Aide en ligne de Laposte.net]
+Source : [https://aide.laposte.net/ Aide en ligne de Laposte.net]
 
-==Net-C (ex netcourrier)==
+==Net-C (ex-netcourrier)==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || '''pas de POP en gratuit ''' |||| || ||
+|POP||'''pas de POP en gratuit '''|| - || - || - || -
 |-
 |IMAP||imap.netcourrier.com||adresse_complète||'''143'''|| STARTTLS || Mot de passe normal
 |-
@@ -210,7 +210,7 @@ Source : [http://aide.laposte.net/ Aide en ligne de Laposte.net]
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || ''' ''' |||| || ||
+|POP|| - || - || - || - || - 
 |-
 |IMAP||webmail.ntymail.com||adresse_complète||'''993'''|| SSL/TLS || Mot de passe normal
 |-
@@ -221,11 +221,11 @@ Source : [http://aide.laposte.net/ Aide en ligne de Laposte.net]
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop3.openmailbox.org||adresse_complète|| '''110''' || STARTTLS || Mot de passe normal
+|POP|| pop3.openmailbox.org||adresse_complète||'''110''' ||STARTTLS||Mot de passe normal
 |-
-|IMAP||imap.openmailbox.org||adresse_complète||'''993 ''' (*)|| SSL/TLS || Mot de passe normal
+|IMAP||imap.openmailbox.org||adresse_complète||'''993'''*||SSL/TLS ||Mot de passe normal
 |-
-|SMTP|| smtp.openmailbox.org||adresse_complète||'''465'''(**)|| SSL/TLS || Mot de passe normal
+|SMTP|| smtp.openmailbox.org||adresse_complète||'''465'''**||SSL/TLS||Mot de passe normal
 |}
 (*) ou '''143''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
 (**) ou '''587''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
@@ -275,7 +275,7 @@ Pour plus de détails sur la façon de configurer Yahoo! avec Thunderbird, les p
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || '''pas de POP chez Zaclys''' |||| || ||
+|POP || '''pas de POP chez Zaclys'''|| - || - || - || -
 |-
 |IMAP||imap.zaclys.net||12345(*)||'''143'''|| STARTTLS || Mot de passe chiffré
 |-
