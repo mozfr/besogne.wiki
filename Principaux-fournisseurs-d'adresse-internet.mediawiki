@@ -201,9 +201,12 @@ Source : [https://aide.laposte.net/ Aide en ligne de Laposte.net]
 |-
 |POP||'''pas de POP en gratuit '''|| - || - || - || -
 |-
-|IMAP||mail.mailo.com||adresse_complète||'''993'''|| SSL/TLS || Mot de passe normal
+|IMAP||mail.mailo.com||adresse_complète||'''993*'''|| SSL/TLS || Mot de passe normal
 |-
-|SMTP||mail.mailo.com||adresse_complète||'''465'''|| SSL/TLS ||Mot de passe normal
+|SMTP||mail.mailo.com||adresse_complète||'''465*'''|| SSL/TLS ||Mot de passe normal
+'''Aucune''' dans Sécurité de connexion, ou bien avec des serveurs non sécurisés :
+* Serveur IMAP : port 143
+* Serveur SMTP : port 587
 |}
 
 ==Ntymail/Newmanity==
