@@ -1,13 +1,14 @@
 __TOC__
 
 = Préambule=
-Chaque [https://fr.wikipedia.org/wiki/Fournisseur_d%27acc%C3%A8s_%C3%A0_Internet fournisseur d’accès à Internet (FAI)] a une configuration différente pour se connecter à ses serveurs de messagerie. 
+Chaque [https://fr.wikipedia.org/wiki/Fournisseur_d%27acc%C3%A8s_%C3%A0_Internet fournisseur d’accès à Internet (FAI)] a une configuration différente pour se connecter à ses serveurs de messagerie.
+
 Cet article récapitule les paramètres de compte des principaux fournisseurs d’adresses à Internet et services de messagerie francophones.
 La fonction de [https://support.mozilla.org/fr/kb/configuration-automatique-de-compte Configuration automatique de compte] de Thunderbird devrait normalement vous éviter d’avoir à chercher ces renseignements, mais si vous avez un doute ou si vous n’arrivez pas à envoyer ou recevoir vos messages, alors vous pourriez avoir besoin de vérifier ces paramètres.
 
 '''Note :''' les sites des FAI sont la meilleure source d’information sur les paramètres de connexion.
 
-Le nom d’utilisateur qui est demandé est généralement soit votre adresse de courriel complète (par exemple ''<nowiki>prénom.nom@laposte.net</nowiki>''), soit la première partie de cette adresse (par exemple, ''prénom.nom'').
+Le nom d’utilisateur qui est demandé est généralement soit votre adresse de courriel complète (par exemple ''prénom.nom&#64;laposte.net''), soit la première partie de cette adresse (par exemple, ''prénom.nom'').
 
 La plupart des fournisseurs d’adresses acceptent à la fois l’utilisation de paramètres sécurisés et non sécurisés. Lorsque c’est le cas, seules les configurations sécurisées sont listées afin d’orienter de préférence les utilisateurs et utilisatrices vers ces protocoles.
 
@@ -19,14 +20,13 @@ La plupart des fournisseurs d’adresses acceptent à la fois l’utilisation de
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.aliceadsl.fr || prenom.nom@aliceadsl.fr || '''110''' || Aucune || Mot de passe normal
+|POP || pop.aliceadsl.fr || prénom.nom&#64;aliceadsl.fr || '''110''' || Aucune || Mot de passe normal
 |-
-|IMAP || imap.aliceadsl.fr || prenom.nom@aliceadsl.fr || '''143''' || Aucune || Mot de passe normal
+|IMAP || imap.aliceadsl.fr || prénom.nom&#64;aliceadsl.fr || '''143''' || Aucune || Mot de passe normal
 |-
-|SMTP || smtp.aliceadsl.fr || prenom.nom@aliceadsl.fr || '''587''' || Aucune || Mot de passe normal
+|SMTP || smtp.aliceadsl.fr || prénom.nom&#64;aliceadsl.fr || '''587''' || Aucune || Mot de passe normal
 |}
-Source :
-* [http://www.alicebox.fr/assistance/1640-alicebox-configurer-votre-compte-alice-avec-mozilla-thunderbird-3-configurer-votre-compte-de-messagerie-alice-3.html Le site d’assistance d’Alice]
+Source : [http://www.alicebox.fr/assistance/1640-alicebox-configurer-votre-compte-alice-avec-mozilla-thunderbird-3-configurer-votre-compte-de-messagerie-alice-3.html Le site d’assistance d’Alice]
 
 ==Bouygues Telecom (Bbox)==
 {|
@@ -34,12 +34,11 @@ Source :
 |-
 |POP || pop3.bbox.fr || adresse_complète || '''995''' || SSL/TLS || Mot de passe chiffré
 |-
-|IMAP || imap4.bbox.fr || prenom.nom || '''993''' || SSL/TLS || Mot de passe chiffré
+|IMAP || imap4.bbox.fr || prénom.nom || '''993''' || SSL/TLS || Mot de passe chiffré
 |-
-|SMTP || smtp.bbox.fr || prenom.nom || '''587''' || SSL/TLS || Mot de passe chiffré
+|SMTP || smtp.bbox.fr || prénom.nom || '''587''' || SSL/TLS || Mot de passe chiffré
 |}
-Sources :
-* [http://www.assistance.bouyguestelecom.fr/internet-bbox/envoi-reception-email/logiciel-messagerie-emails-bbox Assistance Bouygues Telecom]
+Sources : [http://www.assistance.bouyguestelecom.fr/internet-bbox/envoi-reception-email/logiciel-messagerie-emails-bbox Assistance Bouygues Telecom]
 
 ==Darty==
 Le service de courriel de Darty utilise maintenant une version personnalisée d’Hotmail. Pour l’utiliser, vous devez avoir activé au préalable votre adresse @dbmail.com sur la nouvelle messagerie DartyBox Hotmail. Si ce n’est pas encore fait, [http://www.darty.com/dartybox/nouveau_webmail/ident.html cliquez sur ce lien].
@@ -48,11 +47,11 @@ Les paramètres de compte sont maintenant les suivants :
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop3.live.com ||prenom.nom@dbmail.com||'''995'''||SSL/TLS || Mot de passe normal
+|POP||pop3.live.com||prénom.nom&#64;dbmail.com||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP|| -|| -||-|| - || -
+|IMAP|| - || - || - || - || -
 |-
-|SMTP|| smtp.live.com || prenom.nom@dbmail.com || '''587''' || STARTTLS || Mot de passe normal
+|SMTP||smtp.live.com||prénom.nom&#64;dbmail.com||'''587'''||STARTTLS||Mot de passe normal
 |}
 
 Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-thunderbird-suite-migration-adresse-mail Configuration du logiciel de messagerie Thunderbird suite à la migration de mon adresse mail].
@@ -61,65 +60,69 @@ Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''995'''||SSL/TLS ||Mot de passe normal
+|POP||pop.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''995'''**||SSL/TLS||Mot de passe chiffré
 |-
-|IMAP||imap.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''993'''||SSL/TLS ||Mot de passe normal
+|IMAP||imap.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''993'''**||SSL/TLS||Mot de passe chiffré
 |-
-|SMTP||smtp.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''465''' (**)|| SSL/TLS || Mot de passe chiffré
+|SMTP||smtp.free.fr (*)||prénom.nom (avec ou sans @free.fr)||'''465'''**||SSL/TLS||Mot de passe chiffré
 |}
 (*) fonctionne aussi avec '''online''' à la place de '''free'''.<br>
-(**) ou 587 et '''Aucune''' dans Sécurité de connexion.<br>
+(**) ou 587 et '''Aucune''' dans Sécurité de connexion, ou bien avec des serveurs non sécurisés :
+* Serveur POP : port 110
+* Serveur IMAP : port 143
+* Serveur SMTP : port 25
 (**) au préalable, il faut impérativement '''activer le SMTP''' [http://www.free.fr/assistance/2406.html sur le site de Free].
 
-Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free].
+Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free] et l’article [https://www.free.fr/assistance/2513.html eMail (avancé) : serveur IMAP sécurisé SSL]
 
 ==Neuf/SFR==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.sfr.fr||prenom.nom@neuf.fr ||'''995'''||SSL/TLS ||Mot de passe normal
+|POP||pop.sfr.fr||prénom.nom&#64;neuf.fr ||'''995'''||SSL/TLS ||Mot de passe normal
 |-
-|IMAP||imap.sfr.fr||prenom.nom@neuf.fr ||'''993'''||SSL/TLS || Mot de passe normal
+|IMAP||imap.sfr.fr||prénom.nom&#64;neuf.fr ||'''993'''||SSL/TLS || Mot de passe normal
 |-
-|SMTP||smtp.sfr.fr||prenom.nom@neuf.fr ||'''465'''||SSL/TLS ||Mot de passe normal
+|SMTP||smtp.sfr.fr||prénom.nom&#64;neuf.fr ||'''465'''||SSL/TLS ||Mot de passe normal
 |}
 
 ==Numericable==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.numericable.fr || prenom.nom || '''110''' || Aucune || Mot de passe normal
+|POP || pop.numericable.fr || prénom.nom || '''110''' || Aucune || Mot de passe normal
 |-
-|IMAP || imap.numericable.fr || prenom.nom || '''143''' || Aucune || Mot de passe normal
+|IMAP || imap.numericable.fr || prénom.nom || '''143''' || Aucune || Mot de passe normal
 |-
 |SMTP || smtp.numericable.fr || adresse_complète || '''25''' || Aucune || Mot de passe normal
 |-
 | ou || smtps.numericable.fr || adresse_complète || '''587''' ||STARTTLS || Mot de passe normal
 |}
+
 Source : [http://assistance.numericable.fr/Les-adresses-de-serveur-de.html Assistance Numericable]
 
 ==Orange (ex-Wanadoo)==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.orange.fr ||prenom.nom||'''995'''|| SSL/TLS ||Mot de passe normal
+|POP||pop.orange.fr ||prénom.nom||'''995''' ou '''110'''||SSL/TLS||Mot de passe chiffré
 |-
-|IMAP||imap.orange.fr ||prenom.nom||'''993'''|| SSL/TLS || Mot de passe normal
+|IMAP||imap.orange.fr ||prénom.nom||'''993''' ou '''143'''||SSL/TLS|| Mot de passe chiffré
 |-
-|SMTP||smtp.orange.fr ||prenom.nom||'''465''' || SSL/TLS ||Mot de passe normal
+|SMTP||smtp.orange.fr ||prénom.nom||'''465'''||SSL/TLS||Mot de passe chiffré
 |}
 
-Source : [http://assistance.orange.fr/configurer-un-logiciel-de-messagerie-en-imap-2863.php « Configurer un logiciel de messagerie » sur l’assistance d’Orange]
+Source : [http://assistance.orange.fr/configurer-un-logiciel-de-messagerie-en-imap-2863.php « Configurer un logiciel de messagerie »], [https://assistance.orange.fr/ordinateurs-peripheriques/installer-et-utiliser/l-utilisation-du-mail-et-du-cloud/les-logiciels-de-messagerie/thunderbird/thunderbird-pc-creer-un-compte-de-messagerie_65963-66803 Thunderbird (PC) : créer un compte de messagerie], [https://assistance.orange.fr/mobile-tablette/tous-les-mobiles-et-tablettes/installer-et-utiliser/utiliser-internet-mail-et-cloud/mail/l-application-mail-orange/parametrer-et-configurer/mail-orange-configurer-votre-messagerie-pour-retrouver-vos-mails-en-mobilite_45533-46346 Mail Orange : configurer votre messagerie pour retrouver vos mails en mobilité] et [https://assistance.orange.fr/mobile-tablette/tous-les-mobiles-et-tablettes/installer-et-utiliser/utiliser-internet-mail-et-cloud/mail/l-application-mail-orange/parametrer-et-configurer/comment-configurer-les-serveurs-sortants-et-entrants-des-principaux-comptes-mails-_47992-48856 Comment configurer les serveurs sortants et entrants des principaux comptes mails ?] sur l’assistance d’Orange
 
 ==SFR==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.sfr.fr||prenom.nom@sfr.fr||'''995'''||SSL/TLS ||Mot de passe normal
+|POP||pop.sfr.fr||prénom.nom&#64;sfr.fr||'''995'''||SSL/TLS ||Mot de passe normal
 |-
-|IMAP||imap.sfr.fr||prenom.nom@sfr.fr||'''993'''||SSL/TLS || Mot de passe normal
+|IMAP||imap.sfr.fr||prénom.nom&#64;sfr.fr||'''993'''||SSL/TLS || Mot de passe normal
 |-
-|SMTP||smtp.sfr.fr||prenom.nom@sfr.fr||'''465'''||SSL/TLS||Mot de passe normal
+|SMTP||smtp.sfr.fr||prénom.nom&#64;sfr.fr||'''465'''||SSL/TLS||Mot de passe normal
 |}
 
 Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveurs de messagerie SFR]
@@ -131,13 +134,13 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.aol.com || prenom.nom || '''995''' || SSL/TLS || Mot de passe normal
+|POP || pop.aol.com || prénom.nom || '''995''' || SSL/TLS || Mot de passe normal
 |-
-|IMAP || imap.aol.com || prenom.nom || '''993''' || SSL/TLS || Mot de passe normal
+|IMAP || imap.aol.com || prénom.nom || '''993''' || SSL/TLS || Mot de passe normal
 |-
-|SMTP || smtp.aol.com || prenom.nom@aol.fr (*)|| '''587''' || STARTTLS || Mot de passe normal
+|SMTP || smtp.aol.com || prénom.nom&#64;aol.fr (*)|| '''587''' || STARTTLS || Mot de passe normal
 |}
-* (*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi.
+(*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi.
 
 ==Gmail==
 {|
@@ -151,22 +154,22 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 |}
 
 (*) Vérifiez dans les paramètres que le transfert '''POP''' (ou l''''IMAP''') soit bien activé dans Gmail.<br>
-(**) [http://support.google.com/mail/bin/answer.py?hl=fr&hlrm=en&answer=13287 le SMTP de Gmail supporte ces 2 protocoles]<br>
+(**) [http://support.google.com/mail/bin/answer.py?hl=fr&hlrm=en&answer=13287 le SMTP de Gmail prend en charge ces deux protocoles]<br>
 (1) le '''@gmail.com''' n’est pas obligatoire.
 
 Source : [http://support.google.com/mail/?hl=fr Centre d’aide Gmail]
 
-Vous pouvez aussi consulter l’article de la base de connaissance intitulé [[thunderbird et gmail]] pour plus de détails.
+Vous pouvez aussi consulter l’article de la base de connaissance intitulé [https://support.mozilla.org/fr/kb/thunderbird-et-gmail Thunderbird et Gmail] pour plus de détails.
 
 ==Gmx==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP||pop.gmx.com||prenom.nom@gmx.fr||'''995'''||SSL/TLS||Mot de passe normal
+|POP||pop.gmx.com||prénom.nom&#64;gmx.fr||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP||imap.gmx.com||prenom.nom@gmx.fr||'''993'''|| SSL/TLS||Mot de passe normal
+|IMAP||imap.gmx.com||prénom.nom&#64;gmx.fr||'''993'''|| SSL/TLS||Mot de passe normal
 |-
-|SMTP||mail.gmx.com||prenom.nom@gmx.fr||'''465'''||SSL/TLS ||Mot de passe normal
+|SMTP||mail.gmx.com||prénom.nom&#64;gmx.fr||'''465'''||SSL/TLS ||Mot de passe normal
 |}
 
 Source : [http://help.gmx.com/mail/overview/pop3/thunderbird3/?si=m0Wkx.1rF9Oi.3mF7wL.m** Configuration de Mozilla Thunderbird]
@@ -176,11 +179,11 @@ Source : [http://help.gmx.com/mail/overview/pop3/thunderbird3/?si=m0Wkx.1rF9Oi.3
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP || pop.laposte.net || prenom.nom || '''995''' || SSL/TLS || Mot de passe normal
+|POP || pop.laposte.net || prénom.nom || '''995''' || SSL/TLS || Mot de passe normal
 |-
-|IMAP || imap.laposte.net || prenom.nom || '''993 ''' || SSL/TLS || Mot de passe normal
+|IMAP || imap.laposte.net || prénom.nom || '''993 ''' || SSL/TLS || Mot de passe normal
 |-
-|SMTP || smtp.laposte.net || prenom.nom || '''465''' || SSL/TLS || Mot de passe normal
+|SMTP || smtp.laposte.net || prénom.nom || '''465''' || SSL/TLS || Mot de passe normal
 |}
 
 Depuis 2014 et le déploiement d’une nouvelle version du webmail, il est possible de synchroniser entre Laposte.net et Thunderbird :
@@ -188,8 +191,7 @@ Depuis 2014 et le déploiement d’une nouvelle version du webmail, il est possi
 * votre agenda, via CalDav
 Pour plus de détails, consultez [https://forums.mozfr.org/viewtopic.php?p=805088#p805088 cette discussion sur mozfr].
 
-Source :
-*[http://aide.laposte.net/ Aide en ligne de Laposte.net]
+Source : [http://aide.laposte.net/ Aide en ligne de Laposte.net]
 
 ==Net-C (ex netcourrier)==
 {|
@@ -226,8 +228,7 @@ Source :
 (*) ou '''143''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
 (**) ou '''587''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
 
-Source :
-[https://www.openmailbox.org/ OpenMailbox.org]
+Source : [https://www.openmailbox.org/ OpenMailbox.org]
 
 ==Outlook.com (ex Hotmail/Live)==
 {|
@@ -255,11 +256,11 @@ Source : [http://aidemail.voila.fr/ Aide Voila Mail]
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP(*)||pop.mail.yahoo.com||prenom.nom||'''995'''||SSL/TLS||Mot de passe normal
+|POP(*)||pop.mail.yahoo.com||prénom.nom||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP||imap.mail.yahoo.com||prenom.nom||'''993'''|| SSL/TLS ||Mot de passe normal
+|IMAP||imap.mail.yahoo.com||prénom.nom||'''993'''|| SSL/TLS ||Mot de passe normal
 |-
-|SMTP||smtp.mail.yahoo.com||prenom.nom||'''465'''||SSL/TLS ||Mot de passe normal
+|SMTP||smtp.mail.yahoo.com||prénom.nom||'''465'''||SSL/TLS ||Mot de passe normal
 |}
 
 (*) Ne pas oublier d’activer le transfert '''POP''' dans les Options de Yahoo!
@@ -281,4 +282,5 @@ Pour plus de détails sur la façon de configurer Yahoo! avec Thunderbird, les p
 
 (*) C’est obligatoirement la '''suite de chiffres de l’adresse primaire''', mais vous pouvez, et c’est conseillé, ajouter des adresses secondaires.<br>
 Ensuite, il faudra ajouter ces adresses secondaires dans les identités (alias) de Thunderbird.
+
 D’autres [https://mail.zaclys.com/ informations sur le site de Zaclys.com].
