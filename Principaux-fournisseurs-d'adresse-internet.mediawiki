@@ -195,7 +195,7 @@ Pour plus de détails, consultez [https://forums.mozfr.org/viewtopic.php?p=80508
 
 Source : [https://aide.laposte.net/ Aide en ligne de Laposte.net]
 
-==Net-C (ex-netcourrier)==
+==Mailo (ex Net-C et netcourrier)==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
