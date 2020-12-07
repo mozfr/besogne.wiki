@@ -140,7 +140,7 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 |-
 |IMAP || imap.aol.com || prénom.nom || '''993''' || SSL/TLS || Mot de passe normal
 |-
-|SMTP || smtp.aol.com || prénom.nom&#64;aol.fr (*)|| '''587''' || STARTTLS || Mot de passe normal
+|SMTP || smtp.aol.com || prénom.nom&#64;aol.fr*|| '''587''' || STARTTLS || Mot de passe normal
 |}
 (*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi.
 
@@ -148,14 +148,14 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP(*)||pop.gmail.com ou pop.googlemail.com||adresse_complète(1)||'''995'''||SSL/TLS||Mot de passe normal
+|POP*||pop.gmail.com ou pop.googlemail.com||adresse_complète¹||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP(*)||imap.gmail.com ou imap.googlemail.com ||adresse_complète(1)||'''993'''|| SSL/TLS||Mot de passe normal
+|IMAP*||imap.gmail.com ou imap.googlemail.com||adresse_complète¹||'''993'''||SSL/TLS||Mot de passe normal
 |-
-|SMTP||smtp.gmail.com ou smtp.googlemail.com ou mail.gmail.com ||adresse_complète(1)||'''465''' ou '''587''' (**)||TLS/SSL ou STARTTLS ||Mot de passe normal
+|SMTP||smtp.gmail.com ou smtp.googlemail.com ou mail.gmail.com||adresse_complète¹||'''465''' ou '''587'''**||TLS/SSL ou STARTTLS||Mot de passe normal
 |}
 
-(*) Vérifiez dans les paramètres que le transfert '''POP''' (ou l''''IMAP''') soit bien activé dans Gmail.<br>
+(*) Vérifiez dans les paramètres que le transfert '''POP''' (ou l’'''IMAP''') soit bien activé dans Gmail.<br>
 (**) [http://support.google.com/mail/bin/answer.py?hl=fr&hlrm=en&answer=13287 le SMTP de Gmail prend en charge ces deux protocoles]<br>
 (1) le '''@gmail.com''' n’est pas obligatoire.
 
