@@ -201,9 +201,9 @@ Source : [https://aide.laposte.net/ Aide en ligne de Laposte.net]
 |-
 |POP||'''pas de POP en gratuit '''|| - || - || - || -
 |-
-|IMAP||imap.netcourrier.com||adresse_complète||'''143'''|| STARTTLS || Mot de passe normal
+|IMAP||mail.mailo.com||adresse_complète||'''143'''|| STARTTLS || Mot de passe normal
 |-
-|SMTP||smtp.netcourrier.com||adresse_complète||'''587'''|| STARTTLS ||Mot de passe normal
+|SMTP||mail.mailo.com||adresse_complète||'''587'''|| STARTTLS ||Mot de passe normal
 |}
 
 ==Ntymail/Newmanity==
