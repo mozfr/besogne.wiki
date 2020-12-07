@@ -205,7 +205,7 @@ Source : [https://aide.laposte.net/ Aide en ligne de Laposte.net]
 |-
 |SMTP||mail.mailo.com||adresse_complète||'''465*'''|| SSL/TLS ||Mot de passe normal
 |}
-Paramètres du serveur dans les Options (accessibles via la roue dentée en haut à droite) à la rubrique Synchronisation. Cliquez alors sur le bouton Afficher la liste de protocoles. A la ligne POP3, cliquez sur le bouton Paramètres et tout activer.<br>
+Paramètres du serveur dans les Options (accessibles via la roue dentée en haut à droite) à la rubrique Synchronisation. Cliquez alors sur le bouton Afficher la liste de protocoles. Activer les deux premières lignes (IMAP4 / SMTP et POP3 / SMTP).<br>
 Serveurs non sécurisés :
 * Serveur IMAP : port 143
 * Serveur SMTP : port 587
