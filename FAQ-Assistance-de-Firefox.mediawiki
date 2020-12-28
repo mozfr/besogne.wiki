@@ -37,7 +37,7 @@ Si Firefox plante et cela ne vous dérange pas de faire un petit travail de dét
 
 === Firefox consomme trop de mémoire ===
 
-https://support.mozilla.org/fr/kb/firefox-consomme-trop-memoire-ram-y-remedier
+Cet article de l'assistance de Mozilla donne des pistes pour réduire la consommation de RAM https://support.mozilla.org/fr/kb/firefox-consomme-trop-memoire-ram-y-remedier
 
 lien court : http://mzl.la/14BdXZg
 
