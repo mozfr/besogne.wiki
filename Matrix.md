@@ -46,15 +46,12 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through.">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
 <li>Element (<i lang="en">previously Riot.im</i>) sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element (Riot.im) – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Element (Riot.im) — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
 </li>
-<li>[Old] RiotX (accès anticipé), l’ex-client de nouvelle génération pour Android, sur <a href="https://play.google.com/store/apps/details?id=im.vector.riotx" title="[Old] RiotX – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.riotx/" title="RiotX — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
-</li>
 <li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Element (<i lang="en">previously Riot.im</i>) pour iOS</a></li>
 <li>
 <a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
 <li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
 <li><a href="https://github.com/quotient-im/Quaternion" title="quotient-im/Quaternion: A Qt5-based IM client for Matrix" hreflang="en">Quaternion</a>, client basé sur Qt5 pour Windows, Linux et macOS</li>
 </ul></td>
-<td>RiotX pour Android, construit sur de nouvelles bases, est sorti de bêta. Cette version désormais connue sous le nom d’Element est seule indiquée sur les <a href="https://element.io/get-started" title="Download Element Group Chat App Free – secure end-to-end encryption messaging and video calls for teams on iOS and Android">pages d’Element</a>.</td>
 </tr>
 </table>
 
