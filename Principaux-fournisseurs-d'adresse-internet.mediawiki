@@ -1,4 +1,4 @@
-URL raccourci de cette page : [https://bit.ly/serveursmail bit.ly/serveursmail]
+URL raccourcie de cette page : [https://bit.ly/serveursmail bit.ly/serveursmail]
 
 __TOC__
 
@@ -75,7 +75,7 @@ Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-
 * Serveur SMTP : port 25
 (2) au préalable, il faut impérativement '''activer le SMTP''' [http://www.free.fr/assistance/2406.html sur le site de Free].
 
-(3) avec Thunderbird 78, il convient pour l'instant d'utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l'éditeur de configuration (Options/Préférences).
+(3) avec Thunderbird 78, il convient pour l’instant d’utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l’éditeur de configuration (Options/Préférences).
 
 Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free] et l’article [https://www.free.fr/assistance/2513.html eMail (avancé) : serveur IMAP sécurisé SSL]
 
@@ -264,16 +264,16 @@ Source : [http://aidemail.voila.fr/ Aide Voila Mail]
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP(*)||pop.mail.yahoo.com||prénom.nom||'''995'''||SSL/TLS||Mot de passe normal
+|POP*||pop.mail.yahoo.com||adresse_complète*||'''995'''||SSL/TLS||OAuth2
 |-
-|IMAP||imap.mail.yahoo.com||prénom.nom||'''993'''|| SSL/TLS ||Mot de passe normal
+|IMAP||imap.mail.yahoo.com||adresse_complète*||'''993'''|| SSL/TLS ||OAuth2
 |-
-|SMTP||smtp.mail.yahoo.com||prénom.nom||'''465'''||SSL/TLS ||Mot de passe normal
+|SMTP||smtp.mail.yahoo.com||adresse_complète*||'''465''' ou '''587'''||SSL/TLS ||OAuth2
 |}
 
-(*) Ne pas oublier d’activer le transfert '''POP''' dans les Options de Yahoo!
+(*) votre adresse e-mail complète (nom&#64;domaine.com)
 
-Source : [https://fr.aide.yahoo.com/kb/mail-for-desktop/Acc%C3%A9der-%C3%A0-Yahoo-Mail-%C3%A0-l%E2%80%99aide-de-Mozilla%C2%A0Thunderbird-sln3217.html Accéder à Yahoo Mail à l’aide de Mozilla Thunderbird sur Yahoo! France Aide]
+Source : [https://fr.aide.yahoo.com/kb/new-mail-for-desktop/Param%C3%A8tres-d%E2%80%99acc%C3%A8s-POP-et-instructions-pour-Yahoo-Mail-sln4724.html Paramètres d’accès POP et instructions pour Yahoo Mail – New Mail for Desktop Aide]
 
 Pour plus de détails sur la façon de configurer Yahoo! avec Thunderbird, les possibilités d’import-export du carnet d’adresses et de synchronisation de l’agenda, consultez l’article [https://support.mozilla.org/fr/kb/thunderbird-et-yahoo Thunderbird et Yahoo].
 
