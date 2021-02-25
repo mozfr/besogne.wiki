@@ -27,13 +27,13 @@ Nous ne nous répartissons pas les tâches. Chacun choisit ses articles selon so
 
 Dans le [https://support.mozilla.org/fr/localization tableau de bord] apparaissent les articles qui font le plus de vues. Ce n’est pas forcément le bon critère. Certains sujets nouveaux n’ont évidemment pas de vue. Les sujets vraiment prioritaires sont ceux qui sont liés dans l’interface des logiciels et de Firefox en particulier.
 
-Dans le [https://discourse.mozilla.org/c/sumo forum des contributeurs et contributrices], les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]). Par exemple, [https://discourse.mozilla.org/t/firefox-68-and-firefox-ios-18-articles-july-9th/41878 pour Firefox 68].
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]) sur le wiki de Mozilla. Par exemple, [https://wiki.mozilla.org/Support/Firefox86 pour Firefox 86].
 
 Dans la liste qui figure dans le tableau de bord, vous pourriez commencer par un article à l’icône de losange jaune « À mettre à jour » pour apprendre en douceur et vous inspirer de traductions déjà validées.
 
 Bien sûr, vous pouvez aussi vouloir être téméraire et vous lancer dans un article à triangle rouge « Traduction nécessaire ».
 
-En haut du tableau de bord, un menu vous permet de filtrer le contenu par produit. Certains produits ne sont pas prioritaires ou ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network). Au moindre doute, demandez sur notre canal communautaire francophone.
+En haut du tableau de bord, un menu vous permet de filtrer le contenu par produit. Certains produits ne sont pas prioritaires ou ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo…). Au moindre doute, demandez sur notre canal communautaire francophone.
 
 Vous pouvez vous abonner à diverses pages et sortes pages de SUMO (bouton sous la liste des produits). Ainsi, vous pouvez vous abonner aux révisions prêtes pour la localisation. Vous pouvez aussi cocher la case pour suivre les modifications, dans chaque article auquel vous participez.
 
