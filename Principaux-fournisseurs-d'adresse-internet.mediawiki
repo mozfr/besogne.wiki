@@ -2,7 +2,7 @@ URL raccourcie de cette page : [https://bit.ly/serveursmail bit.ly/serveursmail
 
 __TOC__
 
-= Préambule=
+=Préambule=
 Chaque [https://fr.wikipedia.org/wiki/Fournisseur_d%27acc%C3%A8s_%C3%A0_Internet fournisseur d’accès à Internet (FAI)] a une configuration différente pour se connecter à ses serveurs de messagerie.
 
 Cet article récapitule les paramètres de compte des principaux fournisseurs d’adresses à Internet et services de messagerie francophones.
@@ -40,7 +40,7 @@ Source : [http://www.alicebox.fr/assistance/1640-alicebox-configurer-votre-compt
 |-
 |SMTP || smtp.bbox.fr || prénom.nom || '''587''' || SSL/TLS || Mot de passe chiffré
 |}
-Sources : [http://www.assistance.bouyguestelecom.fr/internet-bbox/envoi-reception-email/logiciel-messagerie-emails-bbox Assistance Bouygues Telecom]
+Source : [http://www.assistance.bouyguestelecom.fr/internet-bbox/envoi-reception-email/logiciel-messagerie-emails-bbox Assistance Bouygues Telecom]
 
 ==Darty==
 Le service de courriel de Darty utilise maintenant une version personnalisée d’Hotmail. Pour l’utiliser, vous devez avoir activé au préalable votre adresse @dbmail.com sur la nouvelle messagerie DartyBox Hotmail. Si ce n’est pas encore fait, [http://www.darty.com/dartybox/nouveau_webmail/ident.html cliquez sur ce lien].
@@ -56,7 +56,7 @@ Les paramètres de compte sont maintenant les suivants :
 |SMTP||smtp.live.com||prénom.nom&#64;dbmail.com||'''587'''||STARTTLS||Mot de passe normal
 |}
 
-Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-thunderbird-suite-migration-adresse-mail Configuration du logiciel de messagerie Thunderbird suite à la migration de mon adresse mail].
+Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-thunderbird-suite-migration-adresse-mail Configuration du logiciel de messagerie Thunderbird suite à la migration de mon adresse mail]
 
 ==Free/Online==
 {|
@@ -68,15 +68,15 @@ Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-
 |-
 |SMTP||smtp.free.fr¹||prénom.nom (avec ou sans @free.fr)||'''465'''²·³||SSL/TLS||Mot de passe chiffré
 |}
-(1) fonctionne aussi avec '''online''' à la place de '''free'''.<br>
+(1) fonctionne aussi avec '''online''' à la place de '''free'''<br>
 (2) ou bien avec des serveurs non sécurisés :
 * Serveur POP : port 110
 * Serveur IMAP : port 143
 * Serveur SMTP : port 25
 (3) ou 587 et '''Aucune''' dans Sécurité de connexion ; au préalable, il faut impérativement '''activer le SMTP''' [http://www.free.fr/assistance/2406.html sur le site de Free]<br>
-(4) avec [https://thunderbird.net/fr Thunderbird] 78, il convient pour l’instant d’utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l’éditeur de configuration (Options/Préférences)
+(4) avec [https://thunderbird.net/fr Thunderbird] 78, il convient pour l’instant d’utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l’éditeur de configuration (Options/Préférences)<br><br>
 
-Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free] et l’article [https://www.free.fr/assistance/2513.html eMail (avancé) : serveur IMAP sécurisé SSL]
+Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free] et l’article [https://www.free.fr/assistance/2513.html eMail (avancé) : serveur IMAP sécurisé SSL].
 
 ==Neuf/SFR==
 {|
@@ -143,22 +143,22 @@ Source : [http://docs.sfr.fr/guide/parametres-serveurs-email.pdf Nom des serveur
 |-
 |SMTP||smtp.aol.com||prénom.nom&#64;aol.fr*||'''587'''||STARTTLS||Mot de passe normal
 |}
-(*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi.
+(*) le '''@aol.fr''' est obligatoire, sinon vous aurez un message d’erreur lors de l’envoi
 
 ==Gmail==
 {|
 |'''Type'''||'''Nom du serveur'''||'''Nom d’utilisateur'''||'''Port'''||'''Sécurité de la connexion'''||'''Méthode d’authentification'''
 |-
-|POP*||pop.gmail.com ou pop.googlemail.com||adresse_complète¹||'''995'''||SSL/TLS||Mot de passe normal
+|POP¹||pop.gmail.com ou pop.googlemail.com||adresse_complète²||'''995'''||SSL/TLS||Mot de passe normal
 |-
-|IMAP*||imap.gmail.com ou imap.googlemail.com||adresse_complète¹||'''993'''||SSL/TLS||Mot de passe normal
+|IMAP¹||imap.gmail.com ou imap.googlemail.com||adresse_complète²||'''993'''||SSL/TLS||Mot de passe normal
 |-
-|SMTP||smtp.gmail.com ou smtp.googlemail.com ou mail.gmail.com||adresse_complète¹||'''465''' ou '''587'''**||TLS/SSL ou STARTTLS||Mot de passe normal
+|SMTP||smtp.gmail.com ou smtp.googlemail.com ou mail.gmail.com||adresse_complète²||'''465''' ou '''587'''³||TLS/SSL ou STARTTLS||Mot de passe normal
 |}
 
-(*) Vérifiez dans les paramètres que le transfert '''POP''' (ou l’'''IMAP''') soit bien activé dans Gmail.<br>
-(**) [http://support.google.com/mail/bin/answer.py?hl=fr&hlrm=en&answer=13287 le SMTP de Gmail prend en charge ces deux protocoles]<br>
-(1) le '''@gmail.com''' n’est pas obligatoire.
+(1) Vérifiez dans les paramètres que le transfert '''POP''' (ou l’'''IMAP''') soit bien activé dans Gmail<br>
+(2) le '''@gmail.com''' n’est pas obligatoire
+(3) [http://support.google.com/mail/bin/answer.py?hl=fr&hlrm=en&answer=13287 le SMTP de Gmail prend en charge ces deux protocoles]
 
 Source : [http://support.google.com/mail/?hl=fr Centre d’aide Gmail]
 
@@ -232,8 +232,8 @@ Serveurs non sécurisés :
 |-
 |SMTP|| smtp.openmailbox.org||adresse_complète||'''465'''**||SSL/TLS||Mot de passe normal
 |}
-(*) ou '''143''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
-(**) ou '''587''' et '''STARTTLS ''' dans Sécurité de connexion.<br>
+(*) ou '''143''' et '''STARTTLS ''' dans Sécurité de connexion<br>
+(**) ou '''587''' et '''STARTTLS ''' dans Sécurité de connexion<br>
 
 Source : [https://www.openmailbox.org/ OpenMailbox.org]
 
