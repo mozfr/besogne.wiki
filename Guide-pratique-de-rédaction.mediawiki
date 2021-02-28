@@ -1,5 +1,5 @@
 __NOTOC__
-'''Guide pratique du rédacteur''' du groupe de [[communication]] de Mozilla francophone.
+'''Guide pratique de rédaction''' (anciennement, du rédacteur) du groupe de [[communication]] de Mozilla francophone.
 <br>
 '''''Travail en cours''' : participez en modifiant la page ou en en parlant sur [[Matrix]].''
 
