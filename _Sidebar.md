@@ -26,7 +26,7 @@
 **:loudspeaker: Communication :loudspeaker:**
 * [[Communication]]
 * [[Guide du débutant]]
-* [[Guide pratique du rédacteur]]
+* [[Guide pratique de rédaction]]
 * [[Comment travaille le groupe communication]]
 
 **:octocat: Techno / Code :octocat:**
