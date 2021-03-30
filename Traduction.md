@@ -19,7 +19,7 @@ De nombreuses pages d’**aide aux utilisateurs et utilisatrices** des logiciels
 
 Des **articles pour les blogs** de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion de mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction).
 
-Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez [cette page](https://developer.mozilla.org/fr/docs/MDN/D%C3%A9buter_sur_MDN).
+Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez l’article [MDN sur GitHub, comment contribuer](https://tech.mozfr.org/post/2021/03/16/MDN-sur-GitHub-comment-contribuer), ou [Making contributions](https://github.com/mdn/translated-content/blob/main/README.md#making-contributions) dans le fichier README (en anglais).
 
 ## Révision
 Nous attachons une grande importance à la qualité des traductions et, d’une manière générale, tous les travaux de traduction nécessitent des relectures, révisions et corrections. Les membres de la communauté travaillent ensemble et la relecture croisée, notamment, nous permet de nous assurer que la qualité sera au rendez-vous. 
@@ -35,7 +35,7 @@ Nous vous invitons à nous rejoindre sur l’un des canaux suivants :
 * Le salon Matrix [Localisation / traduction en français (#l10n-fr)](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter en direct avec l’équipe de traduction. [Informations supplémentaires pour rejoindre un salon Matrix.](https://github.com/mozfr/besogne/wiki/Matrix)
 
 ## Jargon
-Certains termes utilisés dans le domaine des logiciels et par la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple, on verra souvent :
+Certains termes utilisés dans le domaine des logiciels et par la communauté Mozilla peuvent différer de ceux que vous utilisez habituellement. Par exemple, on verra souvent :
 
 * localisation (ou l10n) à la place de traduction ;
 * chaîne (de caractères), ou en anglais *string*, à la place de segment (de texte) ;
