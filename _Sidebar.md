@@ -25,7 +25,7 @@
 
 **:loudspeaker: Communication :loudspeaker:**
 * [[Communication]]
-* [[Guide du débutant]]
+* [[Guide pour bien commencer]]
 * [[Guide pratique de rédaction]]
 * [[Comment travaille le groupe communication]]
 
