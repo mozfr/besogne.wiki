@@ -37,7 +37,7 @@ Référent : __Pascalc__
 
 [Plus d'informations](Assistance)
 
-Référent : __personne pour le moment, n'hésitez pas à vous porter volontaire 😄__.
+Référent : __[Christophe Villeneuve](http://twitter.com/hellosct1)__.
 
 ### Éducation & promotion technique
 Pour tous ceux qui veulent parler des technos web, expliquer leur usage et promouvoir les standards du Web.
