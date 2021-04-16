@@ -1,18 +1,18 @@
 # Bienvenue sur le wiki de Mozilla francophone
 
 ## Quelques pages à voir
-* [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes&#160;!)
+* [Accueil](.) du wiki et présentation des groupes de travail de la communauté (vous y êtes !)
 * Un [lexique de termes techniques ou spécifiques à Mozilla](Lexique)
 * Les [conférences](Conférences) réalisées par les contributeurs et contributrices
 * La [liste des tâches à faire](https://github.com/mozfr/besogne/issues)
 
 ## Groupes de travail
 Chaque groupe de travail de la communauté Mozilla francophone a sa page sur le wiki :
-* __[Traduction](Traduction)__
-* __[Communication](Communication)__
-* __[Devops](Devops)__
-* __[Assistance](Assistance)__
-* __[Techno](Techno)__
+* __[[Traduction]]__
+* __[[Communication]]__
+* __[[Devops]]__
+* __[[Assistance]]__
+* __[[Techno]]__
 
 Passons tout de suite à une présentation rapide des groupes de travail…
 
@@ -28,7 +28,7 @@ Référent : __[Goofy](https://framapiaf.org/@goofy)__
 * Adminsys (ex. de mozfr.org)
 * …
 
-Référent : __Pascalc__
+Référent : __Pascalc__ (à contacter sur [[Matrix]])
 
 ### Assistance (_support_)
 * [Forums Geckozone](http://forums.mozfr.org)
@@ -37,7 +37,7 @@ Référent : __Pascalc__
 
 [Plus d'informations](Assistance)
 
-Référent : __[Christophe Villeneuve](http://twitter.com/hellosct1)__.
+Référent : __[Christophe Villeneuve](http://twitter.com/hellosct1)__
 
 ### Éducation & promotion technique
 Pour tous ceux qui veulent parler des technos web, expliquer leur usage et promouvoir les standards du Web.
