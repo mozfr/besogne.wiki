@@ -495,6 +495,10 @@ En effet, Firefox est un panda roux à qui on a collé un logo de renard 🙄
 
 Plus d’explications : https://blog.mozfr.org/post/2019/06/Firefox-panda-roux-renard
 
+=== Le renard a disparu du logo ===
+
+Le logo épuré est celui de la gamme de produits Firefox. Rassurez-vous, le Fox est toujours présent dans le logo de votre navigateur. Saisissez dans la barre d’adresse about:logo pour vous en assurer.
+
 === Où est passé le flux RSS ? ===
 
 https://support.mozilla.org/fr/kb/remplacer-lecteur-de-flux-firefox
