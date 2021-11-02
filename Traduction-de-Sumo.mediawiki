@@ -29,9 +29,9 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox88 pour Firefox 88]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox94 pour Firefox 94]).
 
-Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour Firefox, Firefox pour Android, Firefox pour iOS et Mozilla VPN.
+Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour Firefox, Firefox pour Android, Firefox pour iOS, Firefox Focus et Mozilla VPN.
 
 Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network…). Au moindre doute, demandez dans notre salon communautaire francophone.
 
@@ -55,4 +55,4 @@ Si vous n’avez pas votre solution de correction orthographique et grammaticale
 
 Comme avec toute activité communautaire intégrée à Mozilla, vous relevez et êtes protégé·e par les [https://www.mozilla.org/fr/about/governance/policies/participation/ Directives relatives à la participation communautaire de Mozilla]. Merci d’en prendre connaissance avant de contribuer et d’en respecter les principes.
 
-Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un ou une responsable de la langue] sur le site de SUMO ou sur [[Matrix]].
+Si vous vous sentez mal à l’aise suite à une interaction que vous avez eue avec un ou une autre membre de la traduction française de SUMO, contactez en privé [https://support.mozilla.org/fr/kb/locales/fr/ un responsable de la langue] sur le site de SUMO ou sur [[Matrix]].
