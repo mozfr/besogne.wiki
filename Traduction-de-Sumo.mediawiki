@@ -29,7 +29,7 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox94 pour Firefox 94]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] ([https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines toutes les 4 semaines]) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox97 pour Firefox 97]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour Firefox, Firefox pour Android, Firefox pour iOS, Firefox Focus et Mozilla VPN.
 
@@ -43,7 +43,7 @@ Vous pouvez vous abonner à diverses pages et sortes de pages de SUMO (bouton so
 
 ==Relecture==
 
-Si vous traduisez un article qui contient une date butoir (comme la date de sortie du logiciel), il serait bien de l’indiquer dans le résumé de mise à jour. Les relecteurs et relectrices peuvent ainsi prioriser leur travail selon le temps qu’ils ont.
+Si vous traduisez un article qui contient une date butoir (comme la date de sortie du logiciel), il serait bien de l’indiquer dans le résumé de mise à jour. Les relecteurs et relectrices peuvent ainsi prioriser leur travail selon le temps disponible.
 
 Vous pouvez aussi demander dans le salon [[Matrix]] une relecture pour un article urgent ou que vous trouvez important.
 
