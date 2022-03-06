@@ -32,6 +32,7 @@ Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont p
 Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] (<!-- [https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines  -->toutes les 4 semaines<!-- ] -->) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox97 pour Firefox 97]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
+
 * Firefox
 * Firefox pour Android
 * Firefox pour iOS
@@ -39,7 +40,6 @@ Les articles pour certains produits sont jugés plus prioritaires que d’autres
 * Mozilla VPN
 
 Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network…). Au moindre doute, demandez dans notre salon communautaire francophone.
-
 
 Dans le [https://support.mozilla.org/fr/localization tableau de bord], un menu vous permet de filtrer le contenu par produit. Vous pouvez aussi y trouver les articles qui font le plus de vues. Ce n’est pas forcément le meilleur critère. Certains sujets nouveaux n’ont évidemment pas ou peu de vues. Cela permet cependant de se faire une idée et de choisir entre plusieurs articles aussi prioritaires.
 
