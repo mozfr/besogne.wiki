@@ -39,7 +39,7 @@ Les articles pour certains produits sont jugés plus prioritaires que d’autres
 * Firefox Focus (Android et iOS)
 * Mozilla VPN
 
-Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network…). Au moindre doute, demandez dans notre salon communautaire francophone.
+<p>Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network…). Au moindre doute, demandez dans notre salon communautaire francophone.</p>
 
 Dans le [https://support.mozilla.org/fr/localization tableau de bord], un menu vous permet de filtrer le contenu par produit. Vous pouvez aussi y trouver les articles qui font le plus de vues. Ce n’est pas forcément le meilleur critère. Certains sujets nouveaux n’ont évidemment pas ou peu de vues. Cela permet cependant de se faire une idée et de choisir entre plusieurs articles aussi prioritaires.
 
