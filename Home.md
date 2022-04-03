@@ -52,7 +52,7 @@ Objectifs du [groupe](Communication) :
 * Trouver des représentantes ou représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
-* [Twitter](https://twitter.com/mozilla_fr), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), [Facebook](https://www.facebook.com/frmozilla/), [YouTube](https://www.youtube.com/channel/UCyieisb28vyXaltYRFsHDaQ), etc.
+* [Twitter](https://twitter.com/mozilla_fr), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
 Référent : **Mozinet** sur __[Twitter](https://twitter.com/Mozinet)__, sur __[Mastodon](https://mamot.fr/@Mozinet)__ et sur __[Matrix](https://matrix.to/#/@mozinet:mozilla.org)__
