@@ -69,7 +69,7 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
-* Les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites (').
+* En français traditionnel, les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites ('). Toutefois l'homogénéité de rendu entre les pages prime c'est pourquoi l'apostrophe droite (') est préférable.
 
 * On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est réservée pour les raisons sociales (par exemple, ''SARL Dupont & fils'').
 
