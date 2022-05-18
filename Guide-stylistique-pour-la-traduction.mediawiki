@@ -69,7 +69,7 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 
 * Lorsque trois points sont présents, nous utilisons le caractère ellipse « … » à la place.
 
-* En français traditionnel, les apostrophes sont des apostrophes typographiques (’) et non des apostrophes droites ('). Toutefois l'homogénéité de rendu entre les pages prime c'est pourquoi l'apostrophe droite (') est préférable.
+* Par défaut, nous utilisons des apostrophes typographiques (’) et non des apostrophes droites ('). Toutefois, l’homogénéité de rendu entre les pages primant, l’apostrophe droite (') peut être préférable pour certains projets (par exemple, MDN Web Docs).
 
 * On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est réservée pour les raisons sociales (par exemple, ''SARL Dupont & fils'').
 
@@ -210,5 +210,3 @@ De même en français la séparation entre la partie entière et la partie déci
 Attention, il y a parfois confusion entre les deux termes même dans le texte source, demandez-vous toujours si l’on parle du réseau internet dans son ensemble (comprenant non seulement les sites web et leur contenu mais aussi les courriels, les échanges de fichiers via FTP, P2P, etc.) ou seulement du Web suscité (les sites et leur contenu) et adaptez votre traduction en conséquence.
 
 '''Modules vs  Modules complémentaires''' : ''add-ons'' doit être traduit par ''modules complémentaires'', cependant lorsque la traduction doit être raccourcie, ''modules'' est acceptable.
-
-'''E-mail''' : nous traduisons toujours ''e-mail'', selon le contexte par ''courriel'', ''adresse électronique'', ''message'', ''message électronique''…
