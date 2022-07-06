@@ -52,10 +52,11 @@ Objectifs du [groupe](Communication) :
 * Trouver des représentantes ou représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
-* [Twitter](https://twitter.com/mozilla_fr), [Mastodon](https://mamot.fr/@Mozilla "@Mozilla@mamot.fr en expérimentation"), etc.
+* [Twitter](https://twitter.com/mozilla_fr), <a href="https://mamot.fr/@Mozilla" rel="me" hreflang="fr" title="@Mozilla@mamot.fr">Mastodon</a>, etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
 Référent : **Mozinet** sur __[Twitter](https://twitter.com/Mozinet)__, sur __[Mastodon](https://mamot.fr/@Mozinet)__ et sur __[Matrix](https://matrix.to/#/@mozinet:mozilla.org)__
 
 ### Autres activités
 Les cinq groupes de travail ci-dessus constituent le cœur d’activité de Mozilla francophone, mais ses membres ont aussi l’occasion de mener des projets plus personnels ou ponctuels. Les moyens de mozfr.org (site web, liste de diffusion…) seront mis à la disposition des projets qui les demandent !
+
