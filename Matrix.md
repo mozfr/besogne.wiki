@@ -10,8 +10,6 @@ Sinon, voici nos explications :
 
 ## Matrix chez Mozilla
 
-Jusqu’au 1ᵉʳ mars 2020, Mozilla avait un serveur [IRC](https://fr.wikipedia.org/wiki/Internet_Relay_Chat "Internet Relay Chat – Wikipédia") pour les discussions en temps réel.
-
 Mozilla a choisi le protocole Matrix avec le client Element hébergé avec la solution _Element Matrix Services_ de la société Element pour le remplacer. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
 
 ## Qu’est-ce que Matrix ?
@@ -24,7 +22,7 @@ Matrix permet de participer à des __discussions de groupe__, d’échanger des 
 
 Matrix est maintenu par une [fondation à but non lucratif britannique](https://matrix.org/foundation/ "The Matrix.org Foundation – Matrix.org").
 
-L’utilisation de serveurs permet entre autres de recevoir ses messages en absence lors de la prochaine connexion, de garder un historique complet des conversations de groupe et d’avoir une parfaite synchronicité sur tous ses appareils.
+L’utilisation de serveurs permet entre autres de recevoir ses messages en absence lors de la prochaine connexion, de garder un historique complet des conversations de groupe et d’avoir une parfaite synchronicité entre tous ses appareils.
 
 Pour se connecter à la fédération Matrix, il faut utiliser un client.
 
@@ -34,21 +32,19 @@ Matrix.org propose une [liste des principaux clients](https://matrix.org/docs/pr
 
 Il y a des clients web, des applications mobiles, des logiciels pour ordinateur, des terminaux pour ligne de commande… et il existe des clients pour les principaux systèmes d’exploitation et pour d’autres plus confidentiels.
 
-Les clients les plus avancés sont ceux de Riot.im (bientôt renommé en Element). Leur éditeur est la société à la base du protocole Matrix. Ils sont _open source_.
+Les clients les plus avancés sont ceux d’Element. Leur éditeur est la société à la base du protocole Matrix. Ils sont _open source_.
 
-Pour utiliser le client web, rendez-vous sur [chat.mozilla.org](https://chat.mozilla.org) dans votre navigateur.
+Pour utiliser le client web, rendez-vous sur [chat.mozilla.org](https://chat.mozilla.org) dans votre navigateur web.
 
 Les clients, en plus du client web, qui prennent en charge l’authentification unique comprennent :
 
 <table>
 <tr style="border: none;"><td width="60%" style="border: none;">
 <ul>
-<li>le <a href="https://riot.im/download/desktop/" title="Riot. Break through.">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
-<li>Element (<i lang="en">previously Riot.im</i>) sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element (Riot.im) – Communiquez, à votre façon – Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/en/packages/im.vector.alpha/" title="Element (Riot.im) — F-Droid – Free and Open Source Android App Repository">F-Droid</a>
-</li>
-<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Riot.im dans l’App Store">Element (<i lang="en">previously Riot.im</i>) pour iOS</a></li>
-<li>
-<a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
+<li>le <a href="https://element.io/get-started#download" title="Download Element secure messenger – Get started">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
+<li>Element sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element – Messagerie sécurisée — Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/packages/im.vector.app/" title="Element – Messagerie sécurisée — F-Droid – Free and Open Source Android App Repository">F-Droid</a></li>
+<li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Element Messenger dans l’App Store">Element pour iOS</a></li>
+<li><a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
 <li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
 <li><a href="https://github.com/quotient-im/Quaternion" title="quotient-im/Quaternion: A Qt5-based IM client for Matrix" hreflang="en">Quaternion</a>, client basé sur Qt5 pour Windows, Linux et macOS</li>
 </ul></td>
@@ -92,7 +88,3 @@ En anglais :
 * [Page Matrix](https://wiki.mozilla.org/Matrix#Getting_Started "Matrix – Mozilla Wiki") du wiki de Mozilla
 * [Introduction à la documentation de Matrix](https://matrix.org/docs/guides/introduction "Introduction – Matrix.org") sur Matrix.org
 * [FAQ de Matrix.org](https://matrix.org/faq/ "FAQ – Matrix.org")
-
-En français :
-
-* [Riot – documentation utilisateur](https://wiki.drycat.fr/riot/users/ "Riot – Documentation utilisateur – WIki — DryCat.fr") du wiki de DryCat.fr
