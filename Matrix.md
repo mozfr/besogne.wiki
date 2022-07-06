@@ -43,10 +43,12 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 <ul>
 <li>le <a href="https://element.io/get-started#download" title="Download Element secure messenger – Get started">client pour ordinateur</a> (Windows 7+ 32/64 bits, macOS, Linux)</li>
 <li>Element sur Android sur <a href="https://play.google.com/store/apps/details?id=im.vector.app" title="Element – Messagerie sécurisée — Applications sur Google Play">Google Play</a> et <a href="https://f-droid.org/packages/im.vector.app/" title="Element – Messagerie sécurisée — F-Droid – Free and Open Source Android App Repository">F-Droid</a></li>
+<li><a href="https://thunderbird.net/" title="Thunderbird — Le courrier électronique, simple comme bonjour">Thunderbird</a>, application multiplateforme, gratuite et <i lang="en">open source</i> de messagerie, d’agenda et de discussions instantanées (prend en charge les protocoles de messagerie instantanée IRC, XMPP et Matrix par défaut dans les versions 102 et supérieures)</li>
 <li><a href="https://apps.apple.com/fr/app/riot-im/id1083446067" title="Element Messenger dans l’App Store">Element pour iOS</a></li>
 <li><a href="https://github.com/poljar/weechat-matrix/" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">plugin Matrix pour Weechat</a> (NB les <a href="https://github.com/poljar/weechat-matrix/#single-sign-on" title="poljar/weechat-matrix: Weechat Matrix protocol script written in python" hreflang="en">instructions d’authentification unique</a>)</li>
 <li><a href="https://github.com/tulir/gomuks" hreflang="en" title="tulir/gomuks: A terminal based Matrix client written in Go.">gomuks</a>, un client en mode terminal</li>
 <li><a href="https://github.com/quotient-im/Quaternion" title="quotient-im/Quaternion: A Qt5-based IM client for Matrix" hreflang="en">Quaternion</a>, client basé sur Qt5 pour Windows, Linux et macOS</li>
+<li><a href="https://nheko-reborn.github.io/" hreflang="en" title="The motivation behind the project is to provide a native desktop app for Matrix that feels more like a mainstream chat app (Element, Telegram, etc.) and less like an IRC client.">Nheko Reborn</a>, client pour Windows, Linux et macOS</li>
 </ul></td>
 </tr>
 </table>
