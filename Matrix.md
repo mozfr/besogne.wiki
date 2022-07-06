@@ -74,7 +74,7 @@ _Voir les tutoriels de connexion [ci-dessous](#tutoriels)._
 
 Les personnes sont le cœur de Mozilla. Nous plaçons les gens au premier plan et faisons de notre mieux pour reconnaître, valoriser et respecter la diversité de nos contributeurs et contributrices du monde entier. Les projets Mozilla accueillent la participation de toutes celles et de tous ceux qui partagent nos valeurs et veulent contribuer de manière saine et constructive au sein de nos communautés. À cette fin, comme pour tous les espaces et évènements de Mozilla, nous attendons des personnes qui participent à nos forums Matrix qu’elles adhèrent aux [Directives relatives à la participation communautaire de Mozilla](https://www.mozilla.org/fr/about/governance/policies/participation/ "Directives relatives à la participation communautaire – Mozilla").
 
-Malgré tous nos efforts, il arrive parfois que des gens adoptent des comportements contraires à nos directives de participations communautaires. Si cela vous arrive, veuillez contacter le modérateur ou la modératrice du salon ou faire votre signalement à la [hotline de Mozilla](https://events.mozilla.org/communityparticipationhotline "Community Participation Hotline").
+Malgré tous nos efforts, il arrive parfois que des gens adoptent des comportements contraires à nos directives de participations communautaires. Si cela vous arrive, veuillez contacter le modérateur ou la modératrice du salon ou faire [un signalement à Mozilla](https://www.mozilla.org/fr/about/governance/policies/participation/reporting/ "Directives relatives à la participation communautaire – Comment effectuer un signalement — Mozilla").
 
 ## Tutoriels
 
