@@ -29,7 +29,7 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] (<!-- [https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines  -->toutes les 4 semaines<!-- ] -->) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox97 pour Firefox 97]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] (<!-- [https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines  -->toutes les 4 semaines<!-- ] -->) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox105 pour Firefox 105]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
 
@@ -38,10 +38,11 @@ Les articles pour certains produits sont jugés plus prioritaires que d’autres
 * Firefox pour iOS
 * Firefox Focus (Android et iOS)
 * Mozilla VPN
+* Firefox Relay
 
-<p>Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (Firefox Lite, ScreenshotGo, Firefox Private Network…). Au moindre doute, demandez dans notre salon communautaire francophone.</p>
+Certains produits ne sont pas prioritaires et d’autres ne sont pas disponibles dans l’espace francophone (par exemple ''Firefox Private Network''…). Au moindre doute, demandez dans notre salon communautaire francophone.
 
-Dans le [https://support.mozilla.org/fr/localization tableau de bord], un menu vous permet de filtrer le contenu par produit. Vous pouvez aussi y trouver les articles qui font le plus de vues. Ce n’est pas forcément le meilleur critère. Certains sujets nouveaux n’ont évidemment pas ou peu de vues. Cela permet cependant de se faire une idée et de choisir entre plusieurs articles aussi prioritaires.
+Dans le [https://support.mozilla.org/fr/localization tableau de bord], un menu vous permet de filtrer le contenu par produit. Vous pouvez aussi y trouver les articles qui font le plus de vues. Ce n’est pas forcément le meilleur critère. Certains nouveaux sujets n’ont évidemment pas ou peu de vues. Cela permet cependant de se faire une idée et de choisir entre plusieurs articles aussi prioritaires.
 
 Dans la liste qui figure dans le tableau de bord, vous pouvez commencer par un article « À mettre à jour » avec des modifications limitées pour apprendre en douceur et vous inspirer de traductions déjà validées.
 
