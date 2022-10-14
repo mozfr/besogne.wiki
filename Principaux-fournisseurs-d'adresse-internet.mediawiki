@@ -66,17 +66,18 @@ Source : [http://www.dartybox.com/cms/web/assistance/config-logiciel-messagerie-
 |-
 |IMAP||imap.free.fr¹||prénom.nom (avec ou sans @free.fr)||'''993'''²||SSL/TLS||Mot de passe chiffré
 |-
-|SMTP||smtp.free.fr¹||prénom.nom (avec ou sans @free.fr)||'''465'''²·³||SSL/TLS||Mot de passe chiffré
+|SMTP||smtp.free.fr¹||prénom.nom (avec ou sans @free.fr)||'''587'''²·³||STARTTLS||Mot de passe chiffré
 |}
 (1) fonctionne aussi avec '''online''' à la place de '''free'''<br>
 (2) ou bien avec des serveurs non sécurisés :
 * Serveur POP : port 110
 * Serveur IMAP : port 143
 * Serveur SMTP : port 25
-(3) ou 587 et '''Aucune''' dans Sécurité de connexion ; au préalable, il faut impérativement '''activer le SMTP''' [http://www.free.fr/assistance/2406.html sur le site de Free]<br>
-(4) avec [https://thunderbird.net/fr Thunderbird] 78, il convient pour l’instant d’utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l’éditeur de configuration (Options/Préférences)<br><br>
+(3) le port 465, chiffré par défaut, est également pris en charge<br>
+(4) Les protocoles POP3 SSL/POPs/POP3s sont également disponibles. L'authentification doit se faire avec l'adresse e-mail complète (domaine y compris).
+<!-- (4) avec [https://thunderbird.net/fr Thunderbird] 78, il convient pour l’instant d’utiliser un serveur de test <code>pop-beta.free.fr</code> ou de passer la valeur de la préférence <code>security.tls.version.min</code> de <code>3</code> à <code>1</code> grâce à l’éditeur de configuration (Options/Préférences)<br><br> -->
 
-Vous pouvez consulter un tutoriel illustré [http://www.free.fr/assistance/597.html#step-599 sur l’assistance de Free] et l’article [https://www.free.fr/assistance/2513.html eMail (avancé) : serveur IMAP sécurisé SSL].
+Vous pouvez consulter [https://assistance.free.fr/articles/609 un tutoriel sur l’assistance de Free].
 
 ==Neuf/SFR==
 {|
