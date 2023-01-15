@@ -1,7 +1,7 @@
 Si vous connaissez déjà Matrix, Element (anciennement Riot) et consorts, voici tout de suite les __salons francophones__ :
 
 * [mozfr](https://chat.mozilla.org/#/room/#mozfr:mozilla.org) est le salon pour le travail de la communauté Mozilla francophone
-* [l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter de la traduction de logiciels et sites de Mozilla en français
+* [l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter de la traduction des logiciels et sites de Mozilla en français
 * [SUMO-fr](https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org) pour la traduction de [support.mozilla.org](https://support.mozilla.org "Assistance de Mozilla") (SUMO) en français
 * [comm-fr](https://chat.mozilla.org/#/room/#comm-fr:mozilla.org) pour discuter de la communication de la communauté Mozilla francophone
 * [Common Voice fr](https://chat.mozilla.org/#/room/#common-voice-fr:mozilla.org) pour les discussions autour du [projet Common Voice en français](https://github.com/Common-Voice/commonvoice-fr)
