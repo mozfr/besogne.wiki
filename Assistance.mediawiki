@@ -17,18 +17,16 @@ Voir aussi [https://blog.mozfr.org/post/2018/06/Firefox-aider-etre-aide Firefox�
 Au 28 février 2020, SUMO, l'assistance officielle de Mozilla traduite par la communauté prend en charge les logiciels suivants :
 
 * Firefox
-* Firefox pour entreprise (ESR)
-* Firefox Preview (navigateur expérimental pour Android)
 * Firefox pour Android
 * Firefox pour iOS
-* Firefox pour les appareils Amazon
-* ''Firefox Private Network*''
-* Firefox Lockwise (gestion des mots de passe et identifiants)
-* Firefox Reality (pour casque de réalité virtuelle)
-* ''Firefox Lite*''
-* Hubs (réalité virtuelle sociale)
+* Mozilla VPN²
+* Firefox Relay²
+* ''Firefox Private Network¹''
 * Firefox Focus (Android et iOS)
-* ''ScreenshotGo*''
+* MDN Plus²
+* Hubs (réalité virtuelle sociale)²
+* Firefox pour entreprise (ESR)
 * Thunderbird (logiciel de courriel pour ordinateur)
 
-''(*) non disponible pour les pays francophones''
+''(1) non disponible pour les pays francophones''
+''(2) dispose d’une version Premium sur abonnement''
