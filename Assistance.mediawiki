@@ -14,7 +14,7 @@ Voir aussi [https://blog.mozfr.org/post/2018/06/Firefox-aider-etre-aide Firefox�
 
 ==Logiciels sur SUMO==
 
-Au 28 février 2020, SUMO, l'assistance officielle de Mozilla traduite par la communauté prend en charge les logiciels suivants :
+Au 23 janvier 2023, SUMO, l'assistance officielle de Mozilla traduite par la communauté, prend en charge les logiciels et services suivants :
 
 * Firefox
 * Firefox pour Android
