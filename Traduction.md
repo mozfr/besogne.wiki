@@ -8,25 +8,25 @@
 </table>
 
 ## Pontoon
-C’est le nom de la plateforme sur laquelle ont lieu les efforts de traduction en français : [Pontoon](https://pontoon.mozilla.org/) permet de traduire et réviser aisément la plupart des textes à traduire : applications comme Firefox et Firefox Focus, pages web comme celles du portail mozilla.org, etc.
+C’est le nom de la plateforme sur laquelle ont lieu les efforts de traduction en français : [Pontoon](https://pontoon.mozilla.org/) permet de traduire et de réviser aisément la plupart des textes à traduire : applications comme Firefox et Firefox Focus, pages web comme celles du portail mozilla.org, etc.
 
 Pour participer, rien de plus simple, il suffit de [créer un compte](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/users.html) et de [commencer à proposer des suggestions](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/translate.html).
 
 L’utilisation de Pontoon est intuitive, mais pour une description plus complète de ses fonctionnalités, consultez [cette section de la documentation Mozilla](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/) (en anglais).
 
 ## Autres domaines de traduction
-De nombreuses pages d’**aide aux utilisateurs et utilisatrices** des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO (_SUpport MOzilla_). Consultez [cette page](https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo) pour bien commencer à contribuer.
+De nombreuses pages d’**aide aux utilisateurs et utilisatrices** des logiciels Mozilla sont à traduire et à maintenir à jour sur SUMO (_SUpport MOzilla_). Consultez [cette page](https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo) pour bien commencer à contribuer.
 
-Des **articles pour les blogs** de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion de mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction).
+<!-- Des **articles pour les blogs** de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion de mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction). -->
 
-Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez l’article [MDN sur GitHub, comment contribuer](https://tech.mozfr.org/post/2021/03/16/MDN-sur-GitHub-comment-contribuer), ou [Making contributions](https://github.com/mdn/translated-content/blob/main/README.md#making-contributions) dans le fichier README (en anglais).
+Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez l’article [MDN sur GitHub, comment contribuer](https://tech.mozfr.org/post/2021/03/16/MDN-sur-GitHub-comment-contribuer) ou [Making contributions](https://github.com/mdn/translated-content/blob/main/README.md#making-contributions) dans le fichier README (en anglais).
 
 ## Révision
 Nous attachons une grande importance à la qualité des traductions et, d’une manière générale, tous les travaux de traduction nécessitent des relectures, révisions et corrections. Les membres de la communauté travaillent ensemble et la relecture croisée, notamment, nous permet de nous assurer que la qualité sera au rendez-vous. 
 
 Si vous débutez, les contributeurs et contributrices chevronné⋅e⋅s réviseront vos traductions. C’est une façon efficace de garantir que les contributions de différentes personnes resteront harmonieuses. Les personnes chargées de la révision seront disponibles pour vous expliquer plus en détail leurs corrections si vous le souhaitez. N’hésitez pas à les contacter si vous avez des questions.
 
-Bien entendu, vous pouvez vous aussi relire les traductions d’un autre contributeur ou d’une autre contributrice même si vous êtes novice. Votre regard attentif de relecture est le bienvenu, et il est important pour toute la communauté de pouvoir bénéficier d’un regard neuf ! Pour contribuer à l’assurance qualité, voyez ce [mini-guide](https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction).
+Bien entendu, vous pouvez, vous aussi, relire les traductions d’un autre contributeur ou d’une autre contributrice même si vous êtes novice. Votre regard attentif de relecture est le bienvenu, et il est important pour toute la communauté de pouvoir bénéficier d’un regard neuf ! Pour contribuer à l’assurance qualité, voyez ce [miniguide](https://github.com/mozfr/besogne/wiki/Guide-stylistique-pour-la-traduction).
 
 ## Contacts
 Nous vous invitons à nous rejoindre sur l’un des canaux suivants :
