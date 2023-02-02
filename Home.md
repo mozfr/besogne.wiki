@@ -24,7 +24,7 @@ Référent : __[Goofy](https://framapiaf.org/@goofy)__
 ### Développement
 * Extensions et applications Mozilla
 * Développement web
-* Outils maison, ex. [Transvision](http://transvision.mozfr.org/)
+* Outils maison, p. ex. [Transvision](http://transvision.mozfr.org/)
 * Adminsys (ex. de mozfr.org)
 * …
 
@@ -39,8 +39,8 @@ Référent : __Pascalc__ (à contacter sur [[Matrix]])
 
 Référent : __[Christophe Villeneuve](http://twitter.com/hellosct1)__
 
-### Éducation & promotion technique
-Pour tous ceux qui veulent parler des technos web, expliquer leur usage et promouvoir les standards du Web.
+### Éducation et promotion technique
+Pour tous ceux et toutes celles qui veulent parler des technos web, expliquer leur usage et promouvoir les standards du Web.
 Plus de détails sur [la page dédiée](Techno).
 
 Référent : __[Jeremie](http://twitter.com/JeremiePat)__
@@ -49,10 +49,10 @@ Référent : __[Jeremie](http://twitter.com/JeremiePat)__
 
 Objectifs du [groupe](Communication) :
 * Accueillir et guider les nouveaux et nouvelles
-* Trouver des représentantes ou représentants pour les événements
+* Trouver des représentantes ou des représentants pour les événements
 * Trouver de nouveaux membres
 * Rédaction hors documentation (blogs…)
-* [Twitter](https://twitter.com/mozilla_fr), <a href="https://mamot.fr/@Mozilla" rel="nofollow me" hreflang="fr" title="@Mozilla@mamot.fr">Mastodon</a>, etc.
+* [Twitter](https://twitter.com/mozilla_fr), <a href="https://mamot.fr/@Mozilla" rel="me" hreflang="fr" title="@Mozilla@mamot.fr">Mastodon</a>, etc.
 * Organisation d’événements, voir [Actualités](Actualit%C3%A9s)
 
 Référent : **Mozinet** sur __[Twitter](https://twitter.com/Mozinet)__, sur __[Mastodon](https://mamot.fr/@Mozinet)__ et sur __[Matrix](https://matrix.to/#/@mozinet:mozilla.org)__
