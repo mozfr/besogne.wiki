@@ -10,7 +10,7 @@ Sinon, voici nos explications :
 
 ## Matrix chez Mozilla
 
-Mozilla a choisi le protocole Matrix avec le client Element hébergé avec la solution _Element Matrix Services_ de la société Element pour le remplacer. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
+Mozilla a choisi le protocole Matrix avec le client Element hébergé avec la solution _Element Matrix Services_ de la société Element. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
 
 ## Qu’est-ce que Matrix ?
 
