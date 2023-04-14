@@ -26,7 +26,7 @@ La communication communautaire est **indépendante de Mozilla**. Elle s’attach
 
 #### Événements avec présence Mozilla
 
-Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent (nous avons la chance d’avoir des [locaux parisiens](https://www.mozilla.org/en-US/contact/spaces/paris/ "Contacts, Spaces and Communities — Paris — Mozilla") qui servent à accueillir toute une gamme d’événements ; voir [[Se rendre à Mozilla Paris]]).
+Nous avons des **événements** auxquels participent des membres de la communauté ou des événements qu’ils organisent<!-- (nous avons la chance d’avoir des [locaux parisiens](https://www.mozilla.org/en-US/contact/spaces/paris/ "Contacts, Spaces and Communities — Paris — Mozilla") qui servent à accueillir toute une gamme d’événements ; voir [[Se rendre à Mozilla Paris]]) -->.
 
 Si vous avez besoin d’un·e Mozillien·ne pour un événement que vous organisez, nous essaierons toujours de **trouver la personne** adaptée à vos besoins : un·e conférencier·ère, un·e spécialiste technique, un·e animateur·rice de stand…
 
@@ -49,8 +49,7 @@ Nous pouvons aussi **traduire** des articles de l’anglais vers le français, e
 ##### Généralistes
 
 * [Twitter @mozilla_fr](https://twitter.com/mozilla_fr "Mozilla francophone (@mozilla_fr) sur Twitter")
-* [Mastodon @Mozilla@mamot.fr](https://mamot.fr/@Mozilla "Mozilla francophone (@Mozilla@mamot.fr) sur l’instance Mastodon de La Quadrature du Net") *expérience*
-* [Facebook frmozilla](https://www.facebook.com/frmozilla/ "Mozilla francophone sur Facebook")
+* [Mastodon @Mozilla@mamot.fr](https://mamot.fr/@Mozilla "Mozilla francophone (@Mozilla@mamot.fr) sur l’instance Mastodon de La Quadrature du Net")
 
 Si vous voulez en ajouter d’autres, venez nous en parler.
 
@@ -58,7 +57,7 @@ Si vous voulez en ajouter d’autres, venez nous en parler.
 
 _avec participation communautaire_
 
-* [Twitter @Firefox_fr](https://twitter.com/firefox_FR "Firefox en français (@firefox_FR) sur Twitter")
+* [Twitter @Mozilla_France](https://twitter.com/mozilla_france "Mozilla France (@Mozilla_France) sur Twitter")
 
 ##### Techniques
 
@@ -69,7 +68,7 @@ _avec participation communautaire_
 - Traduction de billets ou d’articles de ou sur Mozilla (voir aussi [Traduction/Localisation](/mozfr/besogne/wiki/Traduction)).
 - Participation aux événements de votre choix, en tant que représentant « Mozilla » : vous pouvez aussi bien tenir un stand que donner des conférences.
 - Réalisation d’interviews (écrites ou filmées) de membres de la communauté francophone ou de personnalités emblématiques.
-- Réalisation d’une vidéo présentant la communauté francophone ou les bureaux parisiens
+- Réalisation d’une vidéo présentant la communauté francophone ou les bureaux parisiens.
 - Nous recherchons *désespérément* un ou une designer !
 - Nous aimerions également créer un agenda des événements libristes concernant la communauté francophone. N’hésitez pas à nous envoyer vos suggestions !
 
@@ -83,9 +82,8 @@ Voir [[Comment travaille le groupe communication]].
 
 ### L’équipe
 
-[Mozinet](https://mozillians.org/u/Mozinet/ "Mozillien : Pierre “Mozinet”"), référent
+[Mozinet](https://people.mozilla.org/p/Mozinet "Mozillien : Pierre “Mozinet”"), référent
 
-* [Hellosct1](https://mozillians.org/u/hellosct1/ "Mozillien : Christophe Villeneuve"), *Rep Mozilla*, *TechSpeaker*
-* [Janus](https://mozillians.org/u/janus/ "Mozillien : Christophe Perrot")
-* [Grégoire](https://mozillians.org/u/GregoireMoz/ "Mozillien : Grégoire Baudoin")
+* [Hellosct1](https://people.mozilla.org/p/hellosct1 "Mozillien : Christophe Villeneuve"), *Rep Mozilla*, *TechSpeaker*
+* Janus
 * *rajoutez votre nom*…
