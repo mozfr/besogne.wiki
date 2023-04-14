@@ -6,6 +6,20 @@ Cependant, voici quelques conseils et pistes de lecture qui devraient vous facil
 
 ==À lire pour bien débuter==
 
+----
+{| class="wikitable" style="margin:auto"
+|+ ''Suivi d’articles d’assistance''
+|-
+! Produits
+|-
+| [https://github.com/orgs/mozfr/projects/3/views/1 Prochaine version de Firefox] (desktop, mobiles…)
+|-
+| [https://github.com/orgs/mozfr/projects/5/views/1 Firefox pour ordinateur] (desktop)
+|-
+| [https://github.com/orgs/mozfr/projects/4 Mozilla VPN]
+|}
+----
+
 Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mozilla Traduire l’aide de Mozilla] qui vous explique comment commencer, le fonctionnement de SUMO, comment bien choisir son article et utiliser l’interface de traduction. Vous y trouverez aussi des ressources supplémentaires pour réaliser une bonne traduction.
 
 Voici aussi des conseils pour une bonne langue française :
@@ -29,7 +43,7 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] (<!-- [https://blog.mozfr.org/post/2019/09/Nouvelles-versions-Firefox-cycle-plus-rapide-4-semaines  -->toutes les 4 semaines<!-- ] -->) sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox105 pour Firefox 105]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox112 pour Firefox 112]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
 
