@@ -177,6 +177,18 @@ lien court : https://mzl.la/3SJ6nqU
 
 Navigation sécurisée et implcation de Google : [https://blog.mozfr.org/post/2016/04/Comment-fonctionne-blocage-sites-malveillants-Firefox-navigation-securisee Comment fonctionne le blocage des sites malveillants dans Firefox (7 avr. 2016) Communauté Mozilla francophone] (traduction du billet de François Marier de Mozilla)
 
+== Connexion ==
+
+=== DNS via HTTPS ===
+
+https://support.mozilla.org/fr/kb/dns-via-https-firefox
+
+Lien court : 
+
+https://support.mozilla.org/fr/kb/dns-via-https-faq
+
+Lien court : https://mzl.la/3PeuP0z
+
 == Compte Firefox ==
 
 === J'ai des problèmes avec mon compte Firefox ===
