@@ -195,11 +195,13 @@ https://support.mozilla.org/fr/kb/reinitialiser-mot-de-passe-compte-firefox-avec
 
 https://support.mozilla.org/fr/kb/modifier-le-mot-de-passe-de-votre-compte-firefox
 
+=== Supprimer mon compte Firefox ===
+
+https://support.mozilla.org/fr/kb/comment-supprimer-mon-compte-firefox
+
 == Affichage ==
 
-=== Mettre les onglets en bas ===
-
-https://github.com/Aris-t2/CustomCSSforFx
+Voir aussi Onglets
 
 === Les pages ne s’affichent pas entièrement ===
 
@@ -287,14 +289,6 @@ https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
 
 lien court : http://mzl.la/1hFlWgB
 
-== Réinitialiser le mot de passe du compte Firefox ===
-
-https://support.mozilla.org/fr/kb/reinitialiser-mot-de-passe-compte-firefox-avec-cles-recuperation
-
-=== Supprimer mon compte Firefox ===
-
-https://support.mozilla.org/fr/kb/comment-supprimer-mon-compte-firefox
-
 === Où sont passés mes onglets ou favoris ===
 
 https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
@@ -306,6 +300,10 @@ lien court : http://mzl.la/1BAQGUu
 https://support.mozilla.org/fr/kb/personnaliser-page-nouvel-onglet
 
 lien court : https://mzl.la/3bMzXeK
+
+=== Mettre les onglets en bas ===
+
+https://github.com/Aris-t2/CustomCSSforFx
 
 === Remplaçant de l’extension Faviconize Tab ===
 
