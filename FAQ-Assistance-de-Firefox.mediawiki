@@ -183,9 +183,9 @@ Navigation sécurisée et implcation de Google : [https://blog.mozfr.org/post/20
 
 https://support.mozilla.org/fr/kb/problemes-avec-mon-compte-firefox
 
-=== Sécurisez votre compte Firefox (double authentification) ou 2FA ===
+=== Sécurisez votre compte Firefox avec l’authentification en deux étapes (2FA, double authentification) ===
 
-https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-deux-etapes
+https://support.mozilla.org/fr/kb/securisez-compte-firefox-authentification-deux-etapes
 
 === Réinitialiser le mot de passe du compte Firefox ===
 
