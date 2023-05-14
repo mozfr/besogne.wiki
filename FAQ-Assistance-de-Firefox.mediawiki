@@ -90,9 +90,6 @@ https://support.mozilla.org/fr/kb/sites-disent-cookies-bloques-les-debloquer
 
 https://support.mozilla.org/fr/kb/desactiver-cookies-tiers
 
-=== Protection renforcée contre le pistage ===
-https://support.mozilla.org/fr/kb/protection-renforcee-contre-pistage-firefox-ordinateur
-
 === Problème de permissions avec le micro ===
 
 https://support.mozilla.org/fr/kb/donner-sites-capacite-enregistrer-informations
@@ -111,18 +108,20 @@ https://support.mozilla.org/fr/kb/blocage-de-contenu
 
 https://support.mozilla.org/fr/kb/parametres-exceptions-depannage-blocage-popup
 
-=== Comment désactiver les publicités dans Firefox 60 ? ===
+=== Comment désactiver les publicités de la page de nouvel onglet ===
 
-Allez dans l’onglet des nouveaux onglets Préférences et décochez la case ''Show Sponsored Stories''  capture d’écran : https://twitter.com/MkllSUMO/status/994220320545492993
+Firefox 114+ : Les articles recommandés par Pocket sur la page de nouvel onglet sont une fonctionnalité actuellement disponible uniquement aux États-Unis, au Canada, au Royaume-Uni, en Allemagne, en Italie, en France et en Espagne.
 
-<blockquote>Those who do not want to see Sponsored Stories in Firefox 60.0+ (USA only) can disable them in two clicks - and if they already had Recommended by Pocket unchecked, they would not see them at all.
-Click the cog on the new tab page >> Uncheck Show Sponsored Stories >> Done.</blockquote>
+https://support.mozilla.org/fr/kb/recommandations-pocket-dans-page-nouvel-onglet-firefox
 
-lien court :
+https://support.mozilla.org/fr/kb/personnaliser-sa-page-nouvel-onglet
+
+<blockquote>Those who do not want to see Sponsored Stories in Firefox (USA, CA, UK… only) can disable them in two clicks – and if they already had Recommended by Pocket unchecked, they would not see them at all.
+Click the gear on the new tab page > Uncheck Show Sponsored Stories > Done.</blockquote>
 
 == Sécurité ==
 
-=== J’ai le message suivant : "risque probable de sécurité" ou "Votre connexion n’est pas sécurisée" // Your connection is not secure ===
+=== J’ai le message suivant : « risque probable de sécurité » ou « Votre connexion n’est pas sécurisée » // Your connection is not secure ===
 
 https://support.mozilla.org/fr/kb/que-signifie-votre-connexion-nest-pas-securisee
 
@@ -172,7 +171,7 @@ Comment fonctionnent les protections contre l'hameçonnage et les logiciels malv
 
 https://support.mozilla.org/fr/kb/firefox-monitor-faq
 
-lien court :
+lien court : https://mzl.la/3SJ6nqU
 
 === Navigation sécurisée ===
 
@@ -193,8 +192,8 @@ https://support.mozilla.org/fr/kb/securisez-compte-firefox-avec-validation-en-de
 https://support.mozilla.org/fr/kb/reinitialiser-mot-de-passe-compte-firefox-avec-cles-recuperation
 
 === Modifier le mot de passe de votre compte Firefox ===
-https://support.mozilla.org/fr/kb/modifier-le-mot-de-passe-de-votre-compte-firefox
 
+https://support.mozilla.org/fr/kb/modifier-le-mot-de-passe-de-votre-compte-firefox
 
 == Affichage ==
 
@@ -240,9 +239,9 @@ Ajouter https://addons.mozilla.org/en-US/firefox/addon/h264ify/
 
 https://support.mozilla.org/en-US/kb/firefox-4k-ultra-high-definition-youtube-videos
 
-=== Voir les fichiers PDF dans Firefox sans les télécharger ===
+=== Voir les fichiers PDF dans Firefox ou choisir une autre visionneuse ===
 
-https://support.mozilla.org/fr/kb/voir-fichiers-pdf-firefox-sans-telecharger?redirectlocale=fr&redirectslug=Ouvrir+les+fichiers+PDF+dans+Firefox
+https://support.mozilla.org/fr/kb/voir-fichiers-pdf-firefox-ou-choisir-autre-visionneuse
 
 lien court : https://mzl.la/2c6HzZP
 
@@ -274,27 +273,6 @@ https://support.mozilla.org/fr/kb/fausse-mise-jour-firefox
 
 https://support.mozilla.org/fr/kb/autoriser-bloquer-lecture-automatique-medias
 
-== Firefox Lockwise ==
-
-=== Commencer avec Lockwise ===
-
-https://support.mozilla.org/fr/kb/commencer-avec-firefox-lockwise
-
-lien court : 
-
-=== Ajouter un identifiant à Lockwise ===
-
-https://support.mozilla.org/fr/kb/ajouter-identifiant-firefox-lockwise-ordinateur
-
-lien court : 
-
-=== Modifier un identifiant à Lockwise ===
-
-https://support.mozilla.org/fr/kb/modifier-supprimer-identifiant-firefox-lockwise-ordinateur
-
-lien court : 
-
-
 == Onglets ==
 
 === Comment mettre à jour ses onglets ===
@@ -310,9 +288,11 @@ https://support.mozilla.org/fr/kb/comment-configurer-firefox-sync
 lien court : http://mzl.la/1hFlWgB
 
 == Réinitialiser le mot de passe du compte Firefox ===
+
 https://support.mozilla.org/fr/kb/reinitialiser-mot-de-passe-compte-firefox-avec-cles-recuperation
 
 === Supprimer mon compte Firefox ===
+
 https://support.mozilla.org/fr/kb/comment-supprimer-mon-compte-firefox
 
 === Où sont passés mes onglets ou favoris ===
@@ -321,11 +301,11 @@ https://support.mozilla.org/fr/kb/recuperer-marque-pages-perdus-absents
 
 lien court : http://mzl.la/1BAQGUu
 
-=== Personnaliser un nouvel onglet ===
+=== Page de nouvel onglet – afficher, masquer et personnaliser vos sites préférés ===
 
-https://support.mozilla.org/fr/kb/page-nouvel-onglet-afficher-masquer-personnaliser-sites-preferes
+https://support.mozilla.org/fr/kb/personnaliser-page-nouvel-onglet
 
-lien court : http://mzl.la/1Uuh6Bv
+lien court : https://mzl.la/3bMzXeK
 
 === Remplaçant de l’extension Faviconize Tab ===
 
@@ -372,6 +352,7 @@ lien court : http://mzl.la/1BAQuVo
 https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
 
 === Sauvegarder et restaurer les informations dans les profils ===
+
 https://support.mozilla.org/fr/kb/sauvegarder-restaurer-informations-profils-firefox
 
 === Importer les favoris de chrome vers Firefox ===
@@ -392,7 +373,7 @@ https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregistrer-fichiers
 
 Problème de téléchargement depuis ''Google Drive'' dans sa version en ligne, systématiquement une page blanche sous Firefox. Le problème advient si vous avez plusieurs comptes Google ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, ils ne fonctionnent pas sur les autres.
 
-vous pouvez utiliser les onglets contextuels (''containers'') https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/ https://support.mozilla.org/fr/kb/onglets-contextuels-avec-les-containers
+vous pouvez utiliser les conteneurs https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/ https://support.mozilla.org/fr/kb/conteneurs
 
 == Interface ==
 
@@ -462,7 +443,7 @@ lien court : http://mzl.la/1BAQGnB
 
 https://support.mozilla.com/fr/kb/recuperer-donnees-importantes-ancien-profil
 
-lien court : https://support.mozilla.org/fr/kb/recuperer-donnees-importantes-ancien-profil
+lien court : http://mzl.la/1xKrzkF
 
 == Personnalisations ==
 
