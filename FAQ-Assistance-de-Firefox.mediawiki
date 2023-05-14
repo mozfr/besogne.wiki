@@ -1,9 +1,10 @@
 '''FAQ Assistance de Firefox'''
 
+Voici les articles de la base de connaissances de l’assistance de Mozilla en français courrament cités dans les réponses aux utilisateurs et utilisatrices.
+
 __TOC__
 
-== Outils de diagnostic et 
-Réinitialiser le mot de passe du compte Firefox réparation ==
+== Diagnostic, réinitialisation/éparation ==
 
 === Mode sans échec ===
 
@@ -17,8 +18,8 @@ Réparer Firefox – réinitialiser les modules et les paramètres https://suppo
 
 lien court : http://mzl.la/1SGjNOX
 
+=== Corriger les problèmes de connexion aux sites internet suite à une mise à jour ===
 
-=== Corriger les problèmes de connexion aux sites Internet suite à une mise à jour ===
 https://support.mozilla.org/fr/kb/corriger-problemes-connexion-sites-suite-mise-jour
 
 == Performances ==
@@ -53,13 +54,13 @@ En outre, essayez de réduire le nombre processus de contenu utilisés dans les 
 
 Additionally, try lowering the number of content processes Firefox used via the Performance Settings like so :
 
-https://support.mozilla.org/fr/kb/parametres-performance-firefox
+https://support.mozilla.org/fr/kb/parametres-performance-firefox 
 
 == Vie privée ==
 
 === Comment supprimer un cookie donné sans vider l’historique ? ===
 
-Le plus simple est de passer par la barre d’adresse. Affichez le centre de sécurité en cliquant sur l’icône au début de la barre, puis sur le chevron droit « > » puis sur Plus d’informations. Dans le volet Sécurité, cliquez sur Voir les cookies.
+Outils de développement (F12) > Stockage > Cookies – sélectionner un cookies et clic droit, puis cliquez sur Supprimer
 
 === Comment supprimer son historique ===
 
@@ -73,11 +74,16 @@ https://support.mozilla.org/fr/kb/comment-vider-le-cache-de-firefox
 
 lien court : http://mzl.la/1L3UVz9
 
-=== Autoriser et bloquer les cookies que les sites web (traqueur) ===
+=== Protection renforcée contre le pistage dans Firefox pour ordinateur ===
+
+https://support.mozilla.org/fr/kb/protection-renforcee-contre-pistage-firefox-ordinateur
+
+était :  Autoriser et bloquer les cookies que les sites web utilisent pour traquer vos préférences
 
 https://support.mozilla.org/fr/kb/autoriser-bloquer-cookies-preferences-sites
 
 === Les sites internet disent que les cookies sont bloqués – les débloquer ===
+
 https://support.mozilla.org/fr/kb/sites-disent-cookies-bloques-les-debloquer
 
 === Désactiver les cookies tiers ===
