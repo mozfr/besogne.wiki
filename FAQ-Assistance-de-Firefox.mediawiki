@@ -327,7 +327,7 @@ lien court : http://mzl.la/1BARsAT
 
 === Conteneurs (Containers) ===
 
-Pour obtenir plus de fonctionnalités avec les conteneurs, il te faut installer l’extension de Mozilla « Mutli-Account Containers » comme indiqué dans cet article de l’assistance de Firefox https://support.mozilla.org/fr/kb/conteneurs
+Pour obtenir plus de fonctionnalités avec les conteneurs, il faut installer l’extension de Mozilla « Mutli-Account Containers » comme indiqué dans cet article de l’assistance de Firefox https://support.mozilla.org/fr/kb/conteneurs
 
 Téléchargement de l’extension Mutli-Account Containers de Mozilla : https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
 
