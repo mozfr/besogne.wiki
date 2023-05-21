@@ -325,6 +325,16 @@ https://support.mozilla.org/fr/kb/onglets-epingles-garder-sites-favoris-ouverts
 
 lien court : http://mzl.la/1BARsAT
 
+=== Conteneurs (Containers) ===
+
+Pour obtenir plus de fonctionnalités avec les conteneurs, il te faut installer l’extension de Mozilla « Mutli-Account Containers » comme indiqué dans cet article de l’assistance de Firefox https://support.mozilla.org/fr/kb/conteneurs
+
+Téléchargement de l’extension Mutli-Account Containers de Mozilla : https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
+
+Fonctions de base des conteneurs : https://support.mozilla.org/fr/kb/utiliser-conteneurs-firefox
+
+Facebook Container : https://support.mozilla.org/fr/kb/facebook-container-empecher-facebook-de-vous-pister
+
 == Recherche ==
 
 === Changer le moteur de recherche par défaut ===
@@ -383,7 +393,7 @@ https://support.mozilla.org/fr/kb/que-faire-pas-telecharger-enregistrer-fichiers
 
 Problème de téléchargement depuis ''Google Drive'' dans sa version en ligne, systématiquement une page blanche sous Firefox. Le problème advient si vous avez plusieurs comptes Google ouverts, alors seuls les téléchargements sur le premier compte fonctionnent. Par contre, ils ne fonctionnent pas sur les autres.
 
-vous pouvez utiliser les conteneurs https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/ https://support.mozilla.org/fr/kb/conteneurs
+Vous pouvez utiliser les conteneurs https://support.mozilla.org/fr/kb/conteneurs Téléchargement :  https://addons.mozilla.org/fr/firefox/addon/multi-account-containers/
 
 == Interface ==
 
