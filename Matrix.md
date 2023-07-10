@@ -5,6 +5,7 @@ Si vous connaissez déjà Matrix, Element (anciennement Riot) et consorts, voici
 * [SUMO-fr](https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org) pour la traduction de [support.mozilla.org](https://support.mozilla.org "Assistance de Mozilla") (SUMO) en français
 * [comm-fr](https://chat.mozilla.org/#/room/#comm-fr:mozilla.org) pour discuter de la communication de la communauté Mozilla francophone
 * [Common Voice fr](https://chat.mozilla.org/#/room/#common-voice-fr:mozilla.org) pour les discussions autour du [projet Common Voice en français](https://github.com/Common-Voice/commonvoice-fr)
+* [Firefox France User Group](https://chat.mozilla.org/#/room/#firefox-france-user-group:mozilla.org) pour les événements de contribution au projet Mozilla
 
 Sinon, voici nos explications :
 
