@@ -1,4 +1,4 @@
-Si vous connaissez déjà Matrix, Element (anciennement Riot) et consorts, voici tout de suite les __salons francophones__ :
+Si vous connaissez déjà Matrix, Element et consorts, voici tout de suite les __salons francophones__ :
 
 * [mozfr](https://chat.mozilla.org/#/room/#mozfr:mozilla.org) est le salon pour le travail de la communauté Mozilla francophone
 * [l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter de la traduction des logiciels et sites de Mozilla en français
