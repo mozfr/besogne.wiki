@@ -43,7 +43,7 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox112 pour Firefox 112]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox137 pour Firefox 137]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
 
