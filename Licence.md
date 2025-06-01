@@ -27,6 +27,10 @@ Tous les éléments graphiques du site – photos, dessins, images, thèmes, ic�
 
 Cela ne veut pas dire que vous ne pourriez en aucun cas les réutiliser, mais vous devez vous enquérir des conditions de réutilisation de chaque élément graphique ou sonore, ou demander une autorisation spécifique pour chacun.
 
+## Code source
+
+Sauf mention expresse contraire, le code source des applications développées par l'équipe de MoFr est disponible sous la [Mozilla Public License 2.0](https://www.mozilla.org/en-US/MPL/2.0/).
+
 ## Contenus hérités
 
 Certains contenus proviennent du précédent wiki dont les conditions de reprises étaient : « Le contenu est disponible sous licence [Creative Commons Zero (domaine public)](https://creativecommons.org/publicdomain/zero/1.0/deed.fr "Creative Commons — CC0 1.0 universel") sauf mention contraire. »
