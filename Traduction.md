@@ -15,11 +15,11 @@ Pour participer, rien de plus simple, il suffit de [créer un compte](https://mo
 L’utilisation de Pontoon est intuitive, mais pour une description plus complète de ses fonctionnalités, consultez [cette section de la documentation Mozilla](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/) (en anglais).
 
 ## Autres domaines de traduction
-De nombreuses pages d’**aide aux utilisateurs et utilisatrices** des logiciels Mozilla sont à traduire et à maintenir à jour sur SUMO (_SUpport MOzilla_). Consultez [cette page](https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo) pour bien commencer à contribuer.
+**Assistance**. De nombreuses pages d’**aide aux utilisateurs et utilisatrices** des logiciels Mozilla sont à traduire et à maintenir à jour sur SUMO (_SUpport MOzilla_). Consultez [cette page](https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo) pour bien commencer à contribuer.
 
 <!-- Des **articles pour les blogs** de Mozilla francophone sont régulièrement proposés à la traduction sur [la liste de diffusion de mozfr](https://mozfr.org/liste) et répertoriés [sur cette page GitHub](https://github.com/mozfr/besogne/issues?q=is%3Aissue+is%3Aopen+label%3Atraduction). -->
 
-Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez l’article [MDN sur GitHub, comment contribuer](https://tech.mozfr.org/post/2021/03/16/MDN-sur-GitHub-comment-contribuer) ou [Making contributions](https://github.com/mdn/translated-content/blob/main/README.md#making-contributions) dans le fichier README (en anglais).
+**MDN**. Des **articles plus techniques** sur les technologies web (JavaScript, CSS, HTML, etc.) sont traduisibles sur _MDN web docs_ (_Mozilla Developer Network_). Pour savoir comment débuter, consultez l’article [MDN sur GitHub, comment contribuer](https://tech.mozfr.org/post/2021/03/16/MDN-sur-GitHub-comment-contribuer) ou [Making contributions](https://github.com/mdn/translated-content/blob/main/README.md#making-contributions) dans le fichier README (en anglais).
 
 ## Révision
 Nous attachons une grande importance à la qualité des traductions et, d’une manière générale, tous les travaux de traduction nécessitent des relectures, révisions et corrections. Les membres de la communauté travaillent ensemble et la relecture croisée, notamment, nous permet de nous assurer que la qualité sera au rendez-vous. 
