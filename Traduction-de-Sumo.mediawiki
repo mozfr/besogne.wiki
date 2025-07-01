@@ -15,8 +15,6 @@ Cependant, voici quelques conseils et pistes de lecture qui devraient vous facil
 | [https://github.com/orgs/mozfr/projects/3/views/1 Prochaine version de Firefox] (desktop, mobiles…)
 |-
 | [https://github.com/orgs/mozfr/projects/5/views/1 Firefox pour ordinateur] (desktop)
-|-
-| [https://github.com/orgs/mozfr/projects/4 Mozilla VPN]
 |}
 ----
 
@@ -43,7 +41,7 @@ Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif ef
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox137 pour Firefox 137]).
+Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox140 pour Firefox 140]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
 
