@@ -8,25 +8,24 @@ Voir aussi [https://blog.mozfr.org/post/2018/06/Firefox-aider-etre-aide Firefox�
 
 <table border="2">
 <tr>
-<td>De nombreuses pages d'aide aux utilisateurs et utilisatrices des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO. Consultez <a href="https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo">cette page</a> pour bien commencer à contribuer.</td>
+<td>De nombreuses pages d'aide aux utilisateurs et utilisatrices des logiciels Mozilla sont à traduire et maintenir à jour sur SUMO. Consultez la page <a href="https://github.com/mozfr/besogne/wiki/Traduction-de-Sumo">Traduction de SUMO</a> pour bien commencer à contribuer.</td>
 </tr>
 </table>
 
 ==Produits sur SUMO==
 
-Au 23 janvier 2023, SUMO, l'assistance officielle de Mozilla traduite par la communauté, prend en charge les logiciels et services suivants :
+Au 23 août 2025, SUMO, l’assistance officielle de Mozilla traduite par la communauté, prend en charge les logiciels et services suivants :
 
 * Firefox
 * Firefox pour Android
 * Firefox pour iOS
-* Mozilla VPN²
-* Firefox Relay²
-* ''Firefox Private Network¹''
+* Mozilla VPN*
+* Firefox Relay*
+* Firefox Monitor*
 * Firefox Focus (Android et iOS)
 * MDN Plus²
-* Hubs (réalité virtuelle sociale)²
 * Firefox pour entreprise (ESR)
 * Thunderbird (logiciel de courriel pour ordinateur)
+* Thunderbird pour Android
 
-''(1) non disponible pour les pays francophones''<br>
-''(2) dispose d’une version Premium sur abonnement''
+''(*) dispose d’une version Premium sur abonnement''
