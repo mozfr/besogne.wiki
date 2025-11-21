@@ -48,17 +48,18 @@ Nous pouvons aussi **traduire** des articles de l’anglais vers le français, e
 
 ##### Généralistes
 
-* [Twitter @mozilla_fr](https://twitter.com/mozilla_fr "Mozilla francophone (@mozilla_fr) sur Twitter")
+* [BlueSky @mozilla-fr](https://bsky.app/profile/mozilla-fr.bsky.social "Mozilla francophone Communauté (@mozilla-fr.bsky.social) sur Bluesky")
+* [X/Twitter @mozilla_fr](https://twitter.com/mozilla_fr "Mozilla francophone (@mozilla_fr) sur Twitter")
 * [Mastodon @Mozilla@mamot.fr](https://mamot.fr/@Mozilla "Mozilla francophone (@Mozilla@mamot.fr) sur l’instance Mastodon de La Quadrature du Net")
 
 Si vous voulez en ajouter d’autres, venez nous en parler.
 
-##### Édité par Mozilla
+<!-- ##### Édité par Mozilla
 
 _avec participation communautaire_
 
 * [Twitter @Mozilla_France](https://twitter.com/mozilla_france "Mozilla France (@Mozilla_France) sur Twitter")
-
+-->
 ##### Techniques
 
 - [Twitter @MDNfr](https://twitter.com/MDNfr "MDN en français (@MDNfr) sur Twitter")
