@@ -1,8 +1,7 @@
 Quelques pistes pour trouver de l'aide sur Firefox, Thunderbird ou d'autres produits Mozilla :
 
-* cherchez d'abord sur le [http://support.mozilla.org site d'aide officiel] (SUMO pour ''SUpport MOzilla''). De nombreux articles en français répondent aux questions les plus courantes ;
-* si vous n'avez pas trouvé de réponse, vous pouvez poser des questions dans les [http://forums.mozfr.org forums d'entraide la communauté francophone] ;
-* Mozilla via SUMO répond aussi aux questions sur Twitter.
+* cherchez d'abord sur le [http://support.mozilla.org site d'aide officiel] (SUMO pour ''SUpport MOzilla'') où de nombreux articles en français répondent aux questions les plus courantes ;
+* si vous n'avez pas trouvé de réponse, vous pouvez poser des questions dans les [http://forums.mozfr.org forums d'entraide de la communauté francophone].
 
 Voir aussi [https://blog.mozfr.org/post/2018/06/Firefox-aider-etre-aide Firefox : aider et être aidé·e] sur le blog.<br><br>
 
