@@ -5,9 +5,8 @@
 * adminsys (ex. de mozfr.org)
 * …
 ====Ressource pour contribuer à Mozilla====
-* http://whatcanidoformozilla.org/
-* http://www.joshmatthews.net/bugsahoy/
-* https://bugzilla.mozilla.org/
+* Trouver votre ''good first bug'' avec [http://codetribute.mozilla.org Mozilla Codetribute]
+* Consulter un rapport de bug ou en rédiger un sur [https://bugzilla.mozilla.org/ l'instance Bugzilla de Mozilla]
 
 <br>
 Référent : Pascalc
