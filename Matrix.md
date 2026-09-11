@@ -1,4 +1,4 @@
-Si vous connaissez déjà Matrix, Element et consorts, voici tout de suite les __salons francophones__ :
+Si vous connaissez déjà Matrix, Element et consorts, voici tout de suite les __salons francophones__ :
 
 * [mozfr](https://chat.mozilla.org/#/room/#mozfr:mozilla.org) est le salon pour le travail de la communauté Mozilla francophone
 * [l10n-fr](https://chat.mozilla.org/#/room/#l10n-fr:mozilla.org) pour discuter de la traduction des logiciels et sites de Mozilla en français
@@ -7,13 +7,13 @@ Si vous connaissez déjà Matrix, Element et consorts, voici tout de suite les _
 * [Common Voice fr](https://chat.mozilla.org/#/room/#common-voice-fr:mozilla.org) pour les discussions autour du [projet Common Voice en français](https://github.com/Common-Voice/commonvoice-fr)
 * [Firefox France User Group](https://chat.mozilla.org/#/room/#firefox-france-user-group:mozilla.org) pour les événements de contribution au projet Mozilla
 
-Sinon, voici nos explications :
+Sinon, voici nos explications :
 
 ## Matrix chez Mozilla
 
 Mozilla a choisi le protocole Matrix avec le client Element hébergé avec la solution _Element Matrix Services_ de la société Element. Vous pouvez joindre les salons de Mozilla à l’adresse [chat.mozilla.org](https://chat.mozilla.org). Sachez aussi que la fédération au cœur de Matrix a été activée.
 
-## Qu’est-ce que Matrix ?
+## Qu’est-ce que Matrix ?
 
 Matrix est un standard ouvert pour de la communication sur IP en temps réel, interopérable et décentralisée.
 
@@ -37,7 +37,7 @@ Les clients les plus avancés sont ceux d’Element. Leur éditeur est la socié
 
 Pour utiliser le client web, rendez-vous sur [chat.mozilla.org](https://chat.mozilla.org) dans votre navigateur web.
 
-Les clients, en plus du client web, qui prennent en charge l’authentification unique comprennent :
+Les clients, en plus du client web, qui prennent en charge l’authentification unique comprennent :
 
 <table>
 <tr style="border: none;"><td width="60%" style="border: none;">
@@ -56,10 +56,10 @@ Les clients, en plus du client web, qui prennent en charge l’authentification 
 
 ## Connexion au serveur Matrix de Mozilla
 
-Le [serveur Matrix de Mozilla](https://chat.mozilla.org/#/login "Connectez-vous à votre compte Matrix sur mozilla.modular.im") utilise le système d’identification et d’accès de Mozilla qui permet de vous connecter avec vos identifiants :
+Le [serveur Matrix de Mozilla](https://chat.mozilla.org/#/login "Connectez-vous à votre compte Matrix sur mozilla.modular.im") utilise le système d’identification et d’accès de Mozilla qui permet de vous connecter avec vos identifiants :
 
 * Mozilla LDAP
-* compte Firefox
+* compte Mozilla
 * GitHub
 * Google
 
@@ -67,15 +67,15 @@ _Voir les tutoriels de connexion [ci-dessous](#tutoriels)._
 
 ### Paramètres de connexion
 
-* Serveur d’accueil (_homeserver_) : https://mozilla.modular.im
-* Serveur d’identité (_identity server_) : https://vector.im
+* Serveur d’accueil (_homeserver_) : https://mozilla.modular.im
+* Serveur d’identité (_identity server_) : https://vector.im
 
 
 ## Directives relatives à la participation communautaire de Mozilla
 
 Les personnes sont le cœur de Mozilla. Nous plaçons les gens au premier plan et faisons de notre mieux pour reconnaître, valoriser et respecter la diversité de nos contributeurs et contributrices du monde entier. Les projets Mozilla accueillent la participation de toutes celles et de tous ceux qui partagent nos valeurs et veulent contribuer de manière saine et constructive au sein de nos communautés. À cette fin, comme pour tous les espaces et évènements de Mozilla, nous attendons des personnes qui participent à nos forums Matrix qu’elles adhèrent aux [Directives relatives à la participation communautaire de Mozilla](https://www.mozilla.org/fr/about/governance/policies/participation/ "Directives relatives à la participation communautaire – Mozilla").
 
-Malgré tous nos efforts, il arrive parfois que des gens adoptent des comportements contraires à nos directives de participations communautaires. Si cela vous arrive, veuillez contacter le modérateur ou la modératrice du salon ou faire [un signalement à Mozilla](https://www.mozilla.org/fr/about/governance/policies/participation/reporting/ "Directives relatives à la participation communautaire – Comment effectuer un signalement — Mozilla").
+Malgré tous nos efforts, il arrive parfois que des gens adoptent des comportements contraires à nos directives de participation communautaire. Si cela vous arrive, veuillez contacter le modérateur ou la modératrice du salon ou faire [un signalement à Mozilla](https://www.mozilla.org/fr/about/governance/policies/participation/reporting/ "Comment signaler les violations des Directives relatives à la participation communautaire — Mozilla").
 
 ## Tutoriels
 
@@ -86,9 +86,8 @@ Malgré tous nos efforts, il arrive parfois que des gens adoptent des comporteme
 
 ## Ressources
 
-En anglais :
+En anglais :
 
-* [#synchronicity:mozilla.org](https://chat.mozilla.org/#/room/#synchronicity:mozilla.org) – pour rapporter les bogues apparaissant lors de la migration entre IRC et Matrix
 * [Page Matrix](https://wiki.mozilla.org/Matrix#Getting_Started "Matrix – Mozilla Wiki") du wiki de Mozilla
 * [Introduction à la documentation de Matrix](https://matrix.org/docs/guides/introduction "Introduction – Matrix.org") sur Matrix.org
 * [FAQ de Matrix.org](https://matrix.org/faq/ "FAQ – Matrix.org")
