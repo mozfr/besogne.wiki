@@ -5,7 +5,7 @@ Pour participer, il vous suffit de vous [https://support.mozilla.org/fr/users/au
 Cependant, voici quelques conseils et pistes de lecture qui devraient vous faciliter la vie.
 
 ==À lire pour bien débuter==
-
+<!--
 ----
 {| class="wikitable" style="margin:auto"
 |+ ''Suivi d’articles d’assistance''
@@ -17,7 +17,7 @@ Cependant, voici quelques conseils et pistes de lecture qui devraient vous facil
 | [https://github.com/orgs/mozfr/projects/5/views/1 Firefox pour ordinateur] (desktop)
 |}
 ----
-
+-->
 Le site de SUMO a un article [https://support.mozilla.org/fr/kb/traduire-aide-mozilla Traduire l’aide de Mozilla] qui vous explique comment commencer, le fonctionnement de SUMO, comment bien choisir son article et utiliser l’interface de traduction. Vous y trouverez aussi des ressources supplémentaires pour réaliser une bonne traduction.
 
 Voici aussi des conseils pour une bonne langue française :
@@ -29,19 +29,16 @@ Voici aussi des conseils pour une bonne langue française :
 
 Pour discuter de la localisation de SUMO, rejoignez le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
 
-N’hésite pas à poser des questions. Il n’y en pas de bêtes.
+N’hésitez pas à poser des questions. Il n’y en a pas de bêtes.
 
 * N’ayez pas peur de faire des bourdes. Nous avons un processus de relecture pour nous assurer de ne pas publier des choses qui n’atteindraient pas nos standards de langue ou de contenu.
 
 ==Choisir un article à traduire==
-
 Nous n’avons pas de répartition formelle des tâches. Chacun choisit ses articles selon son temps et ses préférences. Certains ont plus de temps et traduisent pas mal. D’autres font plus de relecture.
 
 Cependant, vous pouvez suivre ces quelques conseils pour un travail collectif efficace.
 
 Consultez les demandes et l’actualité de l’assistance de Mozilla qui sont publiées dans le salon [[Matrix]] de [https://chat.mozilla.org/#/room/#sumo-fr:mozilla.org SUMO-fr].
-
-Les responsables de SUMO postent les contenus à traduire ou mettre à jour pour la [https://blog.mozfr.org/pages/Calendrier-versions-Firefox prochaine version de Firefox] sur le wiki de Mozilla (par exemple [https://wiki.mozilla.org/Support/Firefox140 pour Firefox 140]).
 
 Les articles pour certains produits sont jugés plus prioritaires que d’autres. Ainsi, vous pouvez privilégier les traductions pour :
 
