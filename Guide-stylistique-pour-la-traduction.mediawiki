@@ -70,7 +70,7 @@ De façon générale, nous appliquons les règles typographiques décrites dans 
 * On remplacera l’esperluette ''&'' par « et ». En français, l’esperluette est réservée pour les raisons sociales (par exemple, ''SARL Dupont & fils'').
 
 === Majuscules ===
-* Les majuscules doivent être accentuées dans tous les cas, y compris la préposition À. Avec un clavier français correctement configuré, les majuscules accentuées sont accessibles via le raccourci Alt Gr + Maj + lettre minuscule accentuée.
+* Les majuscules doivent être accentuées dans tous les cas, y compris la préposition À. Avec un clavier français correctement configuré, les majuscules accentuées sont accessibles via le raccourci ''Alt Gr + Maj + lettre minuscule accentuée''.
 
 === Disposition clavier ===
 La disposition AZERTY par défaut sous Ubuntu permet de saisir tous les caractères. L’apostrophe typographique s’obtient par exemple avec le raccourci ''Alt Gr + G''.
@@ -83,7 +83,7 @@ La formule de politesse ''Please'' est souvent employée en anglais pour donner 
  Please enter your password
  Saisissez votre mot de passe
 
-Si la formule de politesse vous semble appropriée dans le contexte, traduisez-la par la forme Veuillez + infinitif. 
+Si la formule de politesse vous semble appropriée dans le contexte, traduisez-la par la forme ''Veuillez + infinitif''. 
 
 == 2ᵉ personne du pluriel et forme impersonnelle ==
 Il est recommandé d’utiliser, selon le contexte, soit la deuxième personne du pluriel :
@@ -114,7 +114,7 @@ L’anglais emploie souvent des verbes et des formes interrogatives dans les tit
  What is an array
  Définition d’une matrice
 
-Les tournures interrogatives de la forme (How to) Comment exécuter une installation interactive sont à proscrire.
+Les tournures interrogatives de la forme ''How to'' (Comment exécuter une installation interactive) sont à proscrire.
 
 Cette règle s’applique également à la traduction de titres de boites de dialogue, de menus, de groupes d’options et de palettes d’outils. 
 
@@ -131,7 +131,7 @@ Notez également qu’il est inutile de rajouter l’expression « en cours 
  Loading images…
  Chargement des images…
 
-Les formules Chargement des images en cours… sont à proscrire.
+Les formules ''Chargement des images en cours…'' sont à proscrire.
 
 == Traduction de la formulation This will + action ==
 Cette formulation est plutôt répandue dans les boîtes de dialogue de confirmation. Lorsque le contexte s’y prête, on préférera préciser « Cette action » plutôt que « Ceci ».
